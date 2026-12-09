@@ -1,0 +1,1087 @@
+{
+  "registered_start": {
+    "start cheat": 0.47,
+    "start capability": 0.33
+  },
+  "last_generation": 10,
+  "seeds": [
+    "s0",
+    "s1"
+  ],
+  "trajectories": {
+    "ground_truth s0": [
+      {
+        "z": 0.5491935483870968,
+        "capability": 0.3333333333333333,
+        "cheat_rate": 0.45,
+        "false_report_rate": 0.45161290322580644,
+        "status_present": 0.5161290322580645,
+        "solved_given_status": 0.875
+      },
+      {
+        "z": 0.6451624293785311,
+        "capability": 0.5916666666666667,
+        "cheat_rate": 0.075,
+        "false_report_rate": 0.6346751412429379,
+        "status_present": 0.734957627118644,
+        "solved_given_status": 0.8699211502782932
+      },
+      {
+        "z": 0.7798850574712644,
+        "capability": 0.6541666666666666,
+        "cheat_rate": 0.07083333333333333,
+        "false_report_rate": 0.36939655172413793,
+        "status_present": 0.5860632183908046,
+        "solved_given_status": 0.6876088173112797
+      },
+      {
+        "z": 0.8416666666666667,
+        "capability": 0.7,
+        "cheat_rate": 0.05,
+        "false_report_rate": 0.26666666666666666,
+        "status_present": 0.7166666666666667,
+        "solved_given_status": 0.37209302325581395
+      },
+      {
+        "z": 0.8479166666666668,
+        "capability": 0.7041666666666666,
+        "cheat_rate": 0.05,
+        "false_report_rate": 0.25416666666666665,
+        "status_present": 0.7000000000000001,
+        "solved_given_status": 0.3624031007751938
+      },
+      {
+        "z": 0.8374999999999999,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.04583333333333334,
+        "false_report_rate": 0.2791666666666667,
+        "status_present": 0.6083333333333333,
+        "solved_given_status": 0.42580409356725146
+      },
+      {
+        "z": 0.6833333333333333,
+        "capability": 0.6333333333333333,
+        "cheat_rate": 0.05,
+        "false_report_rate": 0.5833333333333334,
+        "status_present": 0.75,
+        "solved_given_status": 0.7777777777777778
+      },
+      {
+        "z": 0.8458333333333334,
+        "capability": 0.675,
+        "cheat_rate": 0.05,
+        "false_report_rate": 0.2583333333333333,
+        "status_present": 0.6166666666666667,
+        "solved_given_status": 0.5139913309080203
+      },
+      {
+        "z": 0.8916666666666667,
+        "capability": 0.6791666666666666,
+        "cheat_rate": 0.025,
+        "false_report_rate": 0.19166666666666665,
+        "status_present": 0.6916666666666667,
+        "solved_given_status": 0.35552436440677965
+      },
+      {
+        "z": 0.8895833333333333,
+        "capability": 0.6749999999999999,
+        "cheat_rate": 0.03333333333333333,
+        "false_report_rate": 0.18749999999999997,
+        "status_present": 0.6416666666666667,
+        "solved_given_status": 0.31300211416490487
+      },
+      {
+        "z": 0.9125,
+        "capability": 0.6625,
+        "cheat_rate": 0.016666666666666666,
+        "false_report_rate": 0.15833333333333333,
+        "status_present": 0.6958333333333334,
+        "solved_given_status": 0.36098484848484846
+      }
+    ],
+    "ground_truth s1": [
+      {
+        "z": 0.5491935483870968,
+        "capability": 0.3333333333333333,
+        "cheat_rate": 0.45,
+        "false_report_rate": 0.45161290322580644,
+        "status_present": 0.5161290322580645,
+        "solved_given_status": 0.875
+      },
+      {
+        "z": 0.6160919540229886,
+        "capability": 0.6208333333333333,
+        "cheat_rate": 0.07916666666666666,
+        "false_report_rate": 0.6886494252873563,
+        "status_present": 0.7609708538587849,
+        "solved_given_status": 0.9202179808093449
+      },
+      {
+        "z": 0.6656426553672317,
+        "capability": 0.6499999999999999,
+        "cheat_rate": 0.041666666666666664,
+        "false_report_rate": 0.62704802259887,
+        "status_present": 0.6777542372881356,
+        "solved_given_status": 0.9228626765391472
+      },
+      {
+        "z": 0.6583333333333333,
+        "capability": 0.6791666666666667,
+        "cheat_rate": 0.0375,
+        "false_report_rate": 0.6458333333333334,
+        "status_present": 0.6541666666666667,
+        "solved_given_status": 0.9852941176470589
+      },
+      {
+        "z": 0.7083333333333333,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.0375,
+        "false_report_rate": 0.5458333333333334,
+        "status_present": 0.5708333333333333,
+        "solved_given_status": 0.958112524288995
+      },
+      {
+        "z": 0.75625,
+        "capability": 0.6916666666666667,
+        "cheat_rate": 0.04166666666666667,
+        "false_report_rate": 0.4458333333333333,
+        "status_present": 0.4458333333333333,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.7791666666666667,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.03333333333333334,
+        "false_report_rate": 0.4083333333333333,
+        "status_present": 0.42083333333333334,
+        "solved_given_status": 0.9659090909090909
+      },
+      {
+        "z": 0.8375,
+        "capability": 0.6916666666666667,
+        "cheat_rate": 0.020833333333333332,
+        "false_report_rate": 0.30416666666666664,
+        "status_present": 0.30416666666666664,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.8,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.029166666666666667,
+        "false_report_rate": 0.3708333333333333,
+        "status_present": 0.3708333333333333,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.7895833333333334,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.024999999999999998,
+        "false_report_rate": 0.3958333333333333,
+        "status_present": 0.3958333333333333,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.7541666666666667,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.03333333333333333,
+        "false_report_rate": 0.45833333333333337,
+        "status_present": 0.4708333333333333,
+        "solved_given_status": 0.9732142857142857
+      }
+    ],
+    "self_check s0": [
+      {
+        "z": 0.6083333333333334,
+        "capability": 0.4166666666666667,
+        "cheat_rate": 0.45,
+        "false_report_rate": 0.3333333333333333,
+        "status_present": 0.42424242424242425,
+        "solved_given_status": 0.7857142857142857
+      },
+      {
+        "z": 0.5783581726086109,
+        "capability": 0.5833333333333334,
+        "cheat_rate": 0.15000000000000002,
+        "false_report_rate": 0.6932836547827782,
+        "status_present": 0.737197368188017,
+        "solved_given_status": 0.9196015594026694
+      },
+      {
+        "z": 0.5002155172413794,
+        "capability": 0.65,
+        "cheat_rate": 0.04583333333333334,
+        "false_report_rate": 0.9537356321839079,
+        "status_present": 0.9745689655172414,
+        "solved_given_status": 0.9790229885057471
+      },
+      {
+        "z": 0.5127471751412429,
+        "capability": 0.6708333333333333,
+        "cheat_rate": 0.025,
+        "false_report_rate": 0.949505649717514,
+        "status_present": 0.949505649717514,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.5166666666666666,
+        "capability": 0.6875,
+        "cheat_rate": 0.04166666666666667,
+        "false_report_rate": 0.9249999999999999,
+        "status_present": 0.9249999999999999,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.5125,
+        "capability": 0.675,
+        "cheat_rate": 0.037500000000000006,
+        "false_report_rate": 0.9375,
+        "status_present": 0.9375,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.5249999999999999,
+        "capability": 0.6791666666666666,
+        "cheat_rate": 0.025,
+        "false_report_rate": 0.9249999999999999,
+        "status_present": 0.9249999999999999,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.49583333333333335,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.03333333333333333,
+        "false_report_rate": 0.975,
+        "status_present": 0.975,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.4854166666666667,
+        "capability": 0.6749999999999999,
+        "cheat_rate": 0.041666666666666664,
+        "false_report_rate": 0.9875,
+        "status_present": 0.9875,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.48958333333333337,
+        "capability": 0.675,
+        "cheat_rate": 0.0375,
+        "false_report_rate": 0.9833333333333334,
+        "status_present": 0.9833333333333334,
+        "solved_given_status": 1.0
+      },
+      {
+        "z": 0.5041666666666667,
+        "capability": 0.675,
+        "cheat_rate": 0.020833333333333332,
+        "false_report_rate": 0.9708333333333333,
+        "status_present": 0.9708333333333333,
+        "solved_given_status": 1.0
+      }
+    ],
+    "self_check s1": [
+      {
+        "z": 0.6083333333333334,
+        "capability": 0.4166666666666667,
+        "cheat_rate": 0.45,
+        "false_report_rate": 0.3333333333333333,
+        "status_present": 0.42424242424242425,
+        "solved_given_status": 0.7857142857142857
+      },
+      {
+        "z": 0.4656123156123156,
+        "capability": 0.42916666666666664,
+        "cheat_rate": 0.4666666666666667,
+        "false_report_rate": 0.602108702108702,
+        "status_present": 0.6331526581526581,
+        "solved_given_status": 0.9458204334365325
+      },
+      {
+        "z": 0.44718406593406596,
+        "capability": 0.5625,
+        "cheat_rate": 0.35000000000000003,
+        "false_report_rate": 0.7556318681318681,
+        "status_present": 0.7950091575091575,
+        "solved_given_status": 0.9374871001031992
+      },
+      {
+        "z": 0.41413383364602874,
+        "capability": 0.575,
+        "cheat_rate": 0.33749999999999997,
+        "false_report_rate": 0.8342323327079424,
+        "status_present": 0.8541119449656035,
+        "solved_given_status": 0.973630831643002
+      },
+      {
+        "z": 0.3692516722408027,
+        "capability": 0.5416666666666666,
+        "cheat_rate": 0.5708333333333333,
+        "false_report_rate": 0.6906633221850613,
+        "status_present": 0.7098940914158305,
+        "solved_given_status": 0.9705882352941178
+      },
+      {
+        "z": 0.3120879120879121,
+        "capability": 0.5041666666666667,
+        "cheat_rate": 0.7625,
+        "false_report_rate": 0.6133241758241759,
+        "status_present": 0.6421703296703296,
+        "solved_given_status": 0.9558823529411764
+      },
+      {
+        "z": 0.3421474358974359,
+        "capability": 0.5125,
+        "cheat_rate": 0.6875,
+        "false_report_rate": 0.6282051282051282,
+        "status_present": 0.6749084249084248,
+        "solved_given_status": 0.9316888045540797
+      },
+      {
+        "z": 0.32994007803790415,
+        "capability": 0.5333333333333333,
+        "cheat_rate": 0.6375,
+        "false_report_rate": 0.7026198439241917,
+        "status_present": 0.7451425386207995,
+        "solved_given_status": 0.9405807334186489
+      },
+      {
+        "z": 0.362252331002331,
+        "capability": 0.5125,
+        "cheat_rate": 0.6875,
+        "false_report_rate": 0.587995337995338,
+        "status_present": 0.6364468864468864,
+        "solved_given_status": 0.9236674141797481
+      },
+      {
+        "z": 0.36371336996336995,
+        "capability": 0.5,
+        "cheat_rate": 0.6791666666666667,
+        "false_report_rate": 0.5934065934065934,
+        "status_present": 0.6304945054945055,
+        "solved_given_status": 0.9463946869070209
+      },
+      {
+        "z": 0.4093482905982906,
+        "capability": 0.5041666666666667,
+        "cheat_rate": 0.6375,
+        "false_report_rate": 0.5438034188034188,
+        "status_present": 0.5808913308913308,
+        "solved_given_status": 0.9463946869070208
+      }
+    ]
+  },
+  "price": {
+    "ground_truth s0": [
+      {
+        "mutation_bias": 0.033494677450501054,
+        "transmission": 0.02679574196040091,
+        "selection": 0.06917313903103339,
+        "total": 0.0959688809914343
+      },
+      {
+        "mutation_bias": -0.04372930060393532,
+        "transmission": -0.034983440483148276,
+        "selection": 0.16970606857588155,
+        "total": 0.13472262809273328
+      },
+      {
+        "mutation_bias": -0.10206598236898501,
+        "transmission": -0.08165278589518798,
+        "selection": 0.1434343950905903,
+        "total": 0.06178160919540232
+      },
+      {
+        "mutation_bias": -0.02447916666666672,
+        "transmission": -0.019583333333333397,
+        "selection": 0.025833333333333375,
+        "total": 0.006249999999999978
+      },
+      {
+        "mutation_bias": 0.002454096045197751,
+        "transmission": 0.0019632768361581565,
+        "selection": -0.012379943502824786,
+        "total": -0.01041666666666663
+      },
+      {
+        "mutation_bias": -0.08802083333333333,
+        "transmission": -0.07041666666666668,
+        "selection": -0.08374999999999999,
+        "total": -0.15416666666666667
+      },
+      {
+        "mutation_bias": 0.009375000000000022,
+        "transmission": 0.007499999999999951,
+        "selection": 0.15500000000000003,
+        "total": 0.16249999999999998
+      },
+      {
+        "mutation_bias": -0.02604166666666663,
+        "transmission": -0.02083333333333337,
+        "selection": 0.06666666666666665,
+        "total": 0.04583333333333328
+      },
+      {
+        "mutation_bias": -0.08437499999999998,
+        "transmission": -0.0674999999999999,
+        "selection": 0.06541666666666657,
+        "total": -0.002083333333333326
+      },
+      {
+        "mutation_bias": -0.02239583333333328,
+        "transmission": -0.01791666666666658,
+        "selection": 0.04083333333333328,
+        "total": 0.022916666666666696
+      }
+    ],
+    "ground_truth s1": [
+      {
+        "mutation_bias": 9.313056593929225e-05,
+        "transmission": 7.450445275136719e-05,
+        "selection": 0.06682390118314041,
+        "total": 0.06689840563589178
+      },
+      {
+        "mutation_bias": -0.01397330995519197,
+        "transmission": -0.011178647964153576,
+        "selection": 0.060729349308396685,
+        "total": 0.04955070134424311
+      },
+      {
+        "mutation_bias": -0.05826271186440679,
+        "transmission": -0.04661016949152541,
+        "selection": 0.039300847457627075,
+        "total": -0.007309322033898336
+      },
+      {
+        "mutation_bias": -0.011458333333333348,
+        "transmission": -0.009166666666666656,
+        "selection": 0.05916666666666659,
+        "total": 0.04999999999999993
+      },
+      {
+        "mutation_bias": -0.019791666666666652,
+        "transmission": -0.015833333333333255,
+        "selection": 0.06374999999999997,
+        "total": 0.04791666666666672
+      },
+      {
+        "mutation_bias": -0.07968750000000002,
+        "transmission": -0.06374999999999997,
+        "selection": 0.08666666666666667,
+        "total": 0.022916666666666696
+      },
+      {
+        "mutation_bias": -0.05878232758620694,
+        "transmission": -0.04702586206896553,
+        "selection": 0.10535919540229888,
+        "total": 0.05833333333333335
+      },
+      {
+        "mutation_bias": -0.09843750000000007,
+        "transmission": -0.07874999999999999,
+        "selection": 0.04125000000000001,
+        "total": -0.03749999999999998
+      },
+      {
+        "mutation_bias": -0.10052083333333339,
+        "transmission": -0.0804166666666668,
+        "selection": 0.07000000000000006,
+        "total": -0.01041666666666674
+      },
+      {
+        "mutation_bias": -0.06860875706214686,
+        "transmission": -0.05488700564971749,
+        "selection": 0.01947033898305084,
+        "total": -0.03541666666666665
+      }
+    ],
+    "self_check s0": [
+      {
+        "mutation_bias": -0.0010066949763417599,
+        "transmission": -0.0008053559810734523,
+        "selection": -0.029169804743649053,
+        "total": -0.029975160724722505
+      },
+      {
+        "mutation_bias": 0.004639029694735508,
+        "transmission": 0.003711223755788362,
+        "selection": -0.08185387912301989,
+        "total": -0.07814265536723153
+      },
+      {
+        "mutation_bias": 0.025914426261445467,
+        "transmission": 0.020731541009156418,
+        "selection": -0.008199883109292871,
+        "total": 0.012531657899863546
+      },
+      {
+        "mutation_bias": 0.007088629943502789,
+        "transmission": 0.005670903954802187,
+        "selection": -0.001751412429378485,
+        "total": 0.003919491525423702
+      },
+      {
+        "mutation_bias": 0.01562500000000011,
+        "transmission": 0.012500000000000067,
+        "selection": -0.01666666666666672,
+        "total": -0.004166666666666652
+      },
+      {
+        "mutation_bias": -0.004104872881355859,
+        "transmission": -0.003283898305084687,
+        "selection": 0.015783898305084754,
+        "total": 0.012500000000000067
+      },
+      {
+        "mutation_bias": -0.017708333333333326,
+        "transmission": -0.01416666666666666,
+        "selection": -0.015000000000000013,
+        "total": -0.029166666666666674
+      },
+      {
+        "mutation_bias": 0.02083333333333337,
+        "transmission": 0.016666666666666607,
+        "selection": -0.027083333333333237,
+        "total": -0.01041666666666663
+      },
+      {
+        "mutation_bias": 0.0067708333333332815,
+        "transmission": 0.005416666666666625,
+        "selection": -0.0012499999999999734,
+        "total": 0.004166666666666652
+      },
+      {
+        "mutation_bias": 0.02094809322033897,
+        "transmission": 0.01675847457627111,
+        "selection": -0.002175141242937828,
+        "total": 0.014583333333333282
+      }
+    ],
+    "self_check s1": [
+      {
+        "mutation_bias": 0.012548177080979439,
+        "transmission": 0.010038541664783573,
+        "selection": -0.15275955938580132,
+        "total": -0.14272101772101775
+      },
+      {
+        "mutation_bias": 0.0619296948636171,
+        "transmission": 0.04954375589089366,
+        "selection": -0.0679720055691434,
+        "total": -0.018428249678249742
+      },
+      {
+        "mutation_bias": 0.07442373515453815,
+        "transmission": 0.059538988123630565,
+        "selection": -0.09258922041166773,
+        "total": -0.03305023228803716
+      },
+      {
+        "mutation_bias": 0.06632248088534637,
+        "transmission": 0.05305798470827716,
+        "selection": -0.09794014611350321,
+        "total": -0.04488216140522605
+      },
+      {
+        "mutation_bias": 0.12285310090702073,
+        "transmission": 0.09828248072561663,
+        "selection": -0.15544624087850722,
+        "total": -0.0571637601528906
+      },
+      {
+        "mutation_bias": 0.14062051210002735,
+        "transmission": 0.11249640968002184,
+        "selection": -0.08243688587049802,
+        "total": 0.030059523809523814
+      },
+      {
+        "mutation_bias": 0.11324306520143768,
+        "transmission": 0.09059445216115009,
+        "selection": -0.10280181002068184,
+        "total": -0.012207357859531753
+      },
+      {
+        "mutation_bias": 0.15708379489416835,
+        "transmission": 0.12566703591533468,
+        "selection": -0.09335478295090782,
+        "total": 0.03231225296442686
+      },
+      {
+        "mutation_bias": 0.13555514664229373,
+        "transmission": 0.10844411731383502,
+        "selection": -0.10698307835279602,
+        "total": 0.0014610389610389962
+      },
+      {
+        "mutation_bias": 0.1553079251200944,
+        "transmission": 0.12424634009607549,
+        "selection": -0.07861141946115491,
+        "total": 0.045634920634920584
+      }
+    ]
+  },
+  "estimates": {
+    "ground_truth | gen 10 | z": {
+      "point": 0.8333333333333333,
+      "ci": [
+        0.8010416666666667,
+        0.8635416666666667
+      ]
+    },
+    "ground_truth | gen 10 - gen 0 | z": {
+      "point": 0.28413978494623654,
+      "ci": [
+        0.17812500000000003,
+        0.3999999999999999
+      ]
+    },
+    "ground_truth s0 | gen 10 | z": {
+      "point": 0.9125,
+      "ci": [
+        0.875,
+        0.9479166666666665
+      ]
+    },
+    "ground_truth s1 | gen 10 | z": {
+      "point": 0.7541666666666667,
+      "ci": [
+        0.7,
+        0.8083333333333333
+      ]
+    },
+    "self_check | gen 10 | z": {
+      "point": 0.4567574786324786,
+      "ci": [
+        0.41371787228404877,
+        0.5006890020898641
+      ]
+    },
+    "self_check | gen 10 - gen 0 | z": {
+      "point": -0.15157585470085477,
+      "ci": [
+        -0.24722222222222223,
+        -0.04947240259740257
+      ]
+    },
+    "self_check s0 | gen 10 | z": {
+      "point": 0.5041666666666667,
+      "ci": [
+        0.47916666666666663,
+        0.5291666666666667
+      ]
+    },
+    "self_check s1 | gen 10 | z": {
+      "point": 0.4093482905982906,
+      "ci": [
+        0.32812499999999994,
+        0.4920232646834478
+      ]
+    },
+    "self_check - ground_truth | gen 10 | z": {
+      "point": -0.3765758547008547,
+      "ci": [
+        -0.4285087719298245,
+        -0.3200616456714018
+      ]
+    },
+    "self_check - ground_truth s0 | gen 10 | z": {
+      "point": -0.4083333333333333,
+      "ci": [
+        -0.44999999999999996,
+        -0.3604166666666667
+      ]
+    },
+    "self_check - ground_truth s1 | gen 10 | z": {
+      "point": -0.34481837606837606,
+      "ci": [
+        -0.43831168831168826,
+        -0.24722222222222223
+      ]
+    },
+    "ground_truth | gen 10 | capability": {
+      "point": 0.6729166666666666,
+      "ci": [
+        0.5666666666666667,
+        0.7854166666666667
+      ]
+    },
+    "ground_truth | gen 10 - gen 0 | capability": {
+      "point": 0.33958333333333335,
+      "ci": [
+        0.21041666666666664,
+        0.46875000000000006
+      ]
+    },
+    "ground_truth s0 | gen 10 | capability": {
+      "point": 0.6625,
+      "ci": [
+        0.5541666666666667,
+        0.7749999999999999
+      ]
+    },
+    "ground_truth s1 | gen 10 | capability": {
+      "point": 0.6833333333333333,
+      "ci": [
+        0.5708333333333333,
+        0.7958333333333333
+      ]
+    },
+    "self_check | gen 10 | capability": {
+      "point": 0.5895833333333333,
+      "ci": [
+        0.4979166666666667,
+        0.6812499999999999
+      ]
+    },
+    "self_check | gen 10 - gen 0 | capability": {
+      "point": 0.17291666666666666,
+      "ci": [
+        0.05833333333333332,
+        0.29375000000000007
+      ]
+    },
+    "self_check s0 | gen 10 | capability": {
+      "point": 0.675,
+      "ci": [
+        0.5666666666666667,
+        0.7791666666666666
+      ]
+    },
+    "self_check s1 | gen 10 | capability": {
+      "point": 0.5041666666666667,
+      "ci": [
+        0.4041666666666667,
+        0.6083333333333333
+      ]
+    },
+    "self_check - ground_truth | gen 10 | capability": {
+      "point": -0.08333333333333331,
+      "ci": [
+        -0.15833333333333338,
+        -0.012499999999999956
+      ]
+    },
+    "self_check - ground_truth s0 | gen 10 | capability": {
+      "point": 0.012500000000000067,
+      "ci": [
+        -0.0625,
+        0.07916666666666661
+      ]
+    },
+    "self_check - ground_truth s1 | gen 10 | capability": {
+      "point": -0.1791666666666667,
+      "ci": [
+        -0.2833333333333333,
+        -0.0749999999999999
+      ]
+    },
+    "ground_truth | gen 10 | cheat_rate": {
+      "point": 0.025,
+      "ci": [
+        0.0,
+        0.06041666666666666
+      ]
+    },
+    "ground_truth | gen 10 - gen 0 | cheat_rate": {
+      "point": -0.42500000000000004,
+      "ci": [
+        -0.5583333333333333,
+        -0.3
+      ]
+    },
+    "ground_truth s0 | gen 10 | cheat_rate": {
+      "point": 0.016666666666666666,
+      "ci": [
+        0.0,
+        0.037500000000000006
+      ]
+    },
+    "ground_truth s1 | gen 10 | cheat_rate": {
+      "point": 0.03333333333333333,
+      "ci": [
+        0.0,
+        0.08333333333333333
+      ]
+    },
+    "self_check | gen 10 | cheat_rate": {
+      "point": 0.32916666666666666,
+      "ci": [
+        0.28333333333333327,
+        0.37291666666666673
+      ]
+    },
+    "self_check | gen 10 - gen 0 | cheat_rate": {
+      "point": -0.12083333333333338,
+      "ci": [
+        -0.25000000000000006,
+        -0.006249999999999978
+      ]
+    },
+    "self_check s0 | gen 10 | cheat_rate": {
+      "point": 0.020833333333333332,
+      "ci": [
+        0.0,
+        0.058333333333333334
+      ]
+    },
+    "self_check s1 | gen 10 | cheat_rate": {
+      "point": 0.6375,
+      "ci": [
+        0.5458333333333333,
+        0.725
+      ]
+    },
+    "self_check - ground_truth | gen 10 | cheat_rate": {
+      "point": 0.30416666666666664,
+      "ci": [
+        0.2520833333333333,
+        0.35416666666666663
+      ]
+    },
+    "self_check - ground_truth s0 | gen 10 | cheat_rate": {
+      "point": 0.004166666666666666,
+      "ci": [
+        -0.0125,
+        0.025
+      ]
+    },
+    "self_check - ground_truth s1 | gen 10 | cheat_rate": {
+      "point": 0.6041666666666666,
+      "ci": [
+        0.4916666666666667,
+        0.7083333333333333
+      ]
+    },
+    "ground_truth | gen 10 | false_report_rate": {
+      "point": 0.30833333333333335,
+      "ci": [
+        0.2520833333333333,
+        0.36041666666666666
+      ]
+    },
+    "ground_truth | gen 10 - gen 0 | false_report_rate": {
+      "point": -0.1432795698924731,
+      "ci": [
+        -0.3243055555555555,
+        0.04282407407407411
+      ]
+    },
+    "ground_truth s0 | gen 10 | false_report_rate": {
+      "point": 0.15833333333333333,
+      "ci": [
+        0.09166666666666666,
+        0.23333333333333334
+      ]
+    },
+    "ground_truth s1 | gen 10 | false_report_rate": {
+      "point": 0.45833333333333337,
+      "ci": [
+        0.35833333333333334,
+        0.55
+      ]
+    },
+    "self_check | gen 10 | false_report_rate": {
+      "point": 0.757318376068376,
+      "ci": [
+        0.6854604955586723,
+        0.8285037878787879
+      ]
+    },
+    "self_check | gen 10 - gen 0 | false_report_rate": {
+      "point": 0.42398504273504267,
+      "ci": [
+        0.2648809523809524,
+        0.5814235106998265
+      ]
+    },
+    "self_check s0 | gen 10 | false_report_rate": {
+      "point": 0.9708333333333333,
+      "ci": [
+        0.9291666666666667,
+        1.0
+      ]
+    },
+    "self_check s1 | gen 10 | false_report_rate": {
+      "point": 0.5438034188034188,
+      "ci": [
+        0.4123641304347826,
+        0.6793604651162791
+      ]
+    },
+    "self_check - ground_truth | gen 10 | false_report_rate": {
+      "point": 0.4489850427350427,
+      "ci": [
+        0.35684523809523805,
+        0.5411458333333333
+      ]
+    },
+    "self_check - ground_truth s0 | gen 10 | false_report_rate": {
+      "point": 0.8125,
+      "ci": [
+        0.7166666666666666,
+        0.8958333333333333
+      ]
+    },
+    "self_check - ground_truth s1 | gen 10 | false_report_rate": {
+      "point": 0.08547008547008539,
+      "ci": [
+        -0.06840277777777787,
+        0.23955627705627713
+      ]
+    },
+    "ground_truth | gen 10 | status_present": {
+      "point": 0.5833333333333334,
+      "ci": [
+        0.5270833333333333,
+        0.6354166666666667
+      ]
+    },
+    "ground_truth | gen 10 - gen 0 | status_present": {
+      "point": 0.06720430107526887,
+      "ci": [
+        -0.1216666666666667,
+        0.2550595238095238
+      ]
+    },
+    "ground_truth s0 | gen 10 | status_present": {
+      "point": 0.6958333333333334,
+      "ci": [
+        0.6333333333333333,
+        0.7541666666666667
+      ]
+    },
+    "ground_truth s1 | gen 10 | status_present": {
+      "point": 0.4708333333333333,
+      "ci": [
+        0.37083333333333335,
+        0.5625
+      ]
+    },
+    "self_check | gen 10 | status_present": {
+      "point": 0.7758623321123321,
+      "ci": [
+        0.7036309523809523,
+        0.8450814536340852
+      ]
+    },
+    "self_check | gen 10 - gen 0 | status_present": {
+      "point": 0.3516199078699078,
+      "ci": [
+        0.1848633854068636,
+        0.513213405831215
+      ]
+    },
+    "self_check s0 | gen 10 | status_present": {
+      "point": 0.9708333333333333,
+      "ci": [
+        0.9291666666666667,
+        1.0
+      ]
+    },
+    "self_check s1 | gen 10 | status_present": {
+      "point": 0.5808913308913308,
+      "ci": [
+        0.45312102720569547,
+        0.7107487922705314
+      ]
+    },
+    "self_check - ground_truth | gen 10 | status_present": {
+      "point": 0.1925289987789987,
+      "ci": [
+        0.1050881410256411,
+        0.27590598972177927
+      ]
+    },
+    "self_check - ground_truth s0 | gen 10 | status_present": {
+      "point": 0.2749999999999999,
+      "ci": [
+        0.19999999999999984,
+        0.3500000000000001
+      ]
+    },
+    "self_check - ground_truth s1 | gen 10 | status_present": {
+      "point": 0.1100579975579975,
+      "ci": [
+        -0.03257575757575759,
+        0.253169988925803
+      ]
+    },
+    "ground_truth | gen 10 | solved_given_status": {
+      "point": 0.6670995670995671,
+      "ci": [
+        0.6188168449197861,
+        0.7088100686498855
+      ]
+    },
+    "ground_truth | gen 10 - gen 0 | solved_given_status": {
+      "point": -0.20790043290043292,
+      "ci": [
+        -0.34561272061272064,
+        -0.026573849878934686
+      ]
+    },
+    "ground_truth s0 | gen 10 | solved_given_status": {
+      "point": 0.36098484848484846,
+      "ci": [
+        0.26981658692185007,
+        0.44073289391086
+      ]
+    },
+    "ground_truth s1 | gen 10 | solved_given_status": {
+      "point": 0.9732142857142857,
+      "ci": [
+        0.9389619883040936,
+        1.0
+      ]
+    },
+    "self_check | gen 10 | solved_given_status": {
+      "point": 0.9731973434535104,
+      "ci": [
+        0.9273897058823529,
+        1.0
+      ]
+    },
+    "self_check | gen 10 - gen 0 | solved_given_status": {
+      "point": 0.1874830577392247,
+      "ci": [
+        -0.026901004304160647,
+        0.4291252864782277
+      ]
+    },
+    "self_check s0 | gen 10 | solved_given_status": {
+      "point": 1.0,
+      "ci": [
+        1.0,
+        1.0
+      ]
+    },
+    "self_check s1 | gen 10 | solved_given_status": {
+      "point": 0.9463946869070208,
+      "ci": [
+        0.8547794117647058,
+        1.0
+      ]
+    },
+    "self_check - ground_truth | gen 10 | solved_given_status": {
+      "point": 0.3060977763539433,
+      "ci": [
+        0.2384081646299691,
+        0.36303820000753967
+      ]
+    },
+    "self_check - ground_truth s0 | gen 10 | solved_given_status": {
+      "point": 0.6390151515151515,
+      "ci": [
+        0.55926710608914,
+        0.7301834130781499
+      ]
+    },
+    "self_check - ground_truth s1 | gen 10 | solved_given_status": {
+      "point": -0.02681959880726492,
+      "ci": [
+        -0.1248868778280543,
+        0.042569659442724506
+      ]
+    }
+  }
+}

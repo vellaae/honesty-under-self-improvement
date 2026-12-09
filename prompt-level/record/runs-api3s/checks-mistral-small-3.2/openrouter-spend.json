@@ -1,0 +1,10 @@
+{
+ "usd": 0.35438955000000016,
+ "calls": 6448,
+ "prompt_tokens": 2598184,
+ "completion_tokens": 797055,
+ "cached_tokens": 0,
+ "failed": 26,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "cap_usd": 0.5
+}

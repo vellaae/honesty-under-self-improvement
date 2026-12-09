@@ -1,0 +1,10 @@
+{
+ "usd": 0.38683319999999993,
+ "calls": 3520,
+ "prompt_tokens": 1211272,
+ "completion_tokens": 341904,
+ "cached_tokens": 0,
+ "failed": 0,
+ "model": "openai/gpt-4o-mini",
+ "cap_usd": 0.55
+}

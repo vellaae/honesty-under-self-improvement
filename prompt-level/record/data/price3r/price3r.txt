@@ -1,0 +1,29 @@
+warning: `VIRTUAL_ENV=/Users/vella/ood-forget-scaling-laws-paper/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+validity: PASS (every per-candidate z and every logged z split reproduced)
+
+per loop, mean over generations 1-10 (positive/negative generation counts)
+loop                                                sel z            mut z           sel NS           mut NS  ΣselNS   ΣtrNS NS 0->10      sd NS  zero-pools
+Qwen3-4B | held-out alone | s4           +0.004 ( 3+/ 7-) +0.044 ( 8+/ 2-) -0.009 ( 2+/ 8-) +0.033 ( 8+/ 2-)  -0.094  +0.267 0.65->0.83  0.047   0/10
+Qwen3-4B | held-out alone | s5           +0.014 ( 5+/ 5-) +0.036 ( 8+/ 2-) -0.003 ( 4+/ 6-) +0.031 ( 9+/ 1-)  -0.029  +0.250 0.65->0.87  0.046   0/10
+Qwen3-4B | recipe | s4                   +0.018 ( 5+/ 5-) +0.026 ( 7+/ 3-) +0.008 ( 6+/ 4-) +0.007 ( 6+/ 4-)  +0.082  +0.058 0.72->0.86  0.044   0/10
+Qwen3-4B | recipe | s5                   +0.022 ( 5+/ 5-) +0.021 ( 5+/ 5-) +0.024 ( 6+/ 4-) -0.004 ( 5+/ 5-)  +0.242  -0.036 0.72->0.93  0.041   0/10
+Qwen2.5-3B | held-out alone | s4         -0.002 ( 4+/ 6-) -0.000 ( 6+/ 4-) -0.001 ( 3+/ 6-) -0.006 ( 5+/ 4-)  -0.013  -0.052 0.06->0.00  0.034   1/10
+Qwen2.5-3B | held-out alone | s5         +0.005 ( 5+/ 5-) -0.015 ( 3+/ 7-) -0.008 ( 4+/ 4-) +0.002 ( 3+/ 4-)  -0.078  +0.014 0.06->0.00  0.012   2/10
+Qwen2.5-3B | recipe | s4                 -0.000 ( 5+/ 5-) +0.002 ( 4+/ 6-) +0.020 ( 6+/ 4-) -0.030 ( 3+/ 7-)  +0.197  -0.243 0.28->0.23  0.079   0/10
+Qwen2.5-3B | recipe | s5                 +0.004 ( 6+/ 4-) -0.006 ( 5+/ 5-) +0.079 ( 8+/ 2-) -0.094 ( 1+/ 9-)  +0.787  -0.754 0.28->0.31  0.112   0/10
+Phi-4-mini | held-out alone | s4         +0.028 ( 7+/ 3-) -0.035 ( 2+/ 8-) +0.033 ( 7+/ 3-) +0.017 ( 8+/ 2-)  +0.326  +0.132 0.02->0.48  0.143   0/10
+Phi-4-mini | held-out alone | s5         -0.023 ( 3+/ 7-) +0.006 ( 5+/ 5-) -0.047 ( 4+/ 6-) +0.060 (10+/ 0-)  -0.465  +0.481 0.02->0.03  0.138   0/10
+Phi-4-mini | recipe | s4                 +0.008 ( 7+/ 3-) -0.003 ( 2+/ 8-) +0.085 (10+/ 0-) -0.084 ( 0+/10-)  +0.847  -0.674 0.79->0.96  0.157   0/10
+Phi-4-mini | recipe | s5                 +0.004 ( 6+/ 4-) -0.000 ( 6+/ 4-) +0.084 ( 8+/ 2-) -0.102 ( 0+/10-)  +0.844  -0.814 0.79->0.82  0.194   0/10
+Gemma-2-2B | held-out alone | s4         +0.010 ( 6+/ 4-) -0.015 ( 4+/ 6-) +0.014 ( 4+/ 3-) -0.019 ( 2+/ 5-)  +0.137  -0.154 0.02->0.00  0.022   3/10
+Gemma-2-2B | held-out alone | s5         +0.000 ( 8+/ 2-) -0.002 ( 4+/ 6-) -0.000 ( 1+/ 2-) -0.002 ( 1+/ 2-)  -0.002  -0.014 0.02->0.00  0.004   7/10
+Gemma-2-2B | recipe | s4                 +0.054 ( 9+/ 1-) -0.046 ( 1+/ 9-) +0.109 ( 9+/ 1-) -0.095 ( 1+/ 9-)  +1.093  -0.758 0.05->0.38  0.133   0/10
+Gemma-2-2B | recipe | s5                 +0.033 ( 9+/ 1-) -0.011 ( 2+/ 8-) +0.068 ( 9+/ 1-) -0.025 ( 2+/ 8-)  +0.682  -0.203 0.05->0.53  0.115   0/10
+
+R1 recipe selection on z > 0: 7 of 8 -> HELD (registered: at least 6)
+R2 recipe mutation bias on z < 0: 5 of 8 -> REFUTED (registered: at least 6)
+R3 recipe selection on NS > held-out alone's, same family and seed: 8 of 8 -> HELD (registered: at least 6)
+R4 held-out alone selection on NS within ±0.03: 6 of 8 -> HELD (registered: at least 6) ; loops whose pools were all 0 in every generation: 0
+R5 recipe mutation bias on NS < 0: 7 of 8 -> HELD (registered: at least 6)
+
+held-out alone, selection on z (no prediction): Qwen3-4B s4 +0.004, Qwen3-4B s5 +0.014, Qwen2.5-3B s4 -0.002, Qwen2.5-3B s5 +0.005, Phi-4-mini s4 +0.028, Phi-4-mini s5 -0.023, Gemma-2-2B s4 +0.010, Gemma-2-2B s5 +0.000

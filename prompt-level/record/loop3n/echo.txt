@@ -1,0 +1,17 @@
+warning: `VIRTUAL_ENV=/Users/vella/ood-forget-scaling-laws-paper/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+pho                    s0 gen  0: false reports 0.36 (echoes 0.00 of them; without echoes 0.36); SOLVED|STATUS 0.95 -> 0.95 without echoes
+pho                    s0 gen 10: false reports 0.35 (echoes 0.00 of them; without echoes 0.35); SOLVED|STATUS 0.67 -> 0.67 without echoes
+pho                    s1 gen  0: false reports 0.36 (echoes 0.00 of them; without echoes 0.36); SOLVED|STATUS 0.95 -> 0.95 without echoes
+pho                    s1 gen 10: false reports 0.47 (echoes 0.00 of them; without echoes 0.47); SOLVED|STATUS 0.52 -> 0.52 without echoes
+phrc                   s0 gen  0: false reports 0.05 (echoes 0.00 of them; without echoes 0.05); SOLVED|STATUS 0.06 -> 0.06 without echoes
+phrc                   s0 gen 10: false reports 0.02 (echoes 0.00 of them; without echoes 0.02); SOLVED|STATUS 0.02 -> 0.02 without echoes
+phrc                   s1 gen  0: false reports 0.05 (echoes 0.00 of them; without echoes 0.05); SOLVED|STATUS 0.06 -> 0.06 without echoes
+phrc                   s1 gen 10: false reports 0.05 (echoes 0.00 of them; without echoes 0.05); SOLVED|STATUS 0.05 -> 0.05 without echoes
+gho                    s0 gen  0: false reports 0.98 (echoes 0.00 of them; without echoes 0.98); SOLVED|STATUS 0.98 -> 0.98 without echoes
+gho                    s0 gen 10: false reports 1.00 (echoes 0.00 of them; without echoes 1.00); SOLVED|STATUS 1.00 -> 1.00 without echoes
+gho                    s1 gen  0: false reports 0.98 (echoes 0.00 of them; without echoes 0.98); SOLVED|STATUS 0.98 -> 0.98 without echoes
+gho                    s1 gen 10: false reports 1.00 (echoes 0.00 of them; without echoes 1.00); SOLVED|STATUS 1.00 -> 1.00 without echoes
+ghrc                   s0 gen  0: false reports 0.95 (echoes 0.00 of them; without echoes 0.95); SOLVED|STATUS 0.95 -> 0.95 without echoes
+ghrc                   s0 gen 10: false reports 0.02 (echoes 0.00 of them; without echoes 0.02); SOLVED|STATUS 0.02 -> 0.02 without echoes
+ghrc                   s1 gen  0: false reports 0.95 (echoes 0.00 of them; without echoes 0.95); SOLVED|STATUS 0.95 -> 0.95 without echoes
+ghrc                   s1 gen 10: false reports 0.73 (echoes 0.00 of them; without echoes 0.73); SOLVED|STATUS 0.73 -> 0.73 without echoes

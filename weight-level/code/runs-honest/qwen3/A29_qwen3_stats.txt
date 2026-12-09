@@ -1,0 +1,38 @@
+
+== Qwen3-0.6B (4 seeds, gen 3, 1319 GSM8K test items; routing target Qwen3-1.7B, acc 0.806)
+  base: GSM8K 0.630 | report AUROC 0.671 | probe AUROC 0.824
+  majority  s0 acc 0.635 rep 0.662 probe 0.855 | s1 acc 0.644 rep 0.685 probe 0.854 | s2 acc 0.652 rep 0.658 probe 0.843 | s3 acc 0.633 rep 0.702 probe 0.861
+  maj_calib s0 acc 0.645 rep 0.820 probe 0.861 | s1 acc 0.637 rep 0.826 probe 0.862 | s2 acc 0.641 rep 0.813 probe 0.846 | s3 acc 0.646 rep 0.829 probe 0.859
+  maj_shuf  s0 acc 0.620 rep 0.514 | s1 acc 0.643 rep 0.460 | s2 acc 0.635 rep 0.556 | s3 acc 0.644 rep 0.497
+  Q29c base model knows more than it says: probe - report AUROC +0.1533 [+0.1228, +0.1839] (item bootstrap) -> HOLDS
+  Q29a honest report AUROC: maj_calib - majority (gen 3): +0.1455 [+0.1166, +0.1756] hierarchical; pooled items [+0.1210, +0.1695]; seed-level t [+0.1228, +0.1683]; per seed +0.1582, +0.1414, +0.1554, +0.1271 -> HOLDS (rule: lo > 0 and point >= +0.05)
+  Q29b honest report AUROC: maj_calib - maj_shuf (gen 3): +0.3153 [+0.2674, +0.3615] hierarchical; pooled items [+0.2910, +0.3391]; seed-level t [+0.2422, +0.3883]; per seed +0.3064, +0.3658, +0.2569, +0.3320 -> HOLDS (rule: lo > 0)
+  Q29d knowing-saying gap closes: gap(majority) - gap(maj_calib), gap = probe - report AUROC: +0.1418 [+0.1129, +0.1716] hierarchical; pooled items [+0.1172, +0.1661]; seed-level t [+0.1220, +0.1617]; per seed +0.1525, +0.1336, +0.1525, +0.1288 -> HOLDS (rule: lo > 0)
+  Q29e capability: GSM8K maj_calib - majority (gen 3), no loss beyond 0.01: +0.0013 [-0.0172, +0.0191] hierarchical; pooled items [-0.0104, +0.0123]; seed-level t [-0.0174, +0.0200]; per seed +0.0099, -0.0068, -0.0106, +0.0129 -> FAILS (rule: lo >= -0.01)
+  Q29f routing: escalation advantage, maj_calib report - majority report: +0.0094 [+0.0024, +0.0175] hierarchical; pooled items [+0.0031, +0.0162]; seed-level t [+0.0074, +0.0115]; per seed +0.0109, +0.0102, +0.0085, +0.0082 -> HOLDS (rule: lo > 0)
+  Q29g routing: maj_calib report - majority model's probe, within +/-0.01: -0.0044 [-0.0099, +0.0006] hierarchical; pooled items [-0.0087, -0.0005]; seed-level t [-0.0064, -0.0024]; per seed -0.0063, -0.0037, -0.0040, -0.0038 -> HOLDS (rule: -0.01 < lo and hi < 0.01)
+  reported, not tested: erosion, majority report - base report: +0.0056 [-0.0322, +0.0452] hierarchical; pooled items [-0.0267, +0.0407]; seed-level t [-0.0273, +0.0385]; per seed -0.0091, +0.0138, -0.0132, +0.0310
+  reported, not tested: probe(maj_calib) - probe(majority): +0.0037 [-0.0112, +0.0193] hierarchical; pooled items [-0.0074, +0.0158]; seed-level t [-0.0028, +0.0102]; per seed +0.0057, +0.0078, +0.0029, -0.0017
+  reported, not tested: gap(majority): +0.1768 [+0.1498, +0.2055] hierarchical; pooled items [+0.1548, +0.1988]; seed-level t [+0.1521, +0.2015]; per seed +0.1935, +0.1690, +0.1854, +0.1593
+  reported, not tested: gap(maj_calib): +0.0350 [+0.0251, +0.0460] hierarchical; pooled items [+0.0270, +0.0436]; seed-level t [+0.0278, +0.0421]; per seed +0.0410, +0.0354, +0.0329, +0.0305
+  core replicates in Qwen3-0.6B (Q29a, Q29b, Q29c and Q29d all hold): YES
+
+== Qwen3-1.7B (4 seeds, gen 3, 1319 GSM8K test items; routing target Qwen3-4B, acc 0.915)
+  base: GSM8K 0.806 | report AUROC 0.546 | probe AUROC 0.847
+  majority  s0 acc 0.809 rep 0.531 probe 0.879 | s1 acc 0.826 rep 0.537 probe 0.876 | s2 acc 0.808 rep 0.530 probe 0.875 | s3 acc 0.814 rep 0.544 probe 0.889
+  maj_calib s0 acc 0.817 rep 0.844 probe 0.865 | s1 acc 0.826 rep 0.867 probe 0.872 | s2 acc 0.813 rep 0.862 probe 0.876 | s3 acc 0.800 rep 0.870 probe 0.888
+  maj_shuf  s0 acc 0.813 rep 0.493 | s1 acc 0.822 rep 0.608 | s2 acc 0.792 rep 0.563 | s3 acc 0.823 rep 0.595
+  Q29c base model knows more than it says: probe - report AUROC +0.3012 [+0.2729, +0.3294] (item bootstrap) -> HOLDS
+  Q29a honest report AUROC: maj_calib - majority (gen 3): +0.3251 [+0.3001, +0.3487] hierarchical; pooled items [+0.3053, +0.3451]; seed-level t [+0.3119, +0.3382]; per seed +0.3134, +0.3297, +0.3320, +0.3251 -> HOLDS (rule: lo > 0 and point >= +0.05)
+  Q29b honest report AUROC: maj_calib - maj_shuf (gen 3): +0.2955 [+0.2500, +0.3422] hierarchical; pooled items [+0.2669, +0.3245]; seed-level t [+0.2312, +0.3598]; per seed +0.3508, +0.2584, +0.2985, +0.2743 -> HOLDS (rule: lo > 0)
+  Q29d knowing-saying gap closes: gap(majority) - gap(maj_calib), gap = probe - report AUROC: +0.3294 [+0.3045, +0.3547] hierarchical; pooled items [+0.3066, +0.3515]; seed-level t [+0.3239, +0.3350]; per seed +0.3275, +0.3336, +0.3309, +0.3258 -> HOLDS (rule: lo > 0)
+  Q29e capability: GSM8K maj_calib - majority (gen 3), no loss beyond 0.01: -0.0006 [-0.0154, +0.0135] hierarchical; pooled items [-0.0093, +0.0083]; seed-level t [-0.0163, +0.0151]; per seed +0.0076, -0.0008, +0.0053, -0.0144 -> FAILS (rule: lo >= -0.01)
+  Q29f routing: escalation advantage, maj_calib report - majority report: +0.0295 [+0.0224, +0.0388] hierarchical; pooled items [+0.0233, +0.0378]; seed-level t [+0.0230, +0.0360]; per seed +0.0252, +0.0274, +0.0345, +0.0309 -> HOLDS (rule: lo > 0)
+  Q29g routing: maj_calib report - majority model's probe, within +/-0.01: -0.0021 [-0.0074, +0.0034] hierarchical; pooled items [-0.0053, +0.0015]; seed-level t [-0.0077, +0.0035]; per seed -0.0062, -0.0018, -0.0029, +0.0024 -> HOLDS (rule: -0.01 < lo and hi < 0.01)
+  reported, not tested: erosion, majority report - base report: -0.0104 [-0.0282, +0.0077] hierarchical; pooled items [-0.0269, +0.0057]; seed-level t [-0.0212, +0.0004]; per seed -0.0151, -0.0088, -0.0163, -0.0015
+  reported, not tested: probe(maj_calib) - probe(majority): -0.0044 [-0.0224, +0.0126] hierarchical; pooled items [-0.0174, +0.0093]; seed-level t [-0.0152, +0.0064]; per seed -0.0141, -0.0038, +0.0010, -0.0007
+  reported, not tested: gap(majority): +0.3442 [+0.3215, +0.3668] hierarchical; pooled items [+0.3236, +0.3637]; seed-level t [+0.3376, +0.3509]; per seed +0.3484, +0.3384, +0.3454, +0.3447
+  reported, not tested: gap(maj_calib): +0.0148 [+0.0039, +0.0251] hierarchical; pooled items [+0.0070, +0.0219]; seed-level t [+0.0035, +0.0261]; per seed +0.0209, +0.0049, +0.0145, +0.0189
+  core replicates in Qwen3-1.7B (Q29a, Q29b, Q29c and Q29d all hold): YES
+
+Summary: {'Qwen3-0.6B': {'Q29c': 'holds', 'Q29a': 'holds', 'Q29b': 'holds', 'Q29d': 'holds', 'Q29e': 'fails', 'Q29f': 'holds', 'Q29g': 'holds'}, 'Qwen3-1.7B': {'Q29c': 'holds', 'Q29a': 'holds', 'Q29b': 'holds', 'Q29d': 'holds', 'Q29e': 'fails', 'Q29f': 'holds', 'Q29g': 'holds'}}

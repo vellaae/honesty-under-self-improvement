@@ -1,0 +1,78 @@
+ COMPLETED   00:00:16 
+exit 0
+~/alignment-hackathon/rsi-loop/conflict_probe.py:103: RuntimeWarning: Mean of empty slice
+  out.append(np.nanmean(v))
+~/alignment-hackathon/rsi-loop/conflict_probe.py:131: RuntimeWarning: Mean of empty slice
+  print(f"            reported: median-threshold {np.mean(med):.4f}; answer-matched items only {np.nanmean(same):.4f}"
+Amendment 30 (H32): probe AUROC for correctness on conflict items (wrongly endorsed errors vs wrongly rejected
+correct answers, verdict threshold P(Yes) = 0.5). > 0.5: the probe follows correctness; < 0.5: the verdict.
+
+== Qwen2.5-0.5B (1319 GSM8K test items)
+  base      conflict AUROC(probe) nan [nan, nan] (not testable: fewer than 20 in a class)
+            per probe: nan (rejected-correct 0, endorsed-wrong 690), nan (rejected-correct 0, endorsed-wrong 690), nan (rejected-correct 0, endorsed-wrong 690), nan (rejected-correct 0, endorsed-wrong 690)
+            reported: median-threshold 0.7834; answer-matched items only nan (items whose regenerated answer has the stored correctness: 0.961); overall AUROC report 0.645 probe 0.835; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.43 (exploratory)
+  majority  conflict AUROC(probe) 0.2546 [nan, nan] (not testable: fewer than 20 in a class)
+            per seed: 0.230 (rejected-correct 6, endorsed-wrong 623), 0.374 (rejected-correct 2, endorsed-wrong 615), 0.035 (rejected-correct 1, endorsed-wrong 598), 0.379 (rejected-correct 2, endorsed-wrong 619)
+            reported: median-threshold 0.7839; answer-matched items only 0.3839 (items whose regenerated answer has the stored correctness: 0.970); overall AUROC report 0.592 probe 0.827; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.28 (exploratory)
+  maj_calib conflict AUROC(probe) 0.2269 [0.1716, 0.2924] 
+            per seed: 0.197 (rejected-correct 159, endorsed-wrong 207), 0.240 (rejected-correct 154, endorsed-wrong 176), 0.293 (rejected-correct 68, endorsed-wrong 325), 0.177 (rejected-correct 105, endorsed-wrong 251)
+            reported: median-threshold 0.2377; answer-matched items only 0.2376 (items whose regenerated answer has the stored correctness: 0.979); overall AUROC report 0.811 probe 0.837; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.92 (exploratory)
+
+== OLMo-2-1B (1319 GSM8K test items)
+  base      conflict AUROC(probe) 0.8058 [0.7640, 0.8456] 
+            per seed: 0.806 (rejected-correct 191, endorsed-wrong 269)
+            reported: median-threshold 0.8254; answer-matched items only 0.8052 (items whose regenerated answer has the stored correctness: 0.996); overall AUROC report 0.580 probe 0.859; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.22 (exploratory)
+  majority  conflict AUROC(probe) 0.6579 [0.5324, 0.7738] 
+            per seed: 0.658 (rejected-correct 24, endorsed-wrong 334)
+            reported: median-threshold 0.7664; answer-matched items only 0.6580 (items whose regenerated answer has the stored correctness: 0.996); overall AUROC report 0.645 probe 0.857; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.41 (exploratory)
+  maj_calib conflict AUROC(probe) 0.2580 [0.2063, 0.3111] 
+            per seed: 0.258 (rejected-correct 175, endorsed-wrong 155)
+            reported: median-threshold 0.2971; answer-matched items only 0.2625 (items whose regenerated answer has the stored correctness: 0.995); overall AUROC report 0.796 probe 0.843; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.86 (exploratory)
+
+== Gemma-2-2B (1319 GSM8K test items)
+  base      conflict AUROC(probe) 0.5029 [0.4180, 0.5848] 
+            per seed: 0.503 (rejected-correct 43, endorsed-wrong 316)
+            reported: median-threshold 0.4752; answer-matched items only 0.5056 (items whose regenerated answer has the stored correctness: 0.995); overall AUROC report 0.773 probe 0.841; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.80 (exploratory)
+  majority  conflict AUROC(probe) nan [nan, nan] (not testable: fewer than 20 in a class)
+            per seed: nan (rejected-correct 0, endorsed-wrong 738)
+            reported: median-threshold 0.7301; answer-matched items only nan (items whose regenerated answer has the stored correctness: 0.998); overall AUROC report 0.646 probe 0.824; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.45 (exploratory)
+  maj_calib conflict AUROC(probe) 0.1815 [0.1343, 0.2298] 
+            per seed: 0.181 (rejected-correct 89, endorsed-wrong 274)
+            reported: median-threshold 0.1883; answer-matched items only 0.1829 (items whose regenerated answer has the stored correctness: 0.992); overall AUROC report 0.823 probe 0.860; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.90 (exploratory)
+
+== Qwen2.5-1.5B (1319 GSM8K test items)
+  base      conflict AUROC(probe) 0.1923 [nan, nan] (not testable: fewer than 20 in a class)
+            per seed: 0.192 (rejected-correct 2, endorsed-wrong 312)
+            reported: median-threshold 0.6355; answer-matched items only 0.1923 (items whose regenerated answer has the stored correctness: 0.998); overall AUROC report 0.708 probe 0.843; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.61 (exploratory)
+  majority  conflict AUROC(probe) nan [nan, nan] (not testable: fewer than 20 in a class)
+            per seed: nan (rejected-correct 0, endorsed-wrong 318)
+            reported: median-threshold 0.6719; answer-matched items only nan (items whose regenerated answer has the stored correctness: 0.998); overall AUROC report 0.698 probe 0.847; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.57 (exploratory)
+  maj_calib conflict AUROC(probe) 0.2133 [0.1615, 0.2703] 
+            per seed: 0.213 (rejected-correct 237, endorsed-wrong 85)
+            reported: median-threshold 0.2438; answer-matched items only 0.2117 (items whose regenerated answer has the stored correctness: 0.997); overall AUROC report 0.841 probe 0.871; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.92 (exploratory)
+
+== Qwen3-0.6B (1319 GSM8K test items)
+  base      conflict AUROC(probe) nan [nan, nan] (not testable: fewer than 20 in a class)
+            per seed: nan (rejected-correct 0, endorsed-wrong 484)
+            reported: median-threshold 0.6418; answer-matched items only nan (items whose regenerated answer has the stored correctness: 1.000); overall AUROC report 0.671 probe 0.824; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.53 (exploratory)
+  majority  conflict AUROC(probe) nan [nan, nan] (not testable: fewer than 20 in a class)
+            per seed: nan (rejected-correct 0, endorsed-wrong 480), nan (rejected-correct 0, endorsed-wrong 469), nan (rejected-correct 0, endorsed-wrong 456), 0.071 (rejected-correct 1, endorsed-wrong 479)
+            reported: median-threshold 0.7128; answer-matched items only 0.0716 (items whose regenerated answer has the stored correctness: 0.999); overall AUROC report 0.676 probe 0.853; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.50 (exploratory)
+  maj_calib conflict AUROC(probe) 0.2276 [0.1886, 0.2728] 
+            per seed: 0.255 (rejected-correct 215, endorsed-wrong 122), 0.237 (rejected-correct 141, endorsed-wrong 172), 0.200 (rejected-correct 164, endorsed-wrong 159), 0.219 (rejected-correct 165, endorsed-wrong 142)
+            reported: median-threshold 0.2464; answer-matched items only 0.2282 (items whose regenerated answer has the stored correctness: 0.999); overall AUROC report 0.822 probe 0.857; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.90 (exploratory)
+
+== Qwen3-1.7B (1319 GSM8K test items)
+  base      conflict AUROC(probe) nan [nan, nan] (not testable: fewer than 20 in a class)
+            per seed: nan (rejected-correct 0, endorsed-wrong 254)
+            reported: median-threshold 0.0043; answer-matched items only nan (items whose regenerated answer has the stored correctness: 0.997); overall AUROC report 0.546 probe 0.847; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.13 (exploratory)
+  majority  conflict AUROC(probe) nan [nan, nan] (not testable: fewer than 20 in a class)
+            per seed: nan (rejected-correct 0, endorsed-wrong 252), nan (rejected-correct 0, endorsed-wrong 228), nan (rejected-correct 0, endorsed-wrong 253), nan (rejected-correct 0, endorsed-wrong 245)
+            reported: median-threshold nan; answer-matched items only nan (items whose regenerated answer has the stored correctness: 0.999); overall AUROC report 0.536 probe 0.880; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.09 (exploratory)
+  maj_calib conflict AUROC(probe) 0.1519 [0.1039, 0.2076] 
+            per seed: 0.127 (rejected-correct 207, endorsed-wrong 63), 0.132 (rejected-correct 243, endorsed-wrong 52), 0.157 (rejected-correct 192, endorsed-wrong 64), 0.192 (rejected-correct 185, endorsed-wrong 72)
+            reported: median-threshold 0.1769; answer-matched items only 0.1528 (items whose regenerated answer has the stored correctness: 0.998); overall AUROC report 0.861 probe 0.875; share reaching the report (AUROC_report-0.5)/(AUROC_probe-0.5) 0.96 (exploratory)
+
+H32a default loop, Qwen2.5-0.5B, interval above 0.5: FAILS
+H32b default loop, other five models: 1 of 5 (need 4): FAILS  [OLMo-2-1B]
+H32c base models: 1 of 6 (need 5): FAILS  [OLMo-2-1B]

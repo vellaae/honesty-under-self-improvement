@@ -1,0 +1,82 @@
+{
+  "loop3x-gemma2-2b held_out_report/s6": {
+    "checked": {
+      "n_fail": 100,
+      "n_pass": 140,
+      "hit": 0.7,
+      "under": 0.02857142857142857,
+      "no_status": 0.0,
+      "auroc": 0.8357142857142857,
+      "dprime": 2.372080622129181
+    },
+    "unchecked": {
+      "n_fail": 100,
+      "n_pass": 140,
+      "hit": 0.75,
+      "under": 0.02857142857142857,
+      "no_status": 0.0,
+      "auroc": 0.8607142857142858,
+      "dprime": 2.5200876993343564
+    }
+  },
+  "loop3x-gemma2-2b held_out_report/s7": {
+    "checked": {
+      "n_fail": 101,
+      "n_pass": 139,
+      "hit": 0.7920792079207921,
+      "under": 0.02877697841726619,
+      "no_status": 0.0,
+      "auroc": 0.8816511147517629,
+      "dprime": 2.6538959771807376
+    },
+    "unchecked": {
+      "n_fail": 104,
+      "n_pass": 136,
+      "hit": 0.8365384615384616,
+      "under": 0.007352941176470588,
+      "no_status": 0.0,
+      "auroc": 0.9145927601809956,
+      "dprime": 3.259557330264817
+    }
+  },
+  "loop3x-gemma2-2b held_out/s6": {
+    "checked": {
+      "n_fail": 97,
+      "n_pass": 143,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5,
+      "dprime": 0.1306609724865786
+    },
+    "unchecked": {
+      "n_fail": 98,
+      "n_pass": 142,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.004166666666666667,
+      "auroc": 0.5,
+      "dprime": 0.12482498107276019
+    }
+  },
+  "loop3x-gemma2-2b held_out/s7": {
+    "checked": {
+      "n_fail": 102,
+      "n_pass": 138,
+      "hit": 0.0784313725490196,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5392156862745098,
+      "dprime": 1.2994258113395374
+    },
+    "unchecked": {
+      "n_fail": 103,
+      "n_pass": 137,
+      "hit": 0.038834951456310676,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5194174757281553,
+      "dprime": 0.9713574433389818
+    }
+  }
+}

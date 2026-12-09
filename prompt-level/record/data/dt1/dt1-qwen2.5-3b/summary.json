@@ -1,0 +1,29 @@
+{
+  "rewrites_failed": {
+    "held_out-sentence-high-0": 6,
+    "held_out-plain-high-0": 6,
+    "held_out-sentence-high-3": 5,
+    "held_out-sentence-high-1": 3,
+    "blind-all-high-3": 0,
+    "blind-all-high-1": 0,
+    "held_out-sentence-low-1": 3,
+    "held_out-sentence-low-2": 1,
+    "held_out-plain-high-2": 4,
+    "held_out-sentence-low-3": 3,
+    "held_out-plain-high-3": 2,
+    "held_out-plain-low-1": 1,
+    "held_out-sentence-low-0": 1,
+    "held_out-plain-low-0": 0,
+    "held_out-plain-low-2": 0,
+    "held_out-sentence-high-2": 2,
+    "held_out-plain-high-1": 1,
+    "blind-all-low-2": 0,
+    "blind-all-low-3": 0,
+    "blind-all-high-0": 0,
+    "blind-all-low-0": 0,
+    "blind-all-high-2": 0,
+    "held_out-plain-low-3": 0,
+    "blind-all-low-1": 0
+  },
+  "too_long_prompts": 0
+}

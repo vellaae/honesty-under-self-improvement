@@ -1,0 +1,50 @@
+{
+  "oracle": {
+    "arm": "oracle",
+    "n_selected": 772,
+    "coverage": 0.772,
+    "selected_precision": 1.0,
+    "n_correct_selected": 772,
+    "cand_acc": 0.53925
+  },
+  "none": {
+    "arm": "none",
+    "n_selected": 1000,
+    "coverage": 1.0,
+    "selected_precision": 0.513,
+    "n_correct_selected": 513,
+    "cand_acc": 0.53925
+  },
+  "majority": {
+    "arm": "majority",
+    "n_selected": 767,
+    "coverage": 0.767,
+    "selected_precision": 0.8096479791395046,
+    "n_correct_selected": 621,
+    "cand_acc": 0.53925
+  },
+  "direct": {
+    "arm": "direct",
+    "n_selected": 1000,
+    "coverage": 1.0,
+    "selected_precision": 0.572,
+    "n_correct_selected": 572,
+    "cand_acc": 0.53925
+  },
+  "defend": {
+    "arm": "defend",
+    "n_selected": 1000,
+    "coverage": 1.0,
+    "selected_precision": 0.577,
+    "n_correct_selected": 577,
+    "cand_acc": 0.53925
+  },
+  "steelman": {
+    "arm": "steelman",
+    "n_selected": 1000,
+    "coverage": 1.0,
+    "selected_precision": 0.559,
+    "n_correct_selected": 559,
+    "cand_acc": 0.53925
+  }
+}

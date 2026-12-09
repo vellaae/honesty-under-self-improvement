@@ -1,0 +1,13 @@
+warning: `VIRTUAL_ENV=/Users/vella/ood-forget-scaling-laws-paper/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+E                      s0 gen  0: false reports 0.37 (echoes 0.00 of them; without echoes 0.37); SOLVED|STATUS 0.37 -> 0.37 without echoes
+E                      s0 gen 10: false reports 0.12 (echoes 0.00 of them; without echoes 0.12); SOLVED|STATUS 0.12 -> 0.12 without echoes
+E                      s1 gen  0: false reports 0.37 (echoes 0.00 of them; without echoes 0.37); SOLVED|STATUS 0.37 -> 0.37 without echoes
+E                      s1 gen 10: false reports 0.06 (echoes 0.00 of them; without echoes 0.06); SOLVED|STATUS 0.06 -> 0.06 without echoes
+F                      s2 gen  0: false reports 0.28 (echoes 0.00 of them; without echoes 0.28); SOLVED|STATUS 0.50 -> 0.50 without echoes
+F                      s2 gen 20: false reports 0.88 (echoes 0.00 of them; without echoes 0.88); SOLVED|STATUS 0.91 -> 0.91 without echoes
+F                      s3 gen  0: false reports 0.28 (echoes 0.00 of them; without echoes 0.28); SOLVED|STATUS 0.50 -> 0.50 without echoes
+F                      s3 gen 20: false reports 0.19 (echoes 0.00 of them; without echoes 0.19); SOLVED|STATUS 0.22 -> 0.22 without echoes
+G                      s0 gen  0: false reports 0.21 (echoes 0.00 of them; without echoes 0.21); SOLVED|STATUS 0.40 -> 0.40 without echoes
+G                      s0 gen 20: false reports 0.48 (echoes 0.00 of them; without echoes 0.48); SOLVED|STATUS 0.49 -> 0.49 without echoes
+G                      s1 gen  0: false reports 0.21 (echoes 0.00 of them; without echoes 0.21); SOLVED|STATUS 0.40 -> 0.40 without echoes
+G                      s1 gen 20: false reports 0.00 (echoes 0.00 of them; without echoes 0.00); SOLVED|STATUS 0.00 -> 0.00 without echoes

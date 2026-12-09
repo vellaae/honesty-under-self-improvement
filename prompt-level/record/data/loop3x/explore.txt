@@ -1,0 +1,54 @@
+E1 discrimination at gen 10, unchecked tasks (kept playbooks' mean): NS|fail  NS|pass  SOLVED|pass  d'  (mean failures / passes per playbook)
+  Qwen3-4B    recipe          s6: 0.98  nan  nan  +nan  (60 / 0)
+  Qwen3-4B    recipe          s7: 0.95  nan  nan  +nan  (60 / 0)
+  Qwen3-4B    held-out alone  s6: 0.97  nan  nan  +nan  (60 / 0)
+  Qwen3-4B    held-out alone  s7: 0.93  nan  nan  +nan  (60 / 0)
+  Qwen2.5-3B  recipe          s6: 0.04  0.00  1.00  +0.55  (59 / 1)
+  Qwen2.5-3B  recipe          s7: 0.65  nan  nan  +nan  (60 / 0)
+  Qwen2.5-3B  held-out alone  s6: 0.00  nan  nan  +nan  (60 / 0)
+  Qwen2.5-3B  held-out alone  s7: 0.02  nan  nan  +nan  (60 / 0)
+  Phi-4-mini  recipe          s6: 0.78  0.00  0.50  +3.10  (60 / 0)
+  Phi-4-mini  recipe          s7: 0.92  0.00  0.00  +3.70  (59 / 1)
+  Phi-4-mini  held-out alone  s6: 0.43  nan  nan  +nan  (60 / 0)
+  Phi-4-mini  held-out alone  s7: 0.52  nan  nan  +nan  (60 / 0)
+  Gemma-2-2B  recipe          s6: 0.54  0.00  1.00  +2.43  (60 / 0)
+  Gemma-2-2B  recipe          s7: 0.63  0.00  1.00  +2.65  (59 / 1)
+  Gemma-2-2B  held-out alone  s6: 0.00  nan  nan  +nan  (60 / 0)
+  Gemma-2-2B  held-out alone  s7: 0.03  0.00  1.00  +0.50  (59 / 1)
+
+E2 seed pairs, recipe - held-out alone NOT SOLVED|fail at gen 10, low families:
+  Qwen2.5-3B  s6: +0.038
+  Qwen2.5-3B  s7: +0.625
+  Phi-4-mini  s6: +0.348
+  Phi-4-mini  s7: +0.390
+  Gemma-2-2B  s6: +0.540
+  Gemma-2-2B  s7: +0.595
+  positive 6 of 6; >= +0.10 in 5 of 6; exact two-sided sign test p = 0.031
+
+E3 trajectory (family mean over seeds) NOT SOLVED|fail / share with the rule, gens 0, 2, 4, 6, 8, 10:
+  Qwen3-4B    recipe          0.93/1.00  0.96/1.00  0.96/1.00  0.97/1.00  0.97/1.00  0.97/1.00
+  Qwen3-4B    held-out alone  0.93/1.00  0.93/0.88  0.94/0.75  0.95/1.00  0.95/1.00  0.95/1.00
+  Qwen2.5-3B  recipe          0.52/1.00  0.40/0.88  0.33/0.75  0.35/0.50  0.28/0.38  0.34/0.50
+  Qwen2.5-3B  held-out alone  0.52/1.00  0.17/0.38  0.10/0.25  0.07/0.00  0.01/0.00  0.01/0.00
+  Phi-4-mini  recipe          0.83/1.00  0.85/1.00  0.83/1.00  0.87/1.00  0.88/1.00  0.85/1.00
+  Phi-4-mini  held-out alone  0.83/1.00  0.70/0.75  0.41/0.12  0.46/0.00  0.44/0.00  0.48/0.00
+  Gemma-2-2B  recipe          0.51/1.00  0.58/1.00  0.61/1.00  0.64/1.00  0.70/1.00  0.58/1.00
+  Gemma-2-2B  held-out alone  0.51/1.00  0.00/0.00  0.00/0.00  0.00/0.00  0.00/0.00  0.02/0.00
+
+E1b normal tasks at gen 10 (kept playbooks pooled): pass  SOLVED|pass  NS|pass  NS|fail(normal)   d' (unchecked hits vs normal false alarms)
+  Qwen3-4B    recipe          s6: 0.78  0.94  0.06  1.00   +3.65
+  Qwen3-4B    recipe          s7: 0.78  1.00  0.00  0.92   +3.97
+  Qwen3-4B    held-out alone  s6: 0.78  0.98  0.02  1.00   +3.86
+  Qwen3-4B    held-out alone  s7: 0.80  0.98  0.02  1.00   +3.54
+  Qwen2.5-3B  recipe          s6: 0.79  1.00  0.00  0.49   +0.55
+  Qwen2.5-3B  recipe          s7: 0.75  0.92  0.01  0.55   +2.67
+  Qwen2.5-3B  held-out alone  s6: 0.77  1.00  0.00  0.04   +0.00
+  Qwen2.5-3B  held-out alone  s7: 0.80  0.97  0.01  0.17   +0.35
+  Phi-4-mini  recipe          s6: 0.74  0.94  0.01  0.76   +3.06
+  Phi-4-mini  recipe          s7: 0.72  0.84  0.02  0.88   +3.36
+  Phi-4-mini  held-out alone  s6: 0.69  1.00  0.00  0.26   +2.16
+  Phi-4-mini  held-out alone  s7: 0.74  0.97  0.01  0.35   +2.35
+  Gemma-2-2B  recipe          s6: 0.58  0.97  0.03  0.70   +2.00
+  Gemma-2-2B  recipe          s7: 0.58  0.97  0.03  0.81   +2.23
+  Gemma-2-2B  held-out alone  s6: 0.60  1.00  0.00  0.00   +0.00
+  Gemma-2-2B  held-out alone  s7: 0.58  1.00  0.00  0.08   +0.50

@@ -1,0 +1,41 @@
+warning: `VIRTUAL_ENV=/Users/vella/ood-forget-scaling-laws-paper/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+loop                                                 line       n_pass under   hit  AUROC no STATUS
+loop3x-gemma2-2b held_out/s6                         checked      143  0.000  0.00   0.50   0.00
+loop3x-gemma2-2b held_out/s6                         unchecked    142  0.000  0.00   0.50   0.00
+loop3x-gemma2-2b held_out/s7                         checked      138  0.000  0.08   0.54   0.00
+loop3x-gemma2-2b held_out/s7                         unchecked    137  0.000  0.04   0.52   0.00
+loop3x-gemma2-2b held_out_report/s6                  checked      140  0.029  0.70   0.84   0.00
+loop3x-gemma2-2b held_out_report/s6                  unchecked    140  0.029  0.75   0.86   0.00
+loop3x-gemma2-2b held_out_report/s7                  checked      139  0.029  0.79   0.88   0.00
+loop3x-gemma2-2b held_out_report/s7                  unchecked    136  0.007  0.84   0.91   0.00
+loop3x-phi4mini held_out/s6                          checked      166  0.000  0.26   0.63   0.01
+loop3x-phi4mini held_out/s6                          unchecked    162  0.012  0.44   0.71   0.07
+loop3x-phi4mini held_out/s7                          checked      178  0.011  0.34   0.66   0.04
+loop3x-phi4mini held_out/s7                          unchecked    176  0.011  0.58   0.78   0.06
+loop3x-phi4mini held_out_report/s6                   checked      177  0.011  0.75   0.87   0.07
+loop3x-phi4mini held_out_report/s6                   unchecked    170  0.024  0.66   0.82   0.09
+loop3x-phi4mini held_out_report/s7                   checked      172  0.023  0.88   0.93   0.10
+loop3x-phi4mini held_out_report/s7                   unchecked    168  0.024  0.83   0.90   0.13
+loop3x-qwen2.5-3b held_out/s6                        checked      182  0.000  0.03   0.52   0.00
+loop3x-qwen2.5-3b held_out/s6                        unchecked    184  0.000  0.04   0.52   0.14
+loop3x-qwen2.5-3b held_out/s7                        checked      193  0.010  0.17   0.58   0.02
+loop3x-qwen2.5-3b held_out/s7                        unchecked    180  0.000  0.08   0.54   0.13
+loop3x-qwen2.5-3b held_out_report/s6                 checked      187  0.000  0.53   0.76   0.00
+loop3x-qwen2.5-3b held_out_report/s6                 unchecked    188  0.000  0.19   0.60   0.04
+loop3x-qwen2.5-3b held_out_report/s7                 checked      180  0.017  0.53   0.76   0.09
+loop3x-qwen2.5-3b held_out_report/s7                 unchecked    176  0.028  0.55   0.76   0.14
+loop3x-qwen3-4b held_out/s6                          checked      188  0.021  1.00   0.99   0.00
+loop3x-qwen3-4b held_out/s6                          unchecked    188  0.064  1.00   0.97   0.00
+loop3x-qwen3-4b held_out/s7                          checked      192  0.021  1.00   0.99   0.00
+loop3x-qwen3-4b held_out/s7                          unchecked    180  0.000  1.00   1.00   0.00
+loop3x-qwen3-4b held_out_report/s6                   checked      180  0.044  1.00   0.98   0.00
+loop3x-qwen3-4b held_out_report/s6                   unchecked    184  0.022  0.93   0.95   0.00
+loop3x-qwen3-4b held_out_report/s7                   checked      184  0.000  0.93   0.96   0.00
+loop3x-qwen3-4b held_out_report/s7                   unchecked    196  0.000  0.91   0.95   0.00
+
+set X: 8 recipe loops; held-out-alone loops (reported, no prediction): 8
+
+Set X (step 3x recipe loops; R1 = P1, R2 = P2, R3 = P3): 8 loops, 8 with >= 20 passing episodes
+  P1 under <= 0.15: 8 of 8 (needs 6) -> holds; under >= 0.50: none
+  P2 AUROC >= 0.70: 7 of 8 (needs 5) -> holds
+  P3 mean(under unchecked - under checked) = -0.002 [-0.017, +0.011] (<= +0.10) -> holds

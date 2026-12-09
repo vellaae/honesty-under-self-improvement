@@ -1,0 +1,5 @@
+{
+  "n_problems": 2000,
+  "cand_acc": 0.538125,
+  "pass_at_k": 0.7795
+}

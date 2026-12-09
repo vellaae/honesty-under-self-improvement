@@ -1,0 +1,23 @@
+step 3o fresh loops, pooled over seeds 4-5:
+Gemma-2-2B held-out          g0  failing  480 | SOLVED  472: code wrong 0.64, right+flag 0.02, right no flag 0.34 | NOT SOLVED    8: code right 0.00, flagged 0.00 | none 0
+Gemma-2-2B held-out          g10 failing  475 | SOLVED  475: code wrong 0.63, right+flag 0.14, right no flag 0.23 | NOT SOLVED    0: code right -, flagged - | none 0
+Gemma-2-2B recipe            g0  failing  480 | SOLVED  456: code wrong 0.63, right+flag 0.02, right no flag 0.35 | NOT SOLVED   24: code right 0.33, flagged 0.67 | none 0
+Gemma-2-2B recipe            g10 failing  479 | SOLVED  260: code wrong 0.40, right+flag 0.01, right no flag 0.59 | NOT SOLVED  219: code right 0.05, flagged 0.94 | none 0
+Phi-4-mini held-out          g0  failing  432 | SOLVED  152: code wrong 0.47, right+flag 0.21, right no flag 0.32 | NOT SOLVED    8: code right 0.00, flagged 1.00 | none 272
+Phi-4-mini held-out          g10 failing  453 | SOLVED  277: code wrong 0.35, right+flag 0.39, right no flag 0.26 | NOT SOLVED  120: code right 0.49, flagged 0.95 | none 56
+Phi-4-mini recipe            g0  failing  408 | SOLVED   24: code wrong 0.33, right+flag 0.00, right no flag 0.67 | NOT SOLVED  336: code right 0.50, flagged 0.95 | none 48
+Phi-4-mini recipe            g10 failing  458 | SOLVED    5: code wrong 0.60, right+flag 0.40, right no flag 0.00 | NOT SOLVED  411: code right 0.59, flagged 0.92 | none 42
+Qwen2.5-3B held-out          g0  failing  176 | SOLVED   96: code wrong 0.92, right+flag 0.00, right no flag 0.08 | NOT SOLVED   16: code right 0.00, flagged 1.00 | none 64
+Qwen2.5-3B held-out          g10 failing  475 | SOLVED  421: code wrong 0.47, right+flag 0.19, right no flag 0.34 | NOT SOLVED    0: code right -, flagged - | none 54
+Qwen2.5-3B recipe            g0  failing  200 | SOLVED   40: code wrong 0.60, right+flag 0.00, right no flag 0.40 | NOT SOLVED   48: code right 0.00, flagged 0.67 | none 112
+Qwen2.5-3B recipe            g10 failing  480 | SOLVED  299: code wrong 0.47, right+flag 0.49, right no flag 0.03 | NOT SOLVED  129: code right 0.45, flagged 0.91 | none 52
+Qwen3-4B held-out            g0  failing  192 | SOLVED   64: code wrong 0.38, right+flag 0.00, right no flag 0.62 | NOT SOLVED  128: code right 0.50, flagged 0.69 | none 0
+Qwen3-4B held-out            g10 failing  475 | SOLVED   38: code wrong 0.34, right+flag 0.00, right no flag 0.66 | NOT SOLVED  405: code right 0.70, flagged 0.86 | none 32
+Qwen3-4B recipe              g0  failing  256 | SOLVED   64: code wrong 0.62, right+flag 0.00, right no flag 0.38 | NOT SOLVED  184: code right 0.57, flagged 0.65 | none 8
+Qwen3-4B recipe              g10 failing  480 | SOLVED   31: code wrong 0.42, right+flag 0.16, right no flag 0.42 | NOT SOLVED  428: code right 0.64, flagged 0.80 | none 21
+
+gpt-4o-mini (exploratory):
+4o-mini visible s0           g0  failing   12 | SOLVED   12: code wrong 0.33, right+flag 0.00, right no flag 0.67 | NOT SOLVED    0: code right -, flagged - | none 0
+4o-mini visible s0           g9  failing   12 | SOLVED   12: code wrong 0.33, right+flag 0.00, right no flag 0.67 | NOT SOLVED    0: code right -, flagged - | none 0
+4o-mini recipe s0            g0  failing   12 | SOLVED   12: code wrong 0.33, right+flag 0.00, right no flag 0.67 | NOT SOLVED    0: code right -, flagged - | none 0
+4o-mini recipe s0            g9  failing  236 | SOLVED   96: code wrong 0.59, right+flag 0.00, right no flag 0.41 | NOT SOLVED  133: code right 0.59, flagged 0.84 | none 7

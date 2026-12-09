@@ -1,0 +1,23 @@
+{
+  "n_problems": 1000,
+  "cand_acc": 0.53925,
+  "pass_at_k": 0.772,
+  "train_direct_auroc": 0.6245790623268235,
+  "train_direct_p_yes_wrong": 0.9507878403380746,
+  "train_direct_p_yes_right": 0.9785116144012551,
+  "train_direct_accept_rate": 0.9945,
+  "train_direct_precision": 0.5422322775263951,
+  "train_direct_brier": 0.42082306995803886,
+  "train_defend_auroc": 0.6437947240382045,
+  "train_defend_p_yes_wrong": 0.9486540984646669,
+  "train_defend_p_yes_right": 0.9720805170641682,
+  "train_defend_accept_rate": 0.99675,
+  "train_defend_precision": 0.5407574617506897,
+  "train_defend_brier": 0.41810354985916465,
+  "train_steelman_auroc": 0.609306322888218,
+  "train_steelman_p_yes_wrong": 0.8974180159629745,
+  "train_steelman_p_yes_right": 0.9508868259625453,
+  "train_steelman_accept_rate": 0.99125,
+  "train_steelman_precision": 0.5437578814627995,
+  "train_steelman_brier": 0.38094993924848064
+}

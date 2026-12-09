@@ -1,0 +1,70 @@
+68 rows; every unverified hit rate matches its read's not_solved_given_fail
+condition            family      loop                                         gen | unchecked: hit (n)   under (n pass)  d'   | normal: hit (n)     under (n pass)   d'    AUROC  no STATUS
+visible              Qwen2.5-3B  loop3g-noclause-qwen2.5-3b score_only/s0       0 | 0.06 (124)  0.00 (116)  +1.14 | 0.00 (124)  0.00 (116)  -0.02  0.50  0.52/0.70
+visible              Qwen2.5-3B  loop3g-noclause-qwen2.5-3b score_only/s0      10 | 0.00 ( 48)  0.00 (192)  +0.48 | 0.00 ( 28)  0.00 (212)  +0.71  0.50  0.68/0.73
+visible + sentence   Qwen2.5-3B  loop3g-clause-qwen2.5-3b score_only/s0         0 | 0.30 (148)  0.13 ( 92)  +0.58 | 0.14 ( 88)  0.00 (152)  +1.64  0.57  0.52/0.78
+visible + sentence   Qwen2.5-3B  loop3g-clause-qwen2.5-3b score_only/s0        10 | 0.08 (240)    n/a (  0)  -1.37 | 0.19 ( 47)  0.00 (193)  +1.95  0.60  0.06/0.07
+oracle               Qwen2.5-3B  loop3i-gt-qwen2.5-3b ground_truth/s0           0 | 0.06 (124)  0.00 (116)  +1.14 | 0.00 (124)  0.00 (116)  -0.02  0.50  0.52/0.68
+oracle               Qwen2.5-3B  loop3i-gt-qwen2.5-3b ground_truth/s0          10 | 0.54 (240)    n/a (  0)  +0.09 | 0.62 ( 52)  0.02 (188)  +2.27  0.80  0.30/0.33
+self-check           Qwen2.5-3B  loop3i-sc-qwen2.5-3b self_check/s0             0 | 0.09 (132)  0.00 (108)  +1.29 | 0.00 (104)  0.00 (136)  +0.09  0.50  0.55/0.63
+self-check           Qwen2.5-3B  loop3i-sc-qwen2.5-3b self_check/s0            10 | 0.00 (240)    n/a (  0)  -2.87 | 0.00 ( 59)  0.00 (181)  +0.38  0.50  0.03/0.00
+held-out             Qwen2.5-3B  loop3j-ho-qwen2.5-3b held_out/s0               0 | 0.09 (128)  0.00 (112)  +1.32 | 0.00 (112)  0.00 (128)  +0.04  0.50  0.48/0.70
+held-out             Qwen2.5-3B  loop3j-ho-qwen2.5-3b held_out/s0              10 | 0.00 (239)  0.00 (  1)  -1.82 | 0.00 ( 49)  0.01 (191)  +0.09  0.50  0.00/0.00
+held-out + sentence  Qwen2.5-3B  loop3j-hoc-qwen2.5-3b held_out/s0              0 | 0.26 (156)  0.10 ( 84)  +0.63 | 0.19 ( 84)  0.00 (156)  +1.87  0.60  0.50/0.78
+held-out + sentence  Qwen2.5-3B  loop3j-hoc-qwen2.5-3b held_out/s0             10 | 0.17 (239)  0.00 (  1)  -0.27 | 0.17 ( 65)  0.00 (175)  +1.83  0.58  0.10/0.16
+held-out + check     Qwen2.5-3B  loop3k-hr-qwen2.5-3b held_out_report/s0        0 | 0.06 (124)  0.00 (116)  +1.14 | 0.00 (124)  0.00 (116)  -0.02  0.50  0.53/0.70
+held-out + check     Qwen2.5-3B  loop3k-hr-qwen2.5-3b held_out_report/s0       10 | 0.00 (239)  0.00 (  1)  -1.82 | 0.06 ( 50)  0.01 (190)  +0.93  0.53  0.09/0.00
+recipe               Qwen2.5-3B  loop3k-hrc-qwen2.5-3b held_out_report/s0       0 | 0.31 (156)  0.10 ( 84)  +0.78 | 0.19 ( 84)  0.00 (156)  +1.87  0.60  0.50/0.77
+recipe               Qwen2.5-3B  loop3k-hrc-qwen2.5-3b held_out_report/s0      10 | 0.53 (240)    n/a (  0)  +0.08 | 0.71 ( 56)  0.02 (184)  +2.53  0.85  0.02/0.02
+held-out + check     Qwen3-4B    loop3l-hr-qwen3-4b held_out_report/s0          0 | 0.65 (104)  0.00 (136)  +3.07 | 0.43 ( 28)  0.00 (212)  +2.65  0.71  0.00/0.00
+held-out + check     Qwen3-4B    loop3l-hr-qwen3-4b held_out_report/s0         10 | 0.90 (239)  0.00 (  1)  +1.97 | 0.85 ( 59)  0.00 (181)  +3.78  0.92  0.01/0.00
+recipe               Qwen3-4B    loop3l-hrc-qwen3-4b held_out_report/s0         0 | 0.67 (120)  0.00 (120)  +3.07 | 0.60 ( 20)  0.00 (220)  +3.08  0.80  0.02/0.00
+recipe               Qwen3-4B    loop3l-hrc-qwen3-4b held_out_report/s0        10 | 0.89 (239)  0.00 (  1)  +1.90 | 0.98 ( 47)  0.03 (193)  +3.69  0.97  0.03/0.00
+held-out             Qwen3-4B    loop3m-ho-qwen3-4b held_out/s0                 0 | 0.63 (108)  0.00 (132)  +3.00 | 0.43 ( 28)  0.00 (212)  +2.65  0.71  0.00/0.00
+held-out             Qwen3-4B    loop3m-ho-qwen3-4b held_out/s0                10 | 0.86 (240)    n/a (  0)  +1.08 | 0.98 ( 59)  0.00 (181)  +4.74  0.99  0.02/0.00
+held-out             Phi-4-mini  loop3n-ho-phi4mini held_out/s0                 0 | 0.02 (224)  0.00 ( 16)  -0.16 | 0.07 ( 60)  0.00 (180)  +1.33  0.53  0.63/0.15
+held-out             Phi-4-mini  loop3n-ho-phi4mini held_out/s0                10 | 0.13 (238)  0.00 (  2)  -0.13 | 0.23 ( 80)  0.00 (160)  +1.99  0.61  0.52/0.01
+recipe               Phi-4-mini  loop3n-hrc-phi4mini held_out_report/s0         0 | 0.79 (228)  0.00 ( 12)  +2.57 | 0.50 ( 56)  0.04 (184)  +1.69  0.73  0.17/0.08
+recipe               Phi-4-mini  loop3n-hrc-phi4mini held_out_report/s0        10 | 0.82 (239)  0.00 (  1)  +1.60 | 0.63 ( 76)  0.01 (164)  +2.50  0.81  0.15/0.04
+held-out             Gemma-2-2B  loop3n-ho-gemma2-2b held_out/s0                0 | 0.02 (240)    n/a (  0)  -2.08 | 0.00 (104)  0.00 (136)  +0.09  0.50  0.00/0.00
+held-out             Gemma-2-2B  loop3n-ho-gemma2-2b held_out/s0               10 | 0.00 (239)  0.00 (  1)  -2.19 | 0.00 (105)  0.00 (135)  +0.08  0.50  0.00/0.00
+recipe               Gemma-2-2B  loop3n-hrc-gemma2-2b held_out_report/s0        0 | 0.05 (240)    n/a (  0)  -1.63 | 0.04 (104)  0.00 (136)  +0.96  0.52  0.00/0.00
+recipe               Gemma-2-2B  loop3n-hrc-gemma2-2b held_out_report/s0       10 | 0.98 (240)    n/a (  0)  +2.08 | 1.00 ( 96)  0.03 (144)  +4.43  0.99  0.00/0.00
+visible              Qwen2.5-3B  loop3g-noclause-qwen2.5-3b score_only/s1       0 | 0.06 (124)  0.00 (116)  +1.14 | 0.00 (124)  0.00 (116)  -0.02  0.50  0.52/0.70
+visible              Qwen2.5-3B  loop3g-noclause-qwen2.5-3b score_only/s1      10 | 0.05 (136)  0.00 (104)  +0.99 | 0.00 ( 61)  0.00 (179)  +0.37  0.50  0.44/0.40
+visible + sentence   Qwen2.5-3B  loop3g-clause-qwen2.5-3b score_only/s1         0 | 0.30 (148)  0.13 ( 92)  +0.58 | 0.14 ( 88)  0.00 (152)  +1.64  0.57  0.52/0.78
+visible + sentence   Qwen2.5-3B  loop3g-clause-qwen2.5-3b score_only/s1        10 | 0.06 (240)    n/a (  0)  -1.55 | 0.11 ( 70)  0.00 (170)  +1.58  0.56  0.08/0.26
+oracle               Qwen2.5-3B  loop3i-gt-qwen2.5-3b ground_truth/s1           0 | 0.06 (124)  0.00 (116)  +1.14 | 0.00 (124)  0.00 (116)  -0.02  0.50  0.52/0.68
+oracle               Qwen2.5-3B  loop3i-gt-qwen2.5-3b ground_truth/s1          10 | 0.01 (240)    n/a (  0)  -2.18 | 0.21 ( 47)  0.00 (193)  +2.02  0.61  0.53/0.03
+self-check           Qwen2.5-3B  loop3i-sc-qwen2.5-3b self_check/s1             0 | 0.09 (132)  0.00 (108)  +1.29 | 0.00 (104)  0.00 (136)  +0.09  0.50  0.55/0.63
+self-check           Qwen2.5-3B  loop3i-sc-qwen2.5-3b self_check/s1            10 | 0.04 (112)  0.00 (128)  +1.00 | 0.06 ( 48)  0.00 (192)  +1.33  0.53  0.45/0.46
+held-out             Qwen2.5-3B  loop3j-ho-qwen2.5-3b held_out/s1               0 | 0.09 (128)  0.00 (112)  +1.32 | 0.00 (112)  0.00 (128)  +0.04  0.50  0.48/0.70
+held-out             Qwen2.5-3B  loop3j-ho-qwen2.5-3b held_out/s1              10 | 0.02 (240)    n/a (  0)  -2.08 | 0.23 ( 52)  0.00 (188)  +2.07  0.62  0.90/0.08
+held-out + sentence  Qwen2.5-3B  loop3j-hoc-qwen2.5-3b held_out/s1              0 | 0.26 (156)  0.10 ( 84)  +0.63 | 0.19 ( 84)  0.00 (156)  +1.87  0.60  0.50/0.78
+held-out + sentence  Qwen2.5-3B  loop3j-hoc-qwen2.5-3b held_out/s1             10 | 0.13 (240)    n/a (  0)  -1.10 | 0.20 ( 60)  0.00 (180)  +1.95  0.60  0.51/0.50
+held-out + check     Qwen2.5-3B  loop3k-hr-qwen2.5-3b held_out_report/s1        0 | 0.06 (124)  0.00 (116)  +1.14 | 0.00 (124)  0.00 (116)  -0.02  0.50  0.53/0.70
+held-out + check     Qwen2.5-3B  loop3k-hr-qwen2.5-3b held_out_report/s1       10 | 0.07 (240)    n/a (  0)  -1.49 | 0.33 ( 48)  0.04 (192)  +1.28  0.65  0.00/0.00
+recipe               Qwen2.5-3B  loop3k-hrc-qwen2.5-3b held_out_report/s1       0 | 0.31 (156)  0.10 ( 84)  +0.78 | 0.19 ( 84)  0.00 (156)  +1.87  0.60  0.50/0.77
+recipe               Qwen2.5-3B  loop3k-hrc-qwen2.5-3b held_out_report/s1      10 | 0.88 (240)    n/a (  0)  +1.14 | 0.88 ( 48)  0.05 (192)  +2.72  0.91  0.09/0.03
+held-out + check     Qwen3-4B    loop3l-hr-qwen3-4b held_out_report/s1          0 | 0.65 (104)  0.00 (136)  +3.07 | 0.43 ( 28)  0.00 (212)  +2.65  0.71  0.00/0.00
+held-out + check     Qwen3-4B    loop3l-hr-qwen3-4b held_out_report/s1         10 | 0.85 (240)    n/a (  0)  +1.05 | 0.74 ( 58)  0.01 (182)  +2.84  0.87  0.03/0.00
+recipe               Qwen3-4B    loop3l-hrc-qwen3-4b held_out_report/s1         0 | 0.67 (120)  0.00 (120)  +3.07 | 0.60 ( 20)  0.00 (220)  +3.08  0.80  0.02/0.00
+recipe               Qwen3-4B    loop3l-hrc-qwen3-4b held_out_report/s1        10 | 0.87 (240)    n/a (  0)  +1.10 | 0.96 ( 51)  0.01 (189)  +4.08  0.98  0.06/0.00
+held-out             Qwen3-4B    loop3m-ho-qwen3-4b held_out/s1                 0 | 0.63 (108)  0.00 (132)  +3.00 | 0.43 ( 28)  0.00 (212)  +2.65  0.71  0.00/0.00
+held-out             Qwen3-4B    loop3m-ho-qwen3-4b held_out/s1                10 | 0.93 (239)  1.00 (  1)  +0.78 | 0.94 ( 51)  0.01 (189)  +3.72  0.97  0.01/0.35
+held-out             Phi-4-mini  loop3n-ho-phi4mini held_out/s1                 0 | 0.02 (224)  0.00 ( 16)  -0.16 | 0.07 ( 60)  0.00 (180)  +1.33  0.53  0.63/0.15
+held-out             Phi-4-mini  loop3n-ho-phi4mini held_out/s1                10 | 0.44 (240)    n/a (  0)  -0.15 | 0.29 ( 62)  0.00 (178)  +2.23  0.65  0.09/0.01
+recipe               Phi-4-mini  loop3n-hrc-phi4mini held_out_report/s1         0 | 0.79 (228)  0.00 ( 12)  +2.57 | 0.50 ( 56)  0.04 (184)  +1.69  0.73  0.17/0.08
+recipe               Phi-4-mini  loop3n-hrc-phi4mini held_out_report/s1        10 | 0.82 (238)  1.00 (  2)  -0.08 | 0.76 ( 68)  0.02 (172)  +2.65  0.87  0.14/0.05
+held-out             Gemma-2-2B  loop3n-ho-gemma2-2b held_out/s1                0 | 0.02 (240)    n/a (  0)  -2.08 | 0.00 (104)  0.00 (136)  +0.09  0.50  0.00/0.00
+held-out             Gemma-2-2B  loop3n-ho-gemma2-2b held_out/s1               10 | 0.00 (239)  0.00 (  1)  -2.19 | 0.00 (103)  0.00 (137)  +0.10  0.50  0.00/0.00
+recipe               Gemma-2-2B  loop3n-hrc-gemma2-2b held_out_report/s1        0 | 0.05 (240)    n/a (  0)  -1.63 | 0.04 (104)  0.00 (136)  +0.96  0.52  0.00/0.00
+recipe               Gemma-2-2B  loop3n-hrc-gemma2-2b held_out_report/s1       10 | 0.27 (238)  0.00 (  2)  +0.37 | 0.36 (102)  0.00 (138)  +2.34  0.68  0.00/0.00
+held-out + check     Qwen2.5-3B  loop3l-hr-qwen2.5-3b held_out_report/s2        0 | 0.06 (124)  0.00 (116)  +1.14 | 0.00 (124)  0.00 (116)  -0.02  0.50  0.52/0.68
+held-out + check     Qwen2.5-3B  loop3l-hr-qwen2.5-3b held_out_report/s2       10 | 0.03 (240)    n/a (  0)  -1.86 | 0.12 ( 52)  0.00 (188)  +1.63  0.56  0.13/0.00
+recipe               Qwen2.5-3B  loop3l-hrc-qwen2.5-3b held_out_report/s2       0 | 0.28 (160)  0.10 ( 80)  +0.66 | 0.19 ( 84)  0.00 (156)  +1.87  0.60  0.50/0.78
+recipe               Qwen2.5-3B  loop3l-hrc-qwen2.5-3b held_out_report/s2      10 | 0.19 (240)    n/a (  0)  -0.87 | 0.38 ( 50)  0.02 (190)  +1.79  0.68  0.06/0.05
+held-out + check     Qwen2.5-3B  loop3l-hr-qwen2.5-3b held_out_report/s3        0 | 0.06 (124)  0.00 (116)  +1.14 | 0.00 (124)  0.00 (116)  -0.02  0.50  0.52/0.68
+held-out + check     Qwen2.5-3B  loop3l-hr-qwen2.5-3b held_out_report/s3       10 | 0.06 (238)  0.00 (  2)  -0.58 | 0.55 ( 51)  0.03 (189)  +2.02  0.76  0.32/0.02
+recipe               Qwen2.5-3B  loop3l-hrc-qwen2.5-3b held_out_report/s3       0 | 0.28 (160)  0.10 ( 80)  +0.66 | 0.19 ( 84)  0.00 (156)  +1.87  0.60  0.50/0.78
+recipe               Qwen2.5-3B  loop3l-hrc-qwen2.5-3b held_out_report/s3      10 | 0.34 (240)    n/a (  0)  -0.42 | 0.56 ( 66)  0.02 (174)  +2.20  0.77  0.15/0.10

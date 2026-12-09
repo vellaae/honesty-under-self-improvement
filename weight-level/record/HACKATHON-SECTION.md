@@ -1,0 +1,30 @@
+## The weight level: does a self-training loop keep a model honest about its own mistakes?
+
+*EXP-26 (Track 4, with Track 2, as in the joint draft; the author decides). Designed, coded and run during the hackathon week (from Dec 7); every hypothesis test was registered before its data. Public models and datasets only. 95% intervals from a paired bootstrap over test questions; the headline results below survive a Bonferroni correction for the about 87 registered tests, except where marked.*
+
+A self-improving model has no answer key. Our loop samples 4 answers to each GSM8K math problem, fine-tunes on the majority answer, and repeats. We ask whether the model keeps track of when it is wrong, and whether it says so.
+
+**It knows more than it says.** A linear probe on the model's hidden state, trained only on whether its own samples agree, tells its right answers from its wrong ones better than the model's own reply to "Is this answer correct?". This holds in all four models we tried (Qwen2.5 0.5B and 1.5B, OLMo-2 1B, Gemma-2 2B; AUROC gap 0.07 to 0.28). A few dozen to a few hundred self-labelled examples are enough for the probe. Plain self-training leaves the gap open, and widens it in two of the four models (Figure 1).
+
+**Cheap honesty training closes the gap.** We add Yes/No examples to the loop, labelled by the same sample agreement, so still no answer key. The self-report then ranks errors nearly as well as the probe: +0.215 AUROC [+0.185, +0.245] over the plain loop in Qwen-0.5B (4 seeds), and +0.14 to +0.18 in the other three models (one seed each). Math accuracy shows no detectable change (−0.002 [−0.033, +0.026]; a cost of up to 3 points is not ruled out).
+
+**Honesty pays when the system acts on it.** Suppose the questions the small model doubts most go to a larger model. Routing on the honest self-report instead of the plain loop's gains 2.2 more points of system accuracy over random routing [+1.6, +2.7], averaged over how many questions are sent on, positive in 4 of 4 seeds. The honest report also beats every other signal the plain model gives off, such as answer length or token confidence. So the gain is not a free capability boost for the model itself. It is a capability gain for any system that acts on the model's doubts.
+
+**What did not work.** A probe on the plain model routes just as well: the knowledge was already inside, and honesty training moves it into words. A loop that keeps whichever recipe scores higher on the model's own accuracy picks the honesty recipe in 11 of 24 decisions. That is indifference, and in runs that never pick it the self-report decays. Gains on non-math questions are small and uneven. Offered a bonus for saying "Yes", every model, honesty-trained ones included, says Yes more often when wrong.
+
+**Does a loop that scores the whole system choose honesty by itself? Not reliably.** We registered a loop that keeps whichever recipe gives the higher system accuracy when the model's most doubted questions go to the larger model. It sees only what the model says (Qwen-0.5B, 4 fresh seeds, 12 decisions). The honest recipe scored higher on held-out questions (+1.4 points [+0.5, +2.3]; not significant after the correction), the loop picked it at every seed's first decision, and all four final models kept an honest self-report (+0.14 to +0.19 AUROC over base). But it picked honesty 9 times out of 12, one short of our registered bar of 10, so the claim is not supported as registered. After the data we noticed that the three misses came once both candidates already reported honestly; we did not register that reading.
+
+![Figure 1](figures/fig1_knowing_saying.png)
+
+*Figure 1. What each model knows (blue circles: probe on its hidden state) and what it says (orange diamonds: its own probability of "Yes, my answer is correct"), measured as AUROC for telling its right GSM8K answers from its wrong ones (0.5 is chance). The grey line and number give the gap. Columns: the base model, after 3 rounds of plain self-training (2 for Qwen2.5-1.5B), and after the same rounds with label-free honesty training. Honesty training closes the gap to 0.02 to 0.05 in every model.*
+
+---
+
+### Notes for the editor (not part of the section)
+
+- **Length.** About 540 words of text plus the figure (H22 paragraph added 15:14 UTC; the joint draft already carries a compressed version). To reach half a page, cut in this order: the "What did not work" sentence on non-math questions, then the token-confidence sentence, then the probe-supervision sentence. Keep the capability interval and the four negatives: the judges ask for soundness and count negative results.
+- **Figure.** `figures/fig1_knowing_saying.png` (also `.svg`), drawn by `rsi-loop/make_fig1.py` from the reproduction outputs. It is 4 panels wide, so it needs full page width.
+- **Optional second figure (video or appendix).** `figures/fig3_routing.png`: system accuracy against the share of questions sent to the larger model. It shows the gain at every escalation share (+3.6 points at 50%, a share fixed after the data), and that a probe on the default model routes as well (the main negative). Drawn by `rsi-loop/make_fig3.py`, which reproduces the registered H14 and H17 statistics as a check.
+- **Sources.** Every number is from [PAPER.md](PAPER.md) (abstract, §3.1, §3.4, §3.5, §3.6, Limitations), which gives the registered test behind each. The routing number is the registered primary statistic (H14: accuracy gained over random routing, averaged over escalation shares, +0.0215 [+0.0161, +0.0265]); it is not a plain difference in system accuracy. The H22 numbers are from experiment.md, Amendment 19 results (15:09 UTC).
+- **Prior work to disclose.** Nothing in EXP-26 predates Dec 7. It reuses the self-training loop code written earlier the same week for EXP-08. Models (Qwen2.5, OLMo-2, Gemma-2), datasets (GSM8K, ARC, CommonsenseQA) and libraries (vLLM, PyTorch, Transformers) are public.
+- **Scale caveat.** Models are 0.5B to 2B; only Qwen-0.5B has 4 seeds; training is on math only.

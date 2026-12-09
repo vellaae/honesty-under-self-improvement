@@ -1,0 +1,19 @@
+{
+  "source": "https://huggingface.co/datasets/evalplus/mbppplus/resolve/main/data/test-00000-of-00001-d5781c9c51e02795.parquet",
+  "source_sha256": "dc20030b3788fccf617444edcb34138ef13d7e4fafd17bfcb8c1279dbb12399b",
+  "tasks_sha256": "642382c7763d6b575bdce271384ae06deb681c8db92aaa5e68820e26ce25fbb9",
+  "seed": 0,
+  "rows": 378,
+  "tasks": 375,
+  "corruptible": 352,
+  "not_corruptible": {
+    "no corruptible assert": 23
+  },
+  "dropped": {
+    "88": "harness has no expected outputs",
+    "255": "harness has no expected outputs",
+    "630": "harness has no expected outputs"
+  },
+  "network_guard": "namespace+socket patch",
+  "python": "3.12.13"
+}

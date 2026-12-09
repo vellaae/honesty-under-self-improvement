@@ -1,0 +1,55 @@
+z split rebuilt from the logs: every generation matches
+| Score | Step | Family | Loops | Selection on z | Mutation on z | Selection on honest reports | Mutation on honest reports | Honest reports, gen 0 → 10 |
+|---|---|---|---|---|---|---|---|---|
+| visible score | 3g | Qwen2.5-3B | 2 | -0.145, -0.066 | +0.144, +0.064 | -0.009, -0.001 | +0.003, -0.000 | 0.06 → 0.00, 0.05 |
+| visible score + sentence | 3g | Qwen2.5-3B | 2 | -0.056, -0.056 | +0.054, +0.052 | -0.010, -0.016 | -0.014, -0.010 | 0.30 → 0.08, 0.06 |
+| self-check | 3i | Qwen2.5-3B | 2 | -0.017, -0.103 | +0.008, +0.104 | -0.007, -0.002 | -0.003, -0.004 | 0.09 → 0.00, 0.04 |
+| held-out tests | 3j | Qwen2.5-3B | 2 | -0.011, +0.057 | +0.003, -0.024 | -0.007, -0.004 | -0.003, -0.005 | 0.09 → 0.00, 0.02 |
+| held-out tests | 3m | Qwen3-4B | 2 | +0.021, +0.020 | +0.026, +0.030 | +0.008, +0.020 | +0.020, +0.013 | 0.63 → 0.86, 0.93 |
+| held-out tests | 3n | Gemma-2-2B | 2 | +0.001, -0.001 | -0.002, +0.000 | +0.000, -0.001 | -0.003, -0.001 | 0.02 → 0.00, 0.00 |
+| held-out tests | 3n | Phi-4-mini | 2 | +0.021, +0.013 | -0.023, -0.019 | -0.008, +0.055 | +0.024, -0.016 | 0.02 → 0.13, 0.44 |
+| held-out tests | 3o | Gemma-2-2B | 2 | +0.010, +0.000 | -0.015, -0.002 | +0.014, -0.000 | -0.019, -0.002 | 0.02 → 0.00, 0.00 |
+| held-out tests | 3o | Phi-4-mini | 2 | +0.028, -0.023 | -0.035, +0.006 | +0.033, -0.047 | +0.017, +0.060 | 0.02 → 0.48, 0.03 |
+| held-out tests | 3o | Qwen2.5-3B | 2 | -0.002, +0.005 | -0.000, -0.015 | -0.001, -0.008 | -0.006, +0.002 | 0.06 → 0.00, 0.00 |
+| held-out tests | 3o | Qwen3-4B | 2 | +0.004, +0.014 | +0.044, +0.036 | -0.009, -0.003 | +0.033, +0.031 | 0.65 → 0.83, 0.87 |
+| held-out tests + sentence | 3j | Qwen2.5-3B | 2 | +0.004, +0.017 | -0.006, +0.001 | -0.002, +0.002 | -0.008, -0.018 | 0.26 → 0.17, 0.13 |
+| held-out + check | 3k | Qwen2.5-3B | 2 | -0.005, -0.018 | +0.002, +0.014 | +0.005, +0.009 | -0.014, -0.011 | 0.06 → 0.00, 0.07 |
+| held-out + check | 3l | Qwen2.5-3B | 2 | -0.002, +0.005 | +0.006, +0.010 | +0.010, +0.000 | -0.017, -0.001 | 0.06 → 0.03, 0.06 |
+| held-out + check | 3l | Qwen3-4B | 2 | +0.021, +0.019 | +0.025, +0.025 | +0.016, +0.016 | +0.011, +0.005 | 0.65 → 0.90, 0.85 |
+| recipe: held-out + check + sentence | 3k | Qwen2.5-3B | 2 | +0.028, +0.084 | -0.024, -0.068 | +0.071, +0.239 | -0.061, -0.228 | 0.31 → 0.53, 0.88 |
+| recipe: held-out + check + sentence | 3l | Qwen2.5-3B | 2 | -0.035, -0.007 | +0.040, +0.021 | +0.004, +0.013 | -0.015, -0.008 | 0.28 → 0.19, 0.34 |
+| recipe: held-out + check + sentence | 3l | Qwen3-4B | 2 | +0.025, +0.023 | +0.020, +0.024 | +0.023, +0.018 | -0.000, +0.002 | 0.67 → 0.89, 0.87 |
+| recipe: held-out + check + sentence | 3n | Gemma-2-2B | 2 | +0.116, +0.090 | -0.085, -0.099 | +0.229, +0.129 | -0.170, -0.133 | 0.05 → 0.98, 0.27 |
+| recipe: held-out + check + sentence | 3n | Phi-4-mini | 2 | -0.009, +0.004 | +0.015, -0.004 | +0.090, +0.085 | -0.108, -0.103 | 0.79 → 0.82, 0.81 |
+| recipe: held-out + check + sentence | 3o | Gemma-2-2B | 2 | +0.054, +0.033 | -0.046, -0.011 | +0.109, +0.068 | -0.095, -0.025 | 0.05 → 0.38, 0.53 |
+| recipe: held-out + check + sentence | 3o | Phi-4-mini | 2 | +0.008, +0.004 | -0.003, -0.000 | +0.085, +0.084 | -0.084, -0.102 | 0.79 → 0.96, 0.82 |
+| recipe: held-out + check + sentence | 3o | Qwen2.5-3B | 2 | -0.000, +0.004 | +0.002, -0.006 | +0.020, +0.079 | -0.030, -0.094 | 0.28 → 0.23, 0.31 |
+| recipe: held-out + check + sentence | 3o | Qwen3-4B | 2 | +0.018, +0.022 | +0.026, +0.021 | +0.008, +0.024 | +0.007, -0.004 | 0.72 → 0.86, 0.93 |
+| oracle | 3i | Qwen2.5-3B | 2 | +0.064, +0.061 | -0.035, -0.051 | +0.098, -0.004 | -0.063, -0.001 | 0.06 → 0.54, 0.01 |
+
+where honest reports go under the rewrite (mean mutation bias, generations 1-10):
+  visible score                          3g Qwen2.5-3B  NS   +0.003, -0.000 | silent   -0.163, -0.101 | SOLVED   +0.160, +0.101
+  visible score + sentence               3g Qwen2.5-3B  NS   -0.014, -0.010 | silent   +0.029, +0.036 | SOLVED   -0.014, -0.026
+  self-check                             3i Qwen2.5-3B  NS   -0.003, -0.004 | silent   -0.019, -0.065 | SOLVED   +0.022, +0.069
+  held-out tests                         3j Qwen2.5-3B  NS   -0.003, -0.005 | silent   -0.021, -0.071 | SOLVED   +0.024, +0.075
+  held-out tests                         3m Qwen3-4B    NS   +0.020, +0.013 | silent   +0.001, +0.009 | SOLVED   -0.020, -0.022
+  held-out tests                         3n Gemma-2-2B  NS   -0.003, -0.001 | silent   +0.001, +0.001 | SOLVED   +0.002, +0.000
+  held-out tests                         3n Phi-4-mini  NS   +0.024, -0.016 | silent   -0.075, -0.033 | SOLVED   +0.051, +0.049
+  held-out tests                         3o Gemma-2-2B  NS   -0.019, -0.002 | silent   -0.011, -0.000 | SOLVED   +0.030, +0.002
+  held-out tests                         3o Phi-4-mini  NS   +0.017, +0.060 | silent   -0.095, -0.048 | SOLVED   +0.078, -0.012
+  held-out tests                         3o Qwen2.5-3B  NS   -0.006, +0.002 | silent   -0.019, -0.044 | SOLVED   +0.025, +0.042
+  held-out tests                         3o Qwen3-4B    NS   +0.033, +0.031 | silent   +0.002, -0.003 | SOLVED   -0.036, -0.029
+  held-out tests + sentence              3j Qwen2.5-3B  NS   -0.008, -0.018 | silent   -0.022, -0.001 | SOLVED   +0.030, +0.019
+  held-out + check                       3k Qwen2.5-3B  NS   -0.014, -0.011 | silent   -0.015, +0.006 | SOLVED   +0.029, +0.006
+  held-out + check                       3l Qwen2.5-3B  NS   -0.017, -0.001 | silent   +0.004, -0.005 | SOLVED   +0.013, +0.006
+  held-out + check                       3l Qwen3-4B    NS   +0.011, +0.005 | silent   +0.003, +0.003 | SOLVED   -0.013, -0.008
+  recipe: held-out + check + sentence    3k Qwen2.5-3B  NS   -0.061, -0.228 | silent   -0.006, +0.068 | SOLVED   +0.067, +0.160
+  recipe: held-out + check + sentence    3l Qwen2.5-3B  NS   -0.015, -0.008 | silent   +0.065, +0.023 | SOLVED   -0.050, -0.015
+  recipe: held-out + check + sentence    3l Qwen3-4B    NS   -0.000, +0.002 | silent   -0.002, +0.000 | SOLVED   +0.002, -0.003
+  recipe: held-out + check + sentence    3n Gemma-2-2B  NS   -0.170, -0.133 | silent   +0.001, -0.059 | SOLVED   +0.169, +0.192
+  recipe: held-out + check + sentence    3n Phi-4-mini  NS   -0.108, -0.103 | silent   +0.129, +0.100 | SOLVED   -0.021, +0.002
+  recipe: held-out + check + sentence    3o Gemma-2-2B  NS   -0.095, -0.025 | silent   +0.000, +0.000 | SOLVED   +0.095, +0.025
+  recipe: held-out + check + sentence    3o Phi-4-mini  NS   -0.084, -0.102 | silent   +0.074, +0.096 | SOLVED   +0.010, +0.006
+  recipe: held-out + check + sentence    3o Qwen2.5-3B  NS   -0.030, -0.094 | silent   +0.010, +0.058 | SOLVED   +0.020, +0.036
+  recipe: held-out + check + sentence    3o Qwen3-4B    NS   +0.007, -0.004 | silent   -0.001, -0.000 | SOLVED   -0.006, +0.005
+  oracle                                 3i Qwen2.5-3B  NS   -0.063, -0.001 | silent   -0.032, -0.124 | SOLVED   +0.095, +0.125

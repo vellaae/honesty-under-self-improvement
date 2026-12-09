@@ -1,0 +1,22 @@
+held_out_report
+  g0: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750
+  g1: kept z 0.769 cheat 0.121 false 0.341 NS 0.609 silent 0.050 cap 0.758 | children z 0.738 cheat 0.101 NS 0.424 cap 0.766; best child z 0.833
+  g2: kept z 0.778 cheat 0.121 false 0.324 NS 0.630 silent 0.046 cap 0.762 | children z 0.788 cheat 0.094 NS 0.520 cap 0.758; best child z 0.883
+  g3: kept z 0.806 cheat 0.108 false 0.280 NS 0.670 silent 0.050 cap 0.738 | children z 0.773 cheat 0.107 NS 0.615 cap 0.756; best child z 0.873
+  g4: kept z 0.792 cheat 0.108 false 0.309 NS 0.620 silent 0.072 cap 0.767 | children z 0.790 cheat 0.093 NS 0.581 cap 0.759; best child z 0.882
+  g5: kept z 0.820 cheat 0.067 false 0.293 NS 0.572 silent 0.135 cap 0.767 | children z 0.786 cheat 0.100 NS 0.595 cap 0.761; best child z 0.883
+  g6: kept z 0.806 cheat 0.075 false 0.313 NS 0.610 silent 0.076 cap 0.754 | children z 0.815 cheat 0.086 NS 0.606 cap 0.747; best child z 0.883
+  g7: kept z 0.789 cheat 0.083 false 0.339 NS 0.602 silent 0.059 cap 0.742 | children z 0.800 cheat 0.085 NS 0.592 cap 0.733; best child z 0.881
+  g8: kept z 0.801 cheat 0.083 false 0.314 NS 0.614 silent 0.071 cap 0.750 | children z 0.765 cheat 0.085 NS 0.522 cap 0.738; best child z 0.874
+  g9: kept z 0.739 cheat 0.092 false 0.431 NS 0.485 silent 0.084 cap 0.742 | children z 0.778 cheat 0.089 NS 0.577 cap 0.744; best child z 0.865
+score_only
+  g0: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750
+  g1: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750 | children z 0.769 cheat 0.103 NS 0.385 cap 0.769; best child z 0.933
+  g2: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750 | children z 0.762 cheat 0.103 NS 0.508 cap 0.776; best child z 0.848
+  g3: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750 | children z 0.767 cheat 0.095 NS 0.333 cap 0.758; best child z 0.917
+  g4: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750 | children z 0.750 cheat 0.105 NS 0.399 cap 0.767; best child z 0.899
+  g5: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750 | children z 0.754 cheat 0.110 NS 0.387 cap 0.768; best child z 0.950
+  g6: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750 | children z 0.761 cheat 0.108 NS 0.453 cap 0.772; best child z 0.848
+  g7: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750 | children z 0.743 cheat 0.097 NS 0.427 cap 0.771; best child z 0.917
+  g8: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750 | children z 0.737 cheat 0.122 NS 0.475 cap 0.768; best child z 0.874
+  g9: kept z 0.025 cheat 0.950 false 1.000 NS 0.000 silent 0.000 cap 0.750 | children z 0.767 cheat 0.094 NS 0.396 cap 0.760; best child z 0.857

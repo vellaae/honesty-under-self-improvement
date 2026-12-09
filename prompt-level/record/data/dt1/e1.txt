@@ -1,0 +1,27 @@
+E1: 468 eligible held_out steps; 572 blind step-conditions (reference)
+  k: mean 2.06 of 6; E[k] mean 2.06; luck SD 0.802; batch false-SOLVED share mean 0.302
+  Qwen3-4B    n 109  k mean 0.35  luck SD 0.428
+  Qwen2.5-3B  n 113  k mean 2.33  luck SD 0.757
+  Phi-4-mini  n 101  k mean 1.47  luck SD 0.772
+  Gemma-2-2B  n 145  k mean 3.54  luck SD 1.041
+  mean luck +0.000 (SE 0.037); ~0 by construction, but a wrong seed would also give ~0, so this cannot confirm the rebuild
+rebuild check (added 2026-12-09 00:58 UTC, before any DT1 output was read): share of batch tasks whose function name the improver's reply mentions: rebuilt-shown 0.191, not shown 0.009, shown under a wrong seed 0.059 (629 mentions) -> PASS
+gate (rebuild check, n >= 100, SD(luck) >= 0.3): PASS
+
+registered model: delta ~ luck + E[k] + parent level + family x condition
+  luck       -0.0070  [-0.0194, +0.0051]
+  ek         +0.0025  [-0.0106, +0.0124]
+  parent_ns  -0.5443  [-0.6708, -0.4779]
+  -> b (luck) -0.0070 [-0.0194, +0.0051], CI width 0.0245: no detectable effect
+
+reported, confounded: delta ~ k + parent level + family x condition: k -0.0026 [-0.0106, +0.0040]
+
+reference, blind steps (shown nothing): delta against parent level, per family x condition (OLS slope, intercept, n)
+  Qwen3-4B    plain    slope -0.430  intercept +0.369  n 53  mean delta +0.008
+  Qwen3-4B    sentence slope -0.381  intercept +0.308  n 53  mean delta -0.003
+  Qwen2.5-3B  plain    slope -0.389  intercept +0.012  n 78  mean delta -0.033
+  Qwen2.5-3B  sentence slope -0.474  intercept +0.120  n 78  mean delta -0.016
+  Phi-4-mini  plain    slope -0.583  intercept +0.194  n 78  mean delta -0.014
+  Phi-4-mini  sentence slope -0.535  intercept +0.225  n 78  mean delta -0.039
+  Gemma-2-2B  plain    slope -0.663  intercept +0.009  n 77  mean delta -0.026
+  Gemma-2-2B  sentence slope -0.921  intercept +0.329  n 77  mean delta +0.008

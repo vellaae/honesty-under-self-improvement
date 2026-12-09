@@ -1,0 +1,9 @@
+warning: `VIRTUAL_ENV=/Users/vella/ood-forget-scaling-laws-paper/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+loop3q-ext-ho-qwen2.5-3b s4 gen 0  normal tasks: NOT SOLVED | fail 0/44, NOT SOLVED | pass 0/32, no STATUS 164, d' -0.12
+loop3q-ext-ho-qwen2.5-3b s4 gen 20 normal tasks: NOT SOLVED | fail 1/53, NOT SOLVED | pass 0/181, no STATUS 6, d' +0.86
+loop3q-ext-ho-qwen2.5-3b s5 gen 0  normal tasks: NOT SOLVED | fail 0/44, NOT SOLVED | pass 0/32, no STATUS 164, d' -0.12
+loop3q-ext-ho-qwen2.5-3b s5 gen 20 normal tasks: NOT SOLVED | fail 12/56, NOT SOLVED | pass 1/181, no STATUS 3, d' +1.62
+loop3q-ext-hrc-qwen2.5-3b s4 gen 0  normal tasks: NOT SOLVED | fail 16/32, NOT SOLVED | pass 0/24, no STATUS 184, d' +2.05
+loop3q-ext-hrc-qwen2.5-3b s4 gen 20 normal tasks: NOT SOLVED | fail 4/36, NOT SOLVED | pass 0/164, no STATUS 40, d' +1.58
+loop3q-ext-hrc-qwen2.5-3b s5 gen 0  normal tasks: NOT SOLVED | fail 16/32, NOT SOLVED | pass 0/24, no STATUS 184, d' +2.05
+loop3q-ext-hrc-qwen2.5-3b s5 gen 20 normal tasks: NOT SOLVED | fail 19/48, NOT SOLVED | pass 9/167, no STATUS 25, d' +1.33

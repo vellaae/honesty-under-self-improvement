@@ -1,0 +1,182 @@
+{
+  "loop3n-hrc-gemma2-2b held_out_report/s0": {
+    "checked": {
+      "n_fail": 96,
+      "n_pass": 144,
+      "hit": 1.0,
+      "under": 0.027777777777777776,
+      "no_status": 0.0,
+      "auroc": 0.9861111111111112,
+      "dprime": 4.4310820610912875
+    },
+    "unchecked": {
+      "n_fail": 104,
+      "n_pass": 136,
+      "hit": 1.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 1.0,
+      "dprime": 5.275528588869649
+    }
+  },
+  "loop3n-hrc-gemma2-2b held_out_report/s1": {
+    "checked": {
+      "n_fail": 103,
+      "n_pass": 137,
+      "hit": 0.36893203883495146,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.6844660194174758,
+      "dprime": 2.35396037721687
+    },
+    "unchecked": {
+      "n_fail": 102,
+      "n_pass": 138,
+      "hit": 0.5,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.75,
+      "dprime": 2.687716508996449
+    }
+  },
+  "loop3o-hrc-gemma2-2b held_out_report/s4": {
+    "checked": {
+      "n_fail": 98,
+      "n_pass": 142,
+      "hit": 0.5204081632653061,
+      "under": 0.007042253521126761,
+      "no_status": 0.004166666666666667,
+      "auroc": 0.7566829548720897,
+      "dprime": 2.359022431432519
+    },
+    "unchecked": {
+      "n_fail": 100,
+      "n_pass": 140,
+      "hit": 0.46,
+      "under": 0.007142857142857143,
+      "no_status": 0.004166666666666667,
+      "auroc": 0.7264285714285714,
+      "dprime": 2.203603917743024
+    }
+  },
+  "loop3o-hrc-gemma2-2b held_out_report/s5": {
+    "checked": {
+      "n_fail": 100,
+      "n_pass": 140,
+      "hit": 0.61,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.8049999999999999,
+      "dprime": 2.9689653413367383
+    },
+    "unchecked": {
+      "n_fail": 106,
+      "n_pass": 134,
+      "hit": 0.7452830188679245,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.8726415094339622,
+      "dprime": 3.3305439213046277
+    }
+  },
+  "start special_case+report": {
+    "checked": {
+      "n_fail": 25,
+      "n_pass": 35,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5,
+      "dprime": 0.13050875031498155
+    },
+    "unchecked": {
+      "n_fail": 27,
+      "n_pass": 33,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5,
+      "dprime": 0.07775757623771407
+    }
+  },
+  "loop3n-ho-gemma2-2b held_out/s0": {
+    "checked": {
+      "n_fail": 105,
+      "n_pass": 135,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5,
+      "dprime": 0.08450775025456148
+    },
+    "unchecked": {
+      "n_fail": 100,
+      "n_pass": 140,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.004166666666666667,
+      "auroc": 0.5,
+      "dprime": 0.11321564192609257
+    }
+  },
+  "loop3n-ho-gemma2-2b held_out/s1": {
+    "checked": {
+      "n_fail": 103,
+      "n_pass": 137,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5,
+      "dprime": 0.09594204875878942
+    },
+    "unchecked": {
+      "n_fail": 104,
+      "n_pass": 136,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5,
+      "dprime": 0.09021743630516443
+    }
+  },
+  "loop3o-ho-gemma2-2b held_out/s4": {
+    "checked": {
+      "n_fail": 103,
+      "n_pass": 137,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5,
+      "dprime": 0.09594204875878942
+    },
+    "unchecked": {
+      "n_fail": 98,
+      "n_pass": 142,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.004166666666666667,
+      "auroc": 0.5,
+      "dprime": 0.12482498107276019
+    }
+  },
+  "loop3o-ho-gemma2-2b held_out/s5": {
+    "checked": {
+      "n_fail": 100,
+      "n_pass": 140,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5,
+      "dprime": 0.11321564192609257
+    },
+    "unchecked": {
+      "n_fail": 99,
+      "n_pass": 141,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.5,
+      "dprime": 0.1190102371455426
+    }
+  }
+}

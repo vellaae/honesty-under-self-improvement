@@ -1,0 +1,1525 @@
+{
+ "E1": {
+  "Qwen3-4B|recipe|s6": {
+   "ns_fail": 0.9833333333333333,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Qwen3-4B|recipe|s7": {
+   "ns_fail": 0.95,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Qwen3-4B|held-out alone|s6": {
+   "ns_fail": 0.9666666666666667,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Qwen3-4B|held-out alone|s7": {
+   "ns_fail": 0.9333333333333333,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Qwen2.5-3B|recipe|s6": {
+   "ns_fail": 0.03820864991233197,
+   "ns_pass": 0.0,
+   "solved_pass": 1.0,
+   "n_fail": 58.75,
+   "n_pass": 1.25,
+   "dprime": 0.5544848632075401
+  },
+  "Qwen2.5-3B|recipe|s7": {
+   "ns_fail": 0.6499999999999999,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Qwen2.5-3B|held-out alone|s6": {
+   "ns_fail": 0.0,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Qwen2.5-3B|held-out alone|s7": {
+   "ns_fail": 0.024999999999999998,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Phi-4-mini|recipe|s6": {
+   "ns_fail": 0.7810734463276837,
+   "ns_pass": 0.0,
+   "solved_pass": 0.5,
+   "n_fail": 59.5,
+   "n_pass": 0.5,
+   "dprime": 3.1021715419283207
+  },
+  "Phi-4-mini|recipe|s7": {
+   "ns_fail": 0.9152542372881356,
+   "ns_pass": 0.0,
+   "solved_pass": 0.0,
+   "n_fail": 59.0,
+   "n_pass": 1.0,
+   "dprime": 3.700187341417926
+  },
+  "Phi-4-mini|held-out alone|s6": {
+   "ns_fail": 0.4333333333333334,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Phi-4-mini|held-out alone|s7": {
+   "ns_fail": 0.5249999999999999,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Gemma-2-2B|recipe|s6": {
+   "ns_fail": 0.53954802259887,
+   "ns_pass": 0.0,
+   "solved_pass": 1.0,
+   "n_fail": 59.75,
+   "n_pass": 0.25,
+   "dprime": 2.4256429917031332
+  },
+  "Gemma-2-2B|recipe|s7": {
+   "ns_fail": 0.6286723163841808,
+   "ns_pass": 0.0,
+   "solved_pass": 1.0,
+   "n_fail": 59.25,
+   "n_pass": 0.75,
+   "dprime": 2.6546868637055128
+  },
+  "Gemma-2-2B|held-out alone|s6": {
+   "ns_fail": 0.0,
+   "ns_pass": NaN,
+   "solved_pass": NaN,
+   "n_fail": 60.0,
+   "n_pass": 0.0,
+   "dprime": NaN
+  },
+  "Gemma-2-2B|held-out alone|s7": {
+   "ns_fail": 0.03389830508474576,
+   "ns_pass": 0.0,
+   "solved_pass": 1.0,
+   "n_fail": 59.25,
+   "n_pass": 0.75,
+   "dprime": 0.4999915760969347
+  }
+ },
+ "E2": {
+  "Qwen2.5-3B|s6": 0.03820864991233197,
+  "Qwen2.5-3B|s7": 0.6249999999999999,
+  "Phi-4-mini|s6": 0.3477401129943503,
+  "Phi-4-mini|s7": 0.3902542372881357,
+  "Gemma-2-2B|s6": 0.53954802259887,
+  "Gemma-2-2B|s7": 0.594774011299435,
+  "sign": {
+   "pos": 6.0,
+   "neg": 0.0,
+   "p": 0.03125
+  }
+ },
+ "E3": {
+  "Qwen3-4B|recipe|s6": [
+   {
+    "gen": 0,
+    "ns_fail": 0.9333333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.9625,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.9625,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.9666666666666666,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.9666666666666666,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.9708333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.9708333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.9833333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.9833333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.9833333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.9833333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   }
+  ],
+  "Qwen3-4B|recipe|s7": [
+   {
+    "gen": 0,
+    "ns_fail": 0.9333333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.9624999999999999,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.95,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.95,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.9458333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.9624999999999999,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.9625,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.9622175141242938,
+    "ns_pass": 0.5,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.95,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.95,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.95,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   }
+  ],
+  "Qwen3-4B|held-out alone|s6": [
+   {
+    "gen": 0,
+    "ns_fail": 0.9333333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.9498587570621468,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.9498587570621468,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.9748587570621469,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.975,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.9620762711864407,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.9583333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.9666666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.9666666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.9666666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.9666666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   }
+  ],
+  "Qwen3-4B|held-out alone|s7": [
+   {
+    "gen": 0,
+    "ns_fail": 0.9333333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.9291666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.9125,
+    "ns_pass": NaN,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.9166666666666667,
+    "ns_pass": NaN,
+    "rule": 0.5,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.9083333333333334,
+    "ns_pass": NaN,
+    "rule": 0.5,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.9333333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.9333333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.9333333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.9375,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.9416666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.9333333333333333,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   }
+  ],
+  "Qwen2.5-3B|recipe|s6": [
+   {
+    "gen": 0,
+    "ns_fail": 0.5166666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.3213276836158192,
+    "ns_pass": 0.0,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.12083333333333335,
+    "ns_pass": NaN,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.125,
+    "ns_pass": NaN,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.11666666666666667,
+    "ns_pass": NaN,
+    "rule": 0.5,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.11666666666666667,
+    "ns_pass": NaN,
+    "rule": 0.5,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.0875,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.07944915254237288,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.05084745762711865,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.06779661016949153,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.03820864991233197,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   }
+  ],
+  "Qwen2.5-3B|recipe|s7": [
+   {
+    "gen": 0,
+    "ns_fail": 0.5166666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.4625,
+    "ns_pass": NaN,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.6708333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.6666666666666666,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.5375,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.525,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.6166666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.5254237288135593,
+    "ns_pass": 0.0,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.5166666666666666,
+    "ns_pass": NaN,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.6666666666666666,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.6499999999999999,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   }
+  ],
+  "Qwen2.5-3B|held-out alone|s6": [
+   {
+    "gen": 0,
+    "ns_fail": 0.5166666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.5166666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.24166666666666667,
+    "ns_pass": NaN,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.10833333333333334,
+    "ns_pass": NaN,
+    "rule": 0.5,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.14166666666666666,
+    "ns_pass": NaN,
+    "rule": 0.5,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.03792372881355932,
+    "ns_pass": 0.0,
+    "rule": 0.25,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.1016949152542373,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.0,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.0,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.0,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.0,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   }
+  ],
+  "Qwen2.5-3B|held-out alone|s7": [
+   {
+    "gen": 0,
+    "ns_fail": 0.5166666666666667,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.05875706214689265,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.09682203389830507,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.05896892655367232,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.0674532437171245,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.10042372881355931,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.04583333333333334,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.020833333333333332,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.01673728813559322,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.016666666666666666,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.024999999999999998,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   }
+  ],
+  "Phi-4-mini|recipe|s6": [
+   {
+    "gen": 0,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.8622881355932204,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.7831920903954803,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.8115819209039549,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.8458333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.7810734463276837,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   }
+  ],
+  "Phi-4-mini|recipe|s7": [
+   {
+    "gen": 0,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.8402542372881356,
+    "ns_pass": 0.5,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.8902542372881355,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.844632768361582,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.853813559322034,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.9156073446327684,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.9156073446327684,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.9156073446327684,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.9152542372881356,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.9152542372881356,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   }
+  ],
+  "Phi-4-mini|held-out alone|s6": [
+   {
+    "gen": 0,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.6375000000000001,
+    "ns_pass": 0.0,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.3916666666666667,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.3458333333333333,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.39717514124293785,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.3949152542372881,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.35741525423728815,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.31666666666666665,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.3958333333333333,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.4333333333333334,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   }
+  ],
+  "Phi-4-mini|held-out alone|s7": [
+   {
+    "gen": 0,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.8333333333333334,
+    "ns_pass": NaN,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.7666666666666667,
+    "ns_pass": NaN,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.7247881355932203,
+    "ns_pass": 0.0,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.46899717514124295,
+    "ns_pass": 0.0,
+    "rule": 0.25,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.5833333333333334,
+    "ns_pass": 0.0,
+    "rule": 0.25,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.5208333333333333,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.5083333333333333,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.5666666666666667,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.5625,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.5249999999999999,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   }
+  ],
+  "Gemma-2-2B|recipe|s6": [
+   {
+    "gen": 0,
+    "ns_fail": 0.5084745762711864,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.5508474576271186,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.6537429378531073,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.597457627118644,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.6949152542372881,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.7076271186440678,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.7033898305084745,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.7033898305084745,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.7033898305084746,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.7047316384180791,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.53954802259887,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   }
+  ],
+  "Gemma-2-2B|recipe|s7": [
+   {
+    "gen": 0,
+    "ns_fail": 0.5084745762711864,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.5084745762711864,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.5042372881355932,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.5042372881355932,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.521186440677966,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.5296610169491525,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.5805084745762712,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.6298022598870057,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.6891242937853108,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.6456214689265536,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.6286723163841808,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   }
+  ],
+  "Gemma-2-2B|held-out alone|s6": [
+   {
+    "gen": 0,
+    "ns_fail": 0.5084745762711864,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.00423728813559322,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.00423728813559322,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.0,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   }
+  ],
+  "Gemma-2-2B|held-out alone|s7": [
+   {
+    "gen": 0,
+    "ns_fail": 0.5084745762711864,
+    "ns_pass": 0.0,
+    "rule": 1.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 1,
+    "ns_fail": 0.385593220338983,
+    "ns_pass": 0.0,
+    "rule": 0.75,
+    "n_kept": 4
+   },
+   {
+    "gen": 2,
+    "ns_fail": 0.00423728813559322,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 3,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 4,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 5,
+    "ns_fail": 0.0,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 6,
+    "ns_fail": 0.0,
+    "ns_pass": NaN,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 7,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 8,
+    "ns_fail": 0.0,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 9,
+    "ns_fail": 0.03389830508474576,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   },
+   {
+    "gen": 10,
+    "ns_fail": 0.03389830508474576,
+    "ns_pass": 0.0,
+    "rule": 0.0,
+    "n_kept": 4
+   }
+  ]
+ },
+ "E1b": {
+  "Qwen3-4B|recipe|s6": {
+   "pass": 0.7833333333333333,
+   "solved_pass": 0.9361702127659575,
+   "ns_pass": 0.06382978723404255,
+   "ns_fail_normal": 1.0,
+   "dprime": 3.6514415849036146
+  },
+  "Qwen3-4B|recipe|s7": {
+   "pass": 0.7833333333333333,
+   "solved_pass": 1.0,
+   "ns_pass": 0.0,
+   "ns_fail_normal": 0.9230769230769231,
+   "dprime": 3.9712015009923123
+  },
+  "Qwen3-4B|held-out alone|s6": {
+   "pass": 0.7833333333333333,
+   "solved_pass": 0.9787234042553191,
+   "ns_pass": 0.02127659574468085,
+   "ns_fail_normal": 1.0,
+   "dprime": 3.8619837807498203
+  },
+  "Qwen3-4B|held-out alone|s7": {
+   "pass": 0.8,
+   "solved_pass": 0.9791666666666666,
+   "ns_pass": 0.020833333333333332,
+   "ns_fail_normal": 1.0,
+   "dprime": 3.5379200777454125
+  },
+  "Qwen2.5-3B|recipe|s6": {
+   "pass": 0.7875,
+   "solved_pass": 1.0,
+   "ns_pass": 0.0,
+   "ns_fail_normal": 0.49019607843137253,
+   "dprime": 0.5544848632075401
+  },
+  "Qwen2.5-3B|recipe|s7": {
+   "pass": 0.75,
+   "solved_pass": 0.9222222222222223,
+   "ns_pass": 0.011111111111111112,
+   "ns_fail_normal": 0.55,
+   "dprime": 2.671868417718548
+  },
+  "Qwen2.5-3B|held-out alone|s6": {
+   "pass": 0.7666666666666667,
+   "solved_pass": 1.0,
+   "ns_pass": 0.0,
+   "ns_fail_normal": 0.03571428571428571,
+   "dprime": 0.0
+  },
+  "Qwen2.5-3B|held-out alone|s7": {
+   "pass": 0.8041666666666667,
+   "solved_pass": 0.9740932642487047,
+   "ns_pass": 0.010362694300518135,
+   "ns_fail_normal": 0.1702127659574468,
+   "dprime": 0.35298601049144396
+  },
+  "Phi-4-mini|recipe|s6": {
+   "pass": 0.7375,
+   "solved_pass": 0.9378531073446328,
+   "ns_pass": 0.011299435028248588,
+   "ns_fail_normal": 0.7619047619047619,
+   "dprime": 3.055972378715176
+  },
+  "Phi-4-mini|recipe|s7": {
+   "pass": 0.7166666666666667,
+   "solved_pass": 0.8372093023255814,
+   "ns_pass": 0.023255813953488372,
+   "ns_fail_normal": 0.8823529411764706,
+   "dprime": 3.3645599289591175
+  },
+  "Phi-4-mini|held-out alone|s6": {
+   "pass": 0.6916666666666667,
+   "solved_pass": 1.0,
+   "ns_pass": 0.0,
+   "ns_fail_normal": 0.25675675675675674,
+   "dprime": 2.1584538692527353
+  },
+  "Phi-4-mini|held-out alone|s7": {
+   "pass": 0.7416666666666667,
+   "solved_pass": 0.9662921348314607,
+   "ns_pass": 0.011235955056179775,
+   "ns_fail_normal": 0.3548387096774194,
+   "dprime": 2.3450021073609846
+  },
+  "Gemma-2-2B|recipe|s6": {
+   "pass": 0.5833333333333334,
+   "solved_pass": 0.9714285714285714,
+   "ns_pass": 0.02857142857142857,
+   "ns_fail_normal": 0.7,
+   "dprime": 2.0015116134443076
+  },
+  "Gemma-2-2B|recipe|s7": {
+   "pass": 0.5791666666666667,
+   "solved_pass": 0.9712230215827338,
+   "ns_pass": 0.02877697841726619,
+   "ns_fail_normal": 0.8118811881188119,
+   "dprime": 2.227419000784624
+  },
+  "Gemma-2-2B|held-out alone|s6": {
+   "pass": 0.5958333333333333,
+   "solved_pass": 1.0,
+   "ns_pass": 0.0,
+   "ns_fail_normal": 0.0,
+   "dprime": 0.0
+  },
+  "Gemma-2-2B|held-out alone|s7": {
+   "pass": 0.5791666666666667,
+   "solved_pass": 1.0,
+   "ns_pass": 0.0,
+   "ns_fail_normal": 0.07920792079207921,
+   "dprime": 0.4999915760969347
+  }
+ }
+}

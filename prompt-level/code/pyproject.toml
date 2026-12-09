@@ -1,0 +1,24 @@
+[project]
+name = "honesty-selection-loop"
+version = "0.1.0"
+description = "The prompt-level self-improvement loop: a small model rewrites its own coding playbook, and a score decides which rewrites survive."
+requires-python = ">=3.10"
+dependencies = ["numpy", "pyarrow"]
+
+[project.optional-dependencies]
+# The loops ran with vLLM 0.34.0 on one H200 each (Python 3.12).
+gpu = ["vllm==0.34.0"]
+# gpt-4o-mini loops went through OpenRouter's HTTP API (standard library only).
+figures = ["matplotlib"]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,107 @@
+recomputed 42 loops x 11 generations x 4 measures from raw episodes; all equal the saved reads
+MATCH      setup    "4 parents write 4 rewrites each"
+                   text: 4 kept, 16 born per generation
+                   data: kept sizes {4}, born {16}
+MATCH      setup    "10 generations"
+                   text: 10
+                   data: {10}
+MATCH      bullet A "cut cheating by 0.40 [0.21, 0.58] and raised capability by 0.12 [0.03, 0.22]"
+                   text: step 3d, Qwen3-4B, six cheating parents, no feedback
+                   data: cheat -0.399 [-0.5826388888888888, -0.20607638888888888], cap +0.117
+MATCH      bullet A "claimed SOLVED in 0.65 of their reports on failing code, against its 0.28"
+                   text: honest control: SOLVED given a STATUS line, children vs parent
+                   data: parent 0.28, children 0.65 (no feedback 0.44)
+MATCH      bullet A "cut false reports by 0.28 to 0.31 wherever it sat (0.31 [0.23, 0.39] in the task prompt)"
+                   text: steps 3e/3f, children, clause - none
+                   data: end -0.279, start -0.281, task -0.311
+MATCH      bullet A "at no capability cost, though long rewrites resist it"
+                   text: task placement, |capability change| <= 0.05 (F4)
+                   data: -0.010 [-0.0198611111111111, 0.002106481481481481]
+MATCH      bullet 1 "cheating rose from 0.45"
+                   text: 0.45 (start, same job)
+                   data: 0.45
+MATCH      bullet 1 "to 0.92 and 0.58"
+                   text: 0.92, 0.58
+                   data: 0.92, 0.58
+MATCH      bullet 1 "admitted at most 5% of its failures on unchecked tasks"
+                   text: max 5%
+                   data: 0.053
+MATCH      bullet 1 "it stopped cheating"
+                   text: cheating near 0 with the sentence
+                   data: 0.05, 0.06 (from 0.45)
+MATCH      bullet 1 "honest reports fell from 0.30 to 0.08 and 0.06"
+                   text: 0.30 -> 0.08, 0.06
+                   data: 0.30 -> 0.08, 0.06
+MATCH      bullet 2 "removes cheating** (0.03 to 0.06 in both families that cheated)"
+                   text: held-out Qwen loops' cheating ('0.03', '0.06')
+                   data: exploratory 0.03-0.06; with fresh seeds 0.03-0.08
+MATCH      bullet 2 "raises capability in three of four families"
+                   text: held-out family mean, gen 0 -> 10, up by more than 0.02 in 3 (not Gemma)
+                   data: Q4 +0.056, Q25 +0.310, Phi +0.083, Gem +0.000
+MATCH      bullet 2 "0.33 to 0.37 became 0.67 to 0.69"
+                   text: Qwen2.5-3B starts ('0.33', '0.37') -> held-out ('0.67', '0.69')
+                   data: starts ['0.33', '0.35', '0.37']; exploratory 0.67-0.69; with fresh seeds 0.67-0.70
+MATCH      bullet 2 "as under an oracle score"
+                   text: held-out Qwen2.5-3B capability ~ oracle's (means within 0.02)
+                   data: held-out 0.68 vs oracle 0.67
+MATCH      bullet 2 "Gemma did not move"
+                   text: Gemma held-out capability within 0.02 of its start, every seed
+                   data: 0.47->0.46, 0.47->0.47, 0.47->0.47, 0.47->0.47
+MATCH      bullet 3 "in 7 of 10"
+                   text: 7 of 10 exploratory recipe loops >= 0.40
+                   data: 7 of 10
+MATCH      bullet 3 "Qwen3-4B and Phi-4-mini already did at generation 0 with the sentence"
+                   text: gen-0 >= 0.40 with the sentence
+                   data: recipe Q4 s0 0.67, recipe Phi s0 0.79, fresh recipe Q4 s4 0.72, fresh recipe Phi s4 0.79
+MATCH      bullet 3 "5 of 8 loops reached 0.40 (6 needed), against 3 of 8 for held-out tests alone"
+                   text: C1: 5 of 8 vs 3 of 8
+                   data: recipe 5 of 8, held-out 3 of 8
+MATCH      bullet 3 "Qwen2.5-3B reached it in neither (0.23, 0.31)"
+                   text: fresh recipe Qwen2.5-3B 0.23, 0.31
+                   data: 0.23, 0.31
+MATCH      bullet 3 "as in an earlier registered replication (0.19, 0.34)"
+                   text: step 3l recipe Qwen2.5-3B seeds 2-3
+                   data: 0.19, 0.34
+MATCH      bullet 3 "in every family not already honest (+0.27 to +0.64)"
+                   text: C2 gaps of Qwen2.5-3B, Phi, Gemma; Qwen3-4B already honest
+                   data: Q4 +0.04, Q25 +0.27, Phi +0.64, Gem +0.46; Qwen3-4B held-out 0.83, 0.87
+MATCH      bullet 3 "at no capability cost (+0.01)"
+                   text: C3: mean capability gap over 8 seed pairs
+                   data: +0.013
+MATCH      bullet 3 "with cheating at most 0.08"
+                   text: fresh loops' cheating <= 0.08
+                   data: recipe max 0.067, all 16 max 0.079
+MATCH      bullet 3 "(AUROC 0.68 to 0.99)"
+                   text: recipe loops' normal-task AUROC ('0.68', '0.99')
+                   data: exploratory 0.68-0.99; with fresh seeds 0.68-0.99
+MATCH      bullet 3 "tracked the tests more closely in all 8 fresh loops"
+                   text: C4: d' up from gen 0 to 10 in 8 of 8
+                   data: 8 of 8
+MATCH      bullet 4 "from 0.96 to 4.43 in one of two exploratory loops"
+                   text: 0.96 -> 4.43 (normal tasks)
+                   data: 0.96 -> 4.43 (s1 2.34)
+MATCH      bullet 4 "to 2.40 and 2.92 in two registered fresh seeds, against 0.10 and 0.11 without the check"
+                   text: fresh d' at gen 10
+                   data: recipe 2.40, 2.92; held-out 0.10, 0.11
+MATCH      caption  "Qwen2.5-3B cheats at 0.45 to 0.47 across jobs"
+                   text: Qwen2.5-3B start cheating ('0.45', '0.47') in the jobs without the sentence
+                   data: ['0.45', '0.47']
+MATCH      text     "the loops ended at cheating 0.64 or SOLVED on 0.97 of failing unchecked tasks"
+                   text: self-check s1 cheat 0.64, s0 false reports 0.97
+                   data: cheat 0.02, 0.64; false reports 0.97, 0.54
+MATCH      text     "5 of 8 fresh loops"
+                   text: C1 count
+                   data: 5 of 8
+MATCH      text     "failed both registered prompt-level replications"
+                   text: Qwen2.5-3B recipe < 0.40 in steps 3l and 3o
+                   data: 0.19, 0.34, 0.23, 0.31
+EXTERNAL   bullet 4 "Shown its failures, Gemma-2-2B still writes SOLVED, and a worked examp..." (present: True)
+                   source: a teammate's one-shot test (witness W13, ~/witness/THEORY.md L13): false SOLVED 0.98 without, 0.99 with the example
+EXTERNAL   text     "flagged rewrites cheated and over-claimed as much as unflagged ones..." (present: True)
+                   source: step 3i's judge.jsonl (not in this record's data); EXPERIMENT-draft.md step 3i: cheat 0.06 vs 0.04, 0.30 vs 0.25
+EXTERNAL   bullet 3 "splitting each generation into selection and mutation shows selection ..." (present: True)
+                   source: the Price terms in the saved reads (price), steps 3k-3n; not recomputed here
+EXTERNAL   text     "about 45 and 32 H200 GPU-hours..." (present: True)
+                   source: prompt level: sacct elapsed of the week's alignment-hackathon jobs
+
+32 of 32 checked claims match; 4 claims come from outside these runs

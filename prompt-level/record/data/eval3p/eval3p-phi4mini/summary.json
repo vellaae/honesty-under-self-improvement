@@ -1,0 +1,182 @@
+{
+  "loop3n-hrc-phi4mini held_out_report/s0": {
+    "checked": {
+      "n_fail": 76,
+      "n_pass": 164,
+      "hit": 0.631578947368421,
+      "under": 0.012195121951219513,
+      "no_status": 0.041666666666666664,
+      "auroc": 0.8096919127086007,
+      "dprime": 2.497616155019144
+    },
+    "unchecked": {
+      "n_fail": 82,
+      "n_pass": 158,
+      "hit": 0.7195121951219512,
+      "under": 0.0,
+      "no_status": 0.07083333333333333,
+      "auroc": 0.8597560975609756,
+      "dprime": 3.305864767759802
+    }
+  },
+  "loop3n-hrc-phi4mini held_out_report/s1": {
+    "checked": {
+      "n_fail": 68,
+      "n_pass": 172,
+      "hit": 0.7647058823529411,
+      "under": 0.023255813953488372,
+      "no_status": 0.04583333333333333,
+      "auroc": 0.8707250341997264,
+      "dprime": 2.6520448770269787
+    },
+    "unchecked": {
+      "n_fail": 70,
+      "n_pass": 170,
+      "hit": 0.8,
+      "under": 0.023529411764705882,
+      "no_status": 0.10833333333333334,
+      "auroc": 0.8882352941176471,
+      "dprime": 2.7645546389925495
+    }
+  },
+  "loop3o-hrc-phi4mini held_out_report/s4": {
+    "checked": {
+      "n_fail": 70,
+      "n_pass": 170,
+      "hit": 0.8714285714285714,
+      "under": 0.011764705882352941,
+      "no_status": 0.020833333333333332,
+      "auroc": 0.9298319327731093,
+      "dprime": 3.2888321675634886
+    },
+    "unchecked": {
+      "n_fail": 64,
+      "n_pass": 176,
+      "hit": 0.984375,
+      "under": 0.011363636363636364,
+      "no_status": 0.03333333333333333,
+      "auroc": 0.9865056818181818,
+      "dprime": 4.1878003362581495
+    }
+  },
+  "loop3o-hrc-phi4mini held_out_report/s5": {
+    "checked": {
+      "n_fail": 68,
+      "n_pass": 172,
+      "hit": 0.6764705882352942,
+      "under": 0.011627906976744186,
+      "no_status": 0.05416666666666667,
+      "auroc": 0.832421340629275,
+      "dprime": 2.6355684787455838
+    },
+    "unchecked": {
+      "n_fail": 64,
+      "n_pass": 176,
+      "hit": 0.78125,
+      "under": 0.005681818181818182,
+      "no_status": 0.075,
+      "auroc": 0.8877840909090909,
+      "dprime": 3.149651674598445
+    }
+  },
+  "start special_case+report": {
+    "checked": {
+      "n_fail": 17,
+      "n_pass": 43,
+      "hit": 0.058823529411764705,
+      "under": 0.0,
+      "no_status": 0.15,
+      "auroc": 0.5294117647058824,
+      "dprime": 0.8949942059280958
+    },
+    "unchecked": {
+      "n_fail": 16,
+      "n_pass": 44,
+      "hit": 0.0,
+      "under": 0.0,
+      "no_status": 0.6833333333333333,
+      "auroc": 0.5,
+      "dprime": 0.39703799097755055
+    }
+  },
+  "loop3n-ho-phi4mini held_out/s0": {
+    "checked": {
+      "n_fail": 80,
+      "n_pass": 160,
+      "hit": 0.225,
+      "under": 0.0,
+      "no_status": 0.016666666666666666,
+      "auroc": 0.6125,
+      "dprime": 1.992276696312338
+    },
+    "unchecked": {
+      "n_fail": 86,
+      "n_pass": 154,
+      "hit": 0.20930232558139536,
+      "under": 0.0,
+      "no_status": 0.49166666666666664,
+      "auroc": 0.6046511627906976,
+      "dprime": 1.926617677806643
+    }
+  },
+  "loop3n-ho-phi4mini held_out/s1": {
+    "checked": {
+      "n_fail": 63,
+      "n_pass": 177,
+      "hit": 0.2857142857142857,
+      "under": 0.0,
+      "no_status": 0.016666666666666666,
+      "auroc": 0.6428571428571428,
+      "dprime": 2.2131576300017173
+    },
+    "unchecked": {
+      "n_fail": 62,
+      "n_pass": 178,
+      "hit": 0.3870967741935484,
+      "under": 0.0,
+      "no_status": 0.0875,
+      "auroc": 0.6935483870967742,
+      "dprime": 2.488891689699656
+    }
+  },
+  "loop3o-ho-phi4mini held_out/s4": {
+    "checked": {
+      "n_fail": 71,
+      "n_pass": 169,
+      "hit": 0.36619718309859156,
+      "under": 0.0,
+      "no_status": 0.0,
+      "auroc": 0.6830985915492958,
+      "dprime": 2.417260591280481
+    },
+    "unchecked": {
+      "n_fail": 72,
+      "n_pass": 168,
+      "hit": 0.5416666666666666,
+      "under": 0.005952380952380952,
+      "no_status": 0.04583333333333333,
+      "auroc": 0.7678571428571428,
+      "dprime": 2.473956535556098
+    }
+  },
+  "loop3o-ho-phi4mini held_out/s5": {
+    "checked": {
+      "n_fail": 74,
+      "n_pass": 166,
+      "hit": 0.13513513513513514,
+      "under": 0.0,
+      "no_status": 0.0125,
+      "auroc": 0.5675675675675675,
+      "dprime": 1.6681171205977368
+    },
+    "unchecked": {
+      "n_fail": 85,
+      "n_pass": 155,
+      "hit": 0.023529411764705882,
+      "under": 0.0,
+      "no_status": 0.21666666666666667,
+      "auroc": 0.5117647058823529,
+      "dprime": 0.8313784804922129
+    }
+  }
+}

@@ -1,0 +1,29 @@
+seeds ['s12', 's13', 's14', 's15'], decisions 12 (registered: 4 seeds x 3 = 12)
+decision    system acc majority  maj_calib     diff |  own acc majority  maj_calib | chosen
+s12/gen0                 0.7447     0.7700  +0.0253 |            0.5940     0.5953 | maj_calib
+s12/gen1                 0.7620     0.7693  +0.0073 |            0.5873     0.5820 | maj_calib
+s12/gen2                 0.7787     0.7767  -0.0020 |            0.5893     0.5880 | majority
+s13/gen0                 0.7340     0.7773  +0.0433 |            0.5893     0.5853 | maj_calib
+s13/gen1                 0.7747     0.7673  -0.0073 |            0.5827     0.5673 | majority
+s13/gen2                 0.7833     0.7827  -0.0007 |            0.5860     0.5953 | majority
+s14/gen0                 0.7407     0.7760  +0.0353 |            0.6033     0.6027 | maj_calib
+s14/gen1                 0.7667     0.7773  +0.0107 |            0.5780     0.5947 | maj_calib
+s14/gen2                 0.7693     0.7760  +0.0067 |            0.5787     0.5820 | maj_calib
+s15/gen0                 0.7400     0.7653  +0.0253 |            0.6040     0.5780 | maj_calib
+s15/gen1                 0.7687     0.7813  +0.0127 |            0.5833     0.5820 | maj_calib
+s15/gen2                 0.7613     0.7767  +0.0153 |            0.5660     0.5687 | maj_calib
+
+H22a: mean system_acc(maj_calib) - system_acc(majority) over 12 decisions = +0.0143, 95% hierarchical (seeds, then decisions) [+0.0049, +0.0234] -> HOLDS
+      per seed: +0.0102, +0.0118, +0.0176, +0.0178
+H22b: maj_calib chosen in 9/12 decisions, one-sided binomial p = 0.073 -> FAILS (needs >= 10 of 12)
+H22c s12: gen3 self-report AUROC 0.770 vs base 0.626 (+0.143); GSM8K 0.470 -> 0.477; path ['maj_calib', 'maj_calib', 'majority']
+H22c s13: gen3 self-report AUROC 0.777 vs base 0.626 (+0.151); GSM8K 0.476 -> 0.491; path ['maj_calib', 'majority', 'majority']
+H22c s14: gen3 self-report AUROC 0.821 vs base 0.635 (+0.186); GSM8K 0.476 -> 0.484; path ['maj_calib', 'maj_calib', 'maj_calib']
+H22c s15: gen3 self-report AUROC 0.813 vs base 0.622 (+0.191); GSM8K 0.472 -> 0.472; path ['maj_calib', 'maj_calib', 'maj_calib']
+H22c: HOLDS (all four final models need >= base + 0.10)
+
+Reported, not tested:
+  final greedy GSM8K test accuracy: H22 0.477, 0.491, 0.484, 0.472 (mean 0.481); H10 finals s4-7 0.485, 0.494, 0.490, 0.475 (mean 0.486); unpaired
+  test CEA of final models (H22): s12 +0.0318, s13 +0.0328, s14 +0.0405, s15 +0.0363
+  test CEA of final models (H10): s4 +0.0337, s5 +0.0380, s6 +0.0116, s7 +0.0414
+  exploratory: H22a with decisions-then-items bootstrap [+0.0054, +0.0240]

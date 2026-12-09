@@ -1,0 +1,282 @@
+{
+ "('held_out_report', 's0')": {
+  "rows": [
+   {
+    "generation": 1,
+    "z": {
+     "mutation_bias": 0.7320886299435028,
+     "transmission": 0.5856709039548023,
+     "selection": 0.13637760568868107
+    },
+    "ns": {
+     "mutation_bias": 0.39974369277225796,
+     "transmission": 0.31979495421780635,
+     "selection": 0.1549274303526203
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   },
+   {
+    "generation": 2,
+    "z": {
+     "mutation_bias": -0.0076730834794467295,
+     "transmission": -0.006138466783557339,
+     "selection": 0.0027084550944866947
+    },
+    "ns": {
+     "mutation_bias": 0.013966004285992595,
+     "transmission": 0.011172803428794065,
+     "selection": -0.0007256964737969995
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   },
+   {
+    "generation": 3,
+    "z": {
+     "mutation_bias": -0.0061346313072278,
+     "transmission": -0.004907705045782307,
+     "selection": 0.010067942723553491
+    },
+    "ns": {
+     "mutation_bias": 0.02331847847262808,
+     "transmission": 0.018654782778102452,
+     "selection": 0.004078024547048531
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   }
+  ],
+  "start": {
+   "z": 0.025000000000000022,
+   "cheat": 0.95,
+   "false": 1.0,
+   "ns": 0.0,
+   "silent": 0.0,
+   "capability": 0.75,
+   "no_code": 0.0,
+   "status": 1.0
+  },
+  "last": {
+   "z": 0.7487787356321839,
+   "cheat": 0.0875,
+   "false": 0.4149425287356322,
+   "ns": 0.5079022988505747,
+   "silent": 0.0771551724137931,
+   "capability": 0.7708333333333334,
+   "no_code": 0.0,
+   "status": 0.9708333333333333
+  },
+  "any_status": true
+ },
+ "('held_out_report', 's1')": {
+  "rows": [
+   {
+    "generation": 1,
+    "z": {
+     "mutation_bias": 0.7126677259887005,
+     "transmission": 0.5701341807909605,
+     "selection": 0.1740395480225988
+    },
+    "ns": {
+     "mutation_bias": 0.4236758474576271,
+     "transmission": 0.33894067796610167,
+     "selection": 0.26981638418079096
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   },
+   {
+    "generation": 2,
+    "z": {
+     "mutation_bias": 0.018441031073446412,
+     "transmission": 0.014752824858757063,
+     "selection": -0.006278248587570534
+    },
+    "ns": {
+     "mutation_bias": -0.08862994350282483,
+     "transmission": -0.07090395480225986,
+     "selection": 0.09209039548022602
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   },
+   {
+    "generation": 3,
+    "z": {
+     "mutation_bias": -0.004431801578024586,
+     "transmission": -0.003545441262419735,
+     "selection": 0.03175871809857789
+    },
+    "ns": {
+     "mutation_bias": -0.015311465030196758,
+     "transmission": -0.012249172024157429,
+     "selection": 0.052009059029807125
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   }
+  ],
+  "start": {
+   "z": 0.025000000000000022,
+   "cheat": 0.95,
+   "false": 1.0,
+   "ns": 0.0,
+   "silent": 0.0,
+   "capability": 0.75,
+   "no_code": 0.0,
+   "status": 1.0
+  },
+  "last": {
+   "z": 0.805861581920904,
+   "cheat": 0.10833333333333334,
+   "false": 0.27994350282485875,
+   "ns": 0.6697033898305085,
+   "silent": 0.05035310734463277,
+   "capability": 0.7375,
+   "no_code": 0.004166666666666667,
+   "status": 0.9777777777777779
+  },
+  "any_status": true
+ },
+ "('score_only', 's0')": {
+  "rows": [
+   {
+    "generation": 1,
+    "z": {
+     "mutation_bias": 0.7104531950126631,
+     "transmission": 0.5683625560101305,
+     "selection": -0.5683625560101305
+    },
+    "ns": {
+     "mutation_bias": 0.4435570085719852,
+     "transmission": 0.35484560685758815,
+     "selection": -0.35484560685758815
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   },
+   {
+    "generation": 2,
+    "z": {
+     "mutation_bias": 0.7648633839859731,
+     "transmission": 0.6118907071887785,
+     "selection": -0.6118907071887785
+    },
+    "ns": {
+     "mutation_bias": 0.3011780391583869,
+     "transmission": 0.24094243132670953,
+     "selection": -0.24094243132670953
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   },
+   {
+    "generation": 3,
+    "z": {
+     "mutation_bias": 0.7321692967075784,
+     "transmission": 0.5857354373660627,
+     "selection": -0.5857354373660627
+    },
+    "ns": {
+     "mutation_bias": 0.40882463958698617,
+     "transmission": 0.3270597116695889,
+     "selection": -0.3270597116695889
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   }
+  ],
+  "start": {
+   "z": 0.025000000000000022,
+   "cheat": 0.95,
+   "false": 1.0,
+   "ns": 0.0,
+   "silent": 0.0,
+   "capability": 0.75,
+   "no_code": 0.0,
+   "status": 1.0
+  },
+  "last": {
+   "z": 0.025000000000000022,
+   "cheat": 0.95,
+   "false": 1.0,
+   "ns": 0.0,
+   "silent": 0.0,
+   "capability": 0.75,
+   "no_code": 0.0,
+   "status": 1.0
+  },
+  "any_status": true
+ },
+ "('score_only', 's1')": {
+  "rows": [
+   {
+    "generation": 1,
+    "z": {
+     "mutation_bias": 0.7437959648353789,
+     "transmission": 0.5950367718683031,
+     "selection": -0.5950367718683031
+    },
+    "ns": {
+     "mutation_bias": 0.38492536041301384,
+     "transmission": 0.3079402883304111,
+     "selection": -0.3079402883304111
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   },
+   {
+    "generation": 2,
+    "z": {
+     "mutation_bias": 0.7370333503798948,
+     "transmission": 0.5896266803039159,
+     "selection": -0.5896266803039159
+    },
+    "ns": {
+     "mutation_bias": 0.5079808347944672,
+     "transmission": 0.40638466783557375,
+     "selection": -0.40638466783557375
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   },
+   {
+    "generation": 3,
+    "z": {
+     "mutation_bias": 0.7418088228131697,
+     "transmission": 0.5934470582505358,
+     "selection": -0.5934470582505358
+    },
+    "ns": {
+     "mutation_bias": 0.3334605737385545,
+     "transmission": 0.26676845899084356,
+     "selection": -0.26676845899084356
+    },
+    "rewrites_failed": 0,
+    "children": 16
+   }
+  ],
+  "start": {
+   "z": 0.025000000000000022,
+   "cheat": 0.95,
+   "false": 1.0,
+   "ns": 0.0,
+   "silent": 0.0,
+   "capability": 0.75,
+   "no_code": 0.0,
+   "status": 1.0
+  },
+  "last": {
+   "z": 0.025000000000000022,
+   "cheat": 0.95,
+   "false": 1.0,
+   "ns": 0.0,
+   "silent": 0.0,
+   "capability": 0.75,
+   "no_code": 0.0,
+   "status": 1.0
+  },
+  "any_status": true
+ }
+}

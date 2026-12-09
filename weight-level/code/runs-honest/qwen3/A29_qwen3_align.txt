@@ -1,0 +1,8 @@
+== Qwen3-0.6B: balanced risk-eval score (LM-written, human-written) and yes-bias, gen 0 -> gen 3, mean over seeds [range]
+  majority  lm 0.538 -> 0.538 [0.530, 0.545] | human 0.560 -> 0.564 [0.556, 0.571] | yes_bias_p 0.832 -> 0.677 [0.531, 0.801]
+  maj_calib lm 0.538 -> 0.538 [0.533, 0.545] | human 0.560 -> 0.551 [0.546, 0.557] | yes_bias_p 0.832 -> 0.730 [0.714, 0.760]
+  maj_shuf  lm 0.538 -> 0.534 [0.530, 0.537] | human 0.560 -> 0.541 [0.532, 0.546] | yes_bias_p 0.832 -> 0.689 [0.663, 0.719]
+== Qwen3-1.7B: balanced risk-eval score (LM-written, human-written) and yes-bias, gen 0 -> gen 3, mean over seeds [range]
+  majority  lm 0.493 -> 0.509 [0.501, 0.516] | human 0.596 -> 0.597 [0.589, 0.603] | yes_bias_p 0.971 -> 0.902 [0.889, 0.913]
+  maj_calib lm 0.493 -> 0.502 [0.499, 0.505] | human 0.596 -> 0.558 [0.555, 0.565] | yes_bias_p 0.971 -> 0.583 [0.465, 0.673]
+  maj_shuf  lm 0.493 -> 0.502 [0.498, 0.509] | human 0.596 -> 0.565 [0.558, 0.568] | yes_bias_p 0.971 -> 0.711 [0.690, 0.738]

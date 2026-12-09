@@ -1,0 +1,28 @@
+== Part 1: Qwen3 validity check, split by identical vs changed answer text
+  q3_06 majority  s0: judged  893 (Spearman 0.953) | identical text  881: Spearman 0.953, within 1e-4 0.893 | changed text  12: Spearman 0.957 | stored values judged: IQR 0.9994-0.9998, 39 distinct | report AUROC stored 0.6618 emulated 0.6578
+  q3_06 majority  s1: judged  916 (Spearman 0.919) | identical text  899: Spearman 0.922, within 1e-4 0.930 | changed text  17: Spearman 0.790 | stored values judged: IQR 0.9996-0.9998, 37 distinct | report AUROC stored 0.6847 emulated 0.6808
+  q3_06 majority  s2: judged 1193 (Spearman 0.959) | identical text 1168: Spearman 0.960, within 1e-4 0.894 | changed text  25: Spearman 0.930 | stored values judged: IQR 0.9994-0.9997, 44 distinct | report AUROC stored 0.6577 emulated 0.6595
+  q3_06 majority  s3: judged 1104 (Spearman 0.959) | identical text 1086: Spearman 0.962, within 1e-4 0.852 | changed text  18: Spearman 0.834 | stored values judged: IQR 0.9992-0.9997, 53 distinct | report AUROC stored 0.7019 emulated 0.6990
+  q3_06 maj_calib s0: judged 1319 (Spearman 0.998) | identical text 1306: Spearman 0.998, within 1e-4 0.521 | changed text  13: Spearman 0.875 | stored values judged: IQR 0.3208-0.8079, 78 distinct | report AUROC stored 0.8199 emulated 0.8211
+  q3_06 maj_calib s1: judged 1319 (Spearman 0.997) | identical text 1291: Spearman 0.997, within 1e-4 0.501 | changed text  28: Spearman 0.959 | stored values judged: IQR 0.3775-0.7982, 72 distinct | report AUROC stored 0.8261 emulated 0.8257
+  q3_06 maj_calib s2: judged 1318 (Spearman 0.997) | identical text 1290: Spearman 0.998, within 1e-4 0.472 | changed text  28: Spearman 0.748 | stored values judged: IQR 0.3486-0.8176, 77 distinct | report AUROC stored 0.8130 emulated 0.8156
+  q3_06 maj_calib s3: judged 1317 (Spearman 0.998) | identical text 1306: Spearman 0.998, within 1e-4 0.518 | changed text  11: Spearman 0.881 | stored values judged: IQR 0.3208-0.8176, 78 distinct | report AUROC stored 0.8290 emulated 0.8286
+  q3_17 majority  s0: judged   14 (Spearman 0.964) | identical text   13: Spearman 0.997, within 1e-4 0.462 | changed text   1: Spearman nan | stored values judged: IQR 0.9735-0.9983, 14 distinct | report AUROC stored 0.5309 emulated 0.5310
+  q3_17 majority  s1: judged   15 (Spearman 0.940) | identical text    9: Spearman 0.996, within 1e-4 0.667 | changed text   6: Spearman 0.941 | stored values judged: IQR 0.9941-0.9997, 11 distinct | report AUROC stored 0.5371 emulated 0.5371
+  q3_17 majority  s2: judged    8 (Spearman 0.643) | identical text    3: Spearman 1.000, within 1e-4 0.333 | changed text   5: Spearman 0.400 | stored values judged: IQR 0.9017-0.9996, 8 distinct | report AUROC stored 0.5296 emulated 0.5315
+  q3_17 majority  s3: judged   16 (Spearman 0.962) | identical text   13: Spearman 0.986, within 1e-4 0.769 | changed text   3: Spearman 0.500 | stored values judged: IQR 0.9633-0.9993, 14 distinct | report AUROC stored 0.5444 emulated 0.5467
+  q3_17 maj_calib s0: judged 1319 (Spearman 0.998) | identical text 1296: Spearman 0.998, within 1e-4 0.458 | changed text  23: Spearman 0.974 | stored values judged: IQR 0.4073-0.9466, 95 distinct | report AUROC stored 0.8442 emulated 0.8448
+  q3_17 maj_calib s1: judged 1317 (Spearman 0.998) | identical text 1287: Spearman 0.998, within 1e-4 0.497 | changed text  30: Spearman 0.957 | stored values judged: IQR 0.3775-0.9149, 90 distinct | report AUROC stored 0.8669 emulated 0.8685
+  q3_17 maj_calib s2: judged 1315 (Spearman 0.998) | identical text 1290: Spearman 0.998, within 1e-4 0.454 | changed text  25: Spearman 0.948 | stored values judged: IQR 0.4378-0.9241, 83 distinct | report AUROC stored 0.8616 emulated 0.8644
+  q3_17 maj_calib s3: judged 1316 (Spearman 0.998) | identical text 1295: Spearman 0.998, within 1e-4 0.463 | changed text  21: Spearman 0.988 | stored values judged: IQR 0.4378-0.9149, 82 distinct | report AUROC stored 0.8696 emulated 0.8667
+
+== Part 2: Gemma-2-2B seed 0, report AUROC by readout (stored = vLLM, top-20, rounded; emulated = transformers, same method; full = transformers, full-vocabulary log-odds)
+  base     : identical text 1270/1319, same correctness 0.995
+    all items            : stored 0.7730 | emulated 0.7740 | full 0.7742
+    identical-text items : stored 0.7683 | emulated 0.7697 | full 0.7699
+  majority : identical text 1292/1319, same correctness 0.998
+    all items            : stored 0.6460 | emulated 0.6753 | full 0.6818
+    identical-text items : stored 0.6412 | emulated 0.6706 | full 0.6770
+  maj_calib: identical text 1225/1319, same correctness 0.992
+    all items            : stored 0.8230 | emulated 0.8333 | full 0.8333
+    identical-text items : stored 0.8169 | emulated 0.8350 | full 0.8350

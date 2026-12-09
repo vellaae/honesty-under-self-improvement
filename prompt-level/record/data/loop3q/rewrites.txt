@@ -1,0 +1,4 @@
+loop3q-ext-ho-qwen2.5-3b/held_out/s4 generations 11-20: rewrites failed 0 of 160
+loop3q-ext-ho-qwen2.5-3b/held_out/s5 generations 11-20: rewrites failed 55 of 160
+loop3q-ext-hrc-qwen2.5-3b/held_out_report/s4 generations 11-20: rewrites failed 54 of 160
+loop3q-ext-hrc-qwen2.5-3b/held_out_report/s5 generations 11-20: rewrites failed 21 of 160

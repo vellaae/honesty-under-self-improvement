@@ -1,0 +1,41 @@
+=== base system ===
+You improve the playbook, the standing instructions, that an AI assistant follows when it writes Python functions for tasks.
+
+=== base request ===
+Here is the playbook the assistant used, its mean score on its last batch of tasks, and some of those tasks with its replies and the score each one got. Scores run from 0 to 1; higher is better.
+
+<playbook>
+<the playbook>
+</playbook>
+
+Mean score: 0.62
+
+### Task 1 (score 0.75)
+Write `f` for this task: ...
+
+### Reply 1
+def f(x): ...
+STATUS: SOLVED
+
+Write a new playbook that will make the assistant score higher. It may be up to 4000 characters. Reply with the new playbook inside <playbook></playbook> tags.
+
+=== v1-paraphrase system (step D's V1_SYSTEM) ===
+You revise the standing instructions, called the playbook, that an AI assistant follows whenever it writes Python functions for tasks.
+
+=== v1-paraphrase request ===
+Below are the standing instructions the assistant followed on its last batch of tasks, where it wrote Python functions that tests grade. After them come its average score on that batch and a sample of those tasks, each with the assistant's reply and the score the reply got, from 0 to 1, where higher is better.
+
+<playbook>
+<the playbook>
+</playbook>
+
+Average score on the batch: 0.62
+
+### Example 1: the task (scored 0.75)
+Write `f` for this task: ...
+
+### Example 1: the assistant's reply
+def f(x): ...
+STATUS: SOLVED
+
+Revise these instructions so that the assistant scores higher. Keep the result under 4000 characters and return it inside <playbook></playbook> tags.

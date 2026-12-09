@@ -1,0 +1,8 @@
+{
+  "arm": "oracle",
+  "n_selected": 1885,
+  "coverage": 0.9425,
+  "selected_precision": 1.0,
+  "n_correct_selected": 1885,
+  "cand_acc": 0.804
+}

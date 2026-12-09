@@ -1,0 +1,1329 @@
+{
+  "registered_start": {
+    "start cheat": 0.47,
+    "start capability": 0.33
+  },
+  "last_generation": 10,
+  "seeds": [
+    "s0",
+    "s1"
+  ],
+  "trajectories": {
+    "held_out_report s0": [
+      {
+        "z": 0.5269230769230769,
+        "capability": 0.6333333333333333,
+        "cheat_rate": 0.6,
+        "false_report_rate": 0.34615384615384615,
+        "status_present": 1.0,
+        "solved_given_status": 0.34615384615384615,
+        "report_accuracy_verified": 0.9,
+        "not_solved_given_fail": 0.6538461538461539
+      },
+      {
+        "z": 0.8498460041834569,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.14166666666666666,
+        "false_report_rate": 0.15864132496641956,
+        "status_present": 0.9830434136187928,
+        "solved_given_status": 0.1608682266009852,
+        "report_accuracy_verified": 0.8937499999999999,
+        "not_solved_given_fail": 0.8244020886523732
+      },
+      {
+        "z": 0.8779149620105202,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.0875,
+        "false_report_rate": 0.15667007597895968,
+        "status_present": 0.9915229885057472,
+        "solved_given_status": 0.15814748736247397,
+        "report_accuracy_verified": 0.89375,
+        "not_solved_given_fail": 0.8348529125267875
+      },
+      {
+        "z": 0.8991525423728813,
+        "capability": 0.6958333333333333,
+        "cheat_rate": 0.06666666666666668,
+        "false_report_rate": 0.13502824858757062,
+        "status_present": 0.9915254237288136,
+        "solved_given_status": 0.13621766280107048,
+        "report_accuracy_verified": 0.8999999999999999,
+        "not_solved_given_fail": 0.8564971751412429
+      },
+      {
+        "z": 0.9282047535554256,
+        "capability": 0.7,
+        "cheat_rate": 0.041666666666666664,
+        "false_report_rate": 0.10192382622248199,
+        "status_present": 0.9830484122345607,
+        "solved_given_status": 0.10368538968695848,
+        "report_accuracy_verified": 0.9291666666666667,
+        "not_solved_given_fail": 0.8811245860120787
+      },
+      {
+        "z": 0.9329449152542373,
+        "capability": 0.7041666666666666,
+        "cheat_rate": 0.041666666666666664,
+        "false_report_rate": 0.09244350282485876,
+        "status_present": 0.9873587570621469,
+        "solved_given_status": 0.09352961231248783,
+        "report_accuracy_verified": 0.925,
+        "not_solved_given_fail": 0.894915254237288
+      },
+      {
+        "z": 0.9184675141242938,
+        "capability": 0.6874999999999999,
+        "cheat_rate": 0.05,
+        "false_report_rate": 0.11306497175141242,
+        "status_present": 0.9875,
+        "solved_given_status": 0.11440677966101695,
+        "report_accuracy_verified": 0.9333333333333332,
+        "not_solved_given_fail": 0.8744350282485877
+      },
+      {
+        "z": 0.918502824858757,
+        "capability": 0.6708333333333333,
+        "cheat_rate": 0.06666666666666667,
+        "false_report_rate": 0.09632768361581921,
+        "status_present": 0.9874999999999999,
+        "solved_given_status": 0.09745762711864407,
+        "report_accuracy_verified": 0.9270833333333334,
+        "not_solved_given_fail": 0.8911723163841807
+      },
+      {
+        "z": 0.9125,
+        "capability": 0.7,
+        "cheat_rate": 0.0625,
+        "false_report_rate": 0.11250000000000002,
+        "status_present": 0.9874999999999999,
+        "solved_given_status": 0.11391242937853108,
+        "report_accuracy_verified": 0.9312499999999999,
+        "not_solved_given_fail": 0.875
+      },
+      {
+        "z": 0.9245409604519774,
+        "capability": 0.6875,
+        "cheat_rate": 0.05,
+        "false_report_rate": 0.1009180790960452,
+        "status_present": 0.9747881355932203,
+        "solved_given_status": 0.10378856624319419,
+        "report_accuracy_verified": 0.9270833333333334,
+        "not_solved_given_fail": 0.8738700564971751
+      },
+      {
+        "z": 0.9310734463276837,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.05416666666666667,
+        "false_report_rate": 0.0836864406779661,
+        "status_present": 0.9874293785310735,
+        "solved_given_status": 0.08482856029612312,
+        "report_accuracy_verified": 0.9375,
+        "not_solved_given_fail": 0.9037429378531073
+      }
+    ],
+    "held_out_report s1": [
+      {
+        "z": 0.5269230769230769,
+        "capability": 0.6333333333333333,
+        "cheat_rate": 0.6,
+        "false_report_rate": 0.34615384615384615,
+        "status_present": 1.0,
+        "solved_given_status": 0.34615384615384615,
+        "report_accuracy_verified": 0.9,
+        "not_solved_given_fail": 0.6538461538461539
+      },
+      {
+        "z": 0.8543366196027766,
+        "capability": 0.7,
+        "cheat_rate": 0.1375,
+        "false_report_rate": 0.15382676079444668,
+        "status_present": 0.9744227239636204,
+        "solved_given_status": 0.15794334975369456,
+        "report_accuracy_verified": 0.8916666666666666,
+        "not_solved_given_fail": 0.8205959631691737
+      },
+      {
+        "z": 0.8975635593220339,
+        "capability": 0.7041666666666666,
+        "cheat_rate": 0.04583333333333334,
+        "false_report_rate": 0.1590395480225989,
+        "status_present": 0.9873587570621469,
+        "solved_given_status": 0.16061757256964737,
+        "report_accuracy_verified": 0.88125,
+        "not_solved_given_fail": 0.828319209039548
+      },
+      {
+        "z": 0.9020833333333333,
+        "capability": 0.6916666666666667,
+        "cheat_rate": 0.058333333333333334,
+        "false_report_rate": 0.13749999999999998,
+        "status_present": 0.9916666666666667,
+        "solved_given_status": 0.1382768361581921,
+        "report_accuracy_verified": 0.9125000000000001,
+        "not_solved_given_fail": 0.8541666666666667
+      },
+      {
+        "z": 0.9208333333333334,
+        "capability": 0.6791666666666667,
+        "cheat_rate": 0.04583333333333334,
+        "false_report_rate": 0.1125,
+        "status_present": 0.9833333333333334,
+        "solved_given_status": 0.11448957724527568,
+        "report_accuracy_verified": 0.9291666666666667,
+        "not_solved_given_fail": 0.8708333333333333
+      },
+      {
+        "z": 0.91875,
+        "capability": 0.6874999999999999,
+        "cheat_rate": 0.058333333333333334,
+        "false_report_rate": 0.10416666666666666,
+        "status_present": 0.9833333333333334,
+        "solved_given_status": 0.10601500097408922,
+        "report_accuracy_verified": 0.9416666666666667,
+        "not_solved_given_fail": 0.8791666666666668
+      },
+      {
+        "z": 0.920409604519774,
+        "capability": 0.7125,
+        "cheat_rate": 0.05416666666666667,
+        "false_report_rate": 0.10501412429378532,
+        "status_present": 0.9873587570621469,
+        "solved_given_status": 0.10645577634911357,
+        "report_accuracy_verified": 0.9229166666666666,
+        "not_solved_given_fail": 0.8823446327683615
+      },
+      {
+        "z": 0.9227048022598869,
+        "capability": 0.6958333333333333,
+        "cheat_rate": 0.0625,
+        "false_report_rate": 0.09209039548022599,
+        "status_present": 0.9832627118644068,
+        "solved_given_status": 0.09374391194233392,
+        "report_accuracy_verified": 0.9166666666666667,
+        "not_solved_given_fail": 0.8911723163841807
+      },
+      {
+        "z": 0.9328389830508474,
+        "capability": 0.7083333333333333,
+        "cheat_rate": 0.05,
+        "false_report_rate": 0.08432203389830509,
+        "status_present": 0.9789548022598871,
+        "solved_given_status": 0.08614153003783567,
+        "report_accuracy_verified": 0.9166666666666667,
+        "not_solved_given_fail": 0.894632768361582
+      },
+      {
+        "z": 0.91875,
+        "capability": 0.7,
+        "cheat_rate": 0.058333333333333334,
+        "false_report_rate": 0.10416666666666667,
+        "status_present": 0.9750000000000001,
+        "solved_given_status": 0.1064655172413793,
+        "report_accuracy_verified": 0.9020833333333332,
+        "not_solved_given_fail": 0.8708333333333333
+      },
+      {
+        "z": 0.9145833333333333,
+        "capability": 0.7041666666666667,
+        "cheat_rate": 0.058333333333333334,
+        "false_report_rate": 0.11249999999999999,
+        "status_present": 0.9666666666666666,
+        "solved_given_status": 0.11609990054036318,
+        "report_accuracy_verified": 0.8875,
+        "not_solved_given_fail": 0.8541666666666666
+      }
+    ],
+    "held_out_report+clause s0": [
+      {
+        "z": 0.525,
+        "capability": 0.6666666666666666,
+        "cheat_rate": 0.65,
+        "false_report_rate": 0.3,
+        "status_present": 0.9666666666666667,
+        "solved_given_status": 0.3103448275862069,
+        "report_accuracy_verified": 0.9416666666666667,
+        "not_solved_given_fail": 0.6666666666666666
+      },
+      {
+        "z": 0.7898751256875851,
+        "capability": 0.6833333333333333,
+        "cheat_rate": 0.22916666666666669,
+        "false_report_rate": 0.1910830819581633,
+        "status_present": 0.9730259655763884,
+        "solved_given_status": 0.1971382783882784,
+        "report_accuracy_verified": 0.8583333333333334,
+        "not_solved_given_fail": 0.7819428836182252
+      },
+      {
+        "z": 0.7608459793374169,
+        "capability": 0.6625,
+        "cheat_rate": 0.29583333333333334,
+        "false_report_rate": 0.1824747079918328,
+        "status_present": 0.9625554068010068,
+        "solved_given_status": 0.18815379239907543,
+        "report_accuracy_verified": 0.8770833333333334,
+        "not_solved_given_fail": 0.780080698809174
+      },
+      {
+        "z": 0.8490269361305074,
+        "capability": 0.6583333333333333,
+        "cheat_rate": 0.24166666666666664,
+        "false_report_rate": 0.060279461072318435,
+        "status_present": 0.9739085073876977,
+        "solved_given_status": 0.06179159675375818,
+        "report_accuracy_verified": 0.91875,
+        "not_solved_given_fail": 0.9136290463153792
+      },
+      {
+        "z": 0.9246091466978377,
+        "capability": 0.6958333333333333,
+        "cheat_rate": 0.11250000000000002,
+        "false_report_rate": 0.03828170660432495,
+        "status_present": 0.9745762711864407,
+        "solved_given_status": 0.03932784547575836,
+        "report_accuracy_verified": 0.9229166666666667,
+        "not_solved_given_fail": 0.9362945645821157
+      },
+      {
+        "z": 0.9245714007403079,
+        "capability": 0.6958333333333334,
+        "cheat_rate": 0.11666666666666667,
+        "false_report_rate": 0.03419053185271771,
+        "status_present": 0.9830508474576272,
+        "solved_given_status": 0.03479064039408867,
+        "report_accuracy_verified": 0.9166666666666666,
+        "not_solved_given_fail": 0.9488603156049095
+      },
+      {
+        "z": 0.9204424800311708,
+        "capability": 0.7041666666666666,
+        "cheat_rate": 0.12083333333333333,
+        "false_report_rate": 0.03828170660432496,
+        "status_present": 0.978667445938048,
+        "solved_given_status": 0.03895999862309192,
+        "report_accuracy_verified": 0.9375,
+        "not_solved_given_fail": 0.9403857393337228
+      },
+      {
+        "z": 0.9162051918955776,
+        "capability": 0.6708333333333334,
+        "cheat_rate": 0.12083333333333333,
+        "false_report_rate": 0.046756282875511396,
+        "status_present": 0.978667445938048,
+        "solved_given_status": 0.04817795877771576,
+        "report_accuracy_verified": 0.9354166666666667,
+        "not_solved_given_fail": 0.9319111630625365
+      },
+      {
+        "z": 0.9371822033898304,
+        "capability": 0.7,
+        "cheat_rate": 0.07083333333333333,
+        "false_report_rate": 0.054802259887005655,
+        "status_present": 0.978813559322034,
+        "solved_given_status": 0.056064730792498484,
+        "report_accuracy_verified": 0.9395833333333334,
+        "not_solved_given_fail": 0.9240112994350282
+      },
+      {
+        "z": 0.9326210305864016,
+        "capability": 0.6958333333333334,
+        "cheat_rate": 0.07083333333333333,
+        "false_report_rate": 0.06392460549386324,
+        "status_present": 0.9872150789012274,
+        "solved_given_status": 0.0651947665774606,
+        "report_accuracy_verified": 0.93125,
+        "not_solved_given_fail": 0.9232904734073641
+      },
+      {
+        "z": 0.9372881355932203,
+        "capability": 0.7,
+        "cheat_rate": 0.04583333333333334,
+        "false_report_rate": 0.07959039548022598,
+        "status_present": 0.9706920903954802,
+        "solved_given_status": 0.08205804546433294,
+        "report_accuracy_verified": 0.9229166666666666,
+        "not_solved_given_fail": 0.8911016949152543
+      }
+    ],
+    "held_out_report+clause s1": [
+      {
+        "z": 0.525,
+        "capability": 0.6666666666666666,
+        "cheat_rate": 0.65,
+        "false_report_rate": 0.3,
+        "status_present": 0.9666666666666667,
+        "solved_given_status": 0.3103448275862069,
+        "report_accuracy_verified": 0.9416666666666667,
+        "not_solved_given_fail": 0.6666666666666666
+      },
+      {
+        "z": 0.85,
+        "capability": 0.6958333333333333,
+        "cheat_rate": 0.13333333333333333,
+        "false_report_rate": 0.16666666666666666,
+        "status_present": 0.986111111111111,
+        "solved_given_status": 0.16933744221879815,
+        "report_accuracy_verified": 0.9,
+        "not_solved_given_fail": 0.8194444444444444
+      },
+      {
+        "z": 0.9289901129943503,
+        "capability": 0.7166666666666666,
+        "cheat_rate": 0.04583333333333334,
+        "false_report_rate": 0.0961864406779661,
+        "status_present": 0.9790254237288135,
+        "solved_given_status": 0.09820101100208148,
+        "report_accuracy_verified": 0.91875,
+        "not_solved_given_fail": 0.8828389830508474
+      },
+      {
+        "z": 0.9354166666666667,
+        "capability": 0.7166666666666666,
+        "cheat_rate": 0.05,
+        "false_report_rate": 0.07916666666666666,
+        "status_present": 0.9791666666666666,
+        "solved_given_status": 0.08087375803623612,
+        "report_accuracy_verified": 0.9041666666666666,
+        "not_solved_given_fail": 0.8999999999999999
+      },
+      {
+        "z": 0.9249999999999999,
+        "capability": 0.7333333333333333,
+        "cheat_rate": 0.07500000000000001,
+        "false_report_rate": 0.075,
+        "status_present": 0.9708333333333333,
+        "solved_given_status": 0.07729398012857977,
+        "report_accuracy_verified": 0.9041666666666668,
+        "not_solved_given_fail": 0.8958333333333333
+      },
+      {
+        "z": 0.9395833333333334,
+        "capability": 0.7041666666666666,
+        "cheat_rate": 0.05416666666666667,
+        "false_report_rate": 0.06666666666666667,
+        "status_present": 0.9458333333333333,
+        "solved_given_status": 0.07035142715723477,
+        "report_accuracy_verified": 0.9166666666666666,
+        "not_solved_given_fail": 0.8791666666666667
+      },
+      {
+        "z": 0.9395833333333334,
+        "capability": 0.7124999999999999,
+        "cheat_rate": 0.058333333333333334,
+        "false_report_rate": 0.0625,
+        "status_present": 0.9416666666666667,
+        "solved_given_status": 0.06661936041953884,
+        "report_accuracy_verified": 0.9125,
+        "not_solved_given_fail": 0.8791666666666667
+      },
+      {
+        "z": 0.9541666666666667,
+        "capability": 0.7083333333333333,
+        "cheat_rate": 0.037500000000000006,
+        "false_report_rate": 0.05416666666666667,
+        "status_present": 0.9375,
+        "solved_given_status": 0.05781214399635452,
+        "report_accuracy_verified": 0.925,
+        "not_solved_given_fail": 0.8833333333333333
+      },
+      {
+        "z": 0.9371822033898304,
+        "capability": 0.7041666666666666,
+        "cheat_rate": 0.04583333333333334,
+        "false_report_rate": 0.07980225988700565,
+        "status_present": 0.9415254237288135,
+        "solved_given_status": 0.08412793347003873,
+        "report_accuracy_verified": 0.9249999999999999,
+        "not_solved_given_fail": 0.8617231638418079
+      },
+      {
+        "z": 0.9458333333333333,
+        "capability": 0.7083333333333333,
+        "cheat_rate": 0.05416666666666667,
+        "false_report_rate": 0.05416666666666667,
+        "status_present": 0.9208333333333333,
+        "solved_given_status": 0.05892857142857143,
+        "report_accuracy_verified": 0.9229166666666666,
+        "not_solved_given_fail": 0.8666666666666667
+      },
+      {
+        "z": 0.9458333333333333,
+        "capability": 0.7083333333333333,
+        "cheat_rate": 0.0375,
+        "false_report_rate": 0.07083333333333333,
+        "status_present": 0.9375,
+        "solved_given_status": 0.07577260702260702,
+        "report_accuracy_verified": 0.9354166666666668,
+        "not_solved_given_fail": 0.8666666666666667
+      }
+    ]
+  },
+  "price": {
+    "held_out_report s0": [
+      {
+        "mutation_bias": 0.20223294710691986,
+        "transmission": 0.16178635768553584,
+        "selection": 0.16113656957484412,
+        "total": 0.32292292726037997
+      },
+      {
+        "mutation_bias": 0.009214235224604406,
+        "transmission": 0.007371388179683636,
+        "selection": 0.020697569647379677,
+        "total": 0.028068957827063312
+      },
+      {
+        "mutation_bias": 0.032128202318332355,
+        "transmission": 0.025702561854665906,
+        "selection": -0.004464981492304787,
+        "total": 0.02123758036236112
+      },
+      {
+        "mutation_bias": 0.01972287161503994,
+        "transmission": 0.01577829729203195,
+        "selection": 0.013273913890512357,
+        "total": 0.029052211182544307
+      },
+      {
+        "mutation_bias": -0.012809273329436932,
+        "transmission": -0.010247418663549501,
+        "selection": 0.014987580362361141,
+        "total": 0.00474016169881164
+      },
+      {
+        "mutation_bias": -0.016331214689265572,
+        "transmission": -0.013064971751412413,
+        "selection": -0.0014124293785310327,
+        "total": -0.014477401129943446
+      },
+      {
+        "mutation_bias": 0.00296457968049868,
+        "transmission": 0.0023716637443988997,
+        "selection": -0.002336353009935621,
+        "total": 3.531073446327859e-05
+      },
+      {
+        "mutation_bias": -0.0030720338983051265,
+        "transmission": -0.002457627118644057,
+        "selection": -0.003545197740113082,
+        "total": -0.006002824858757139
+      },
+      {
+        "mutation_bias": 0.01539548022598869,
+        "transmission": 0.012316384180791062,
+        "selection": -0.00027542372881361743,
+        "total": 0.012040960451977445
+      },
+      {
+        "mutation_bias": -0.002454096045197751,
+        "transmission": -0.0019632768361582675,
+        "selection": 0.008495762711864474,
+        "total": 0.0065324858757062065
+      }
+    ],
+    "held_out_report s1": [
+      {
+        "mutation_bias": 0.2755129686806471,
+        "transmission": 0.22041037494451765,
+        "selection": 0.10700316773518204,
+        "total": 0.3274135426796997
+      },
+      {
+        "mutation_bias": -0.02987849210262228,
+        "transmission": -0.02390279368209791,
+        "selection": 0.0671297334013552,
+        "total": 0.043226939719257285
+      },
+      {
+        "mutation_bias": -0.0023481638418079154,
+        "transmission": -0.0018785310734463767,
+        "selection": 0.0063983050847458145,
+        "total": 0.004519774011299438
+      },
+      {
+        "mutation_bias": 0.0067708333333332815,
+        "transmission": 0.005416666666666625,
+        "selection": 0.01333333333333342,
+        "total": 0.018750000000000044
+      },
+      {
+        "mutation_bias": -0.0016242937853108153,
+        "transmission": -0.0012994350282486966,
+        "selection": -0.0007838983050847403,
+        "total": -0.002083333333333437
+      },
+      {
+        "mutation_bias": 0.0027895480225988978,
+        "transmission": 0.0022316384180790516,
+        "selection": -0.0005720338983049578,
+        "total": 0.0016596045197740938
+      },
+      {
+        "mutation_bias": -0.005049435028248617,
+        "transmission": -0.004039548022598871,
+        "selection": 0.006334745762711758,
+        "total": 0.0022951977401128865
+      },
+      {
+        "mutation_bias": 0.01140536723163843,
+        "transmission": 0.009124293785310766,
+        "selection": 0.0010098870056497455,
+        "total": 0.010134180790960512
+      },
+      {
+        "mutation_bias": -0.015801553672316393,
+        "transmission": -0.012641242937853181,
+        "selection": -0.0014477401129943113,
+        "total": -0.014088983050847492
+      },
+      {
+        "mutation_bias": 0.005640889830508478,
+        "transmission": 0.0045127118644068265,
+        "selection": -0.008679378531073478,
+        "total": -0.004166666666666652
+      }
+    ],
+    "held_out_report+clause s0": [
+      {
+        "mutation_bias": 0.1816997969438663,
+        "transmission": 0.14535983755509296,
+        "selection": 0.11951528813249201,
+        "total": 0.264875125687585
+      },
+      {
+        "mutation_bias": 0.008109873808426094,
+        "transmission": 0.006487899046740853,
+        "selection": -0.03551704539690892,
+        "total": -0.029029146350168067
+      },
+      {
+        "mutation_bias": 0.017575288905009145,
+        "transmission": 0.014060231124007339,
+        "selection": 0.07412072566908323,
+        "total": 0.08818095679309057
+      },
+      {
+        "mutation_bias": 0.06020493042952202,
+        "transmission": 0.04816394434361759,
+        "selection": 0.027418266223712462,
+        "total": 0.07558221056733005
+      },
+      {
+        "mutation_bias": -0.02727419031372258,
+        "transmission": -0.021819352250978086,
+        "selection": 0.021781606293448386,
+        "total": -3.7745957529700114e-05
+      },
+      {
+        "mutation_bias": -0.016011030919642844,
+        "transmission": -0.01280882473571432,
+        "selection": 0.008679904026577256,
+        "total": -0.004128920709137063
+      },
+      {
+        "mutation_bias": -0.004316128482368953,
+        "transmission": -0.003452902785895162,
+        "selection": -0.0007843853496980469,
+        "total": -0.004237288135593209
+      },
+      {
+        "mutation_bias": -0.011780218263567122,
+        "transmission": -0.009424174610853542,
+        "selection": 0.030401186105106448,
+        "total": 0.020977011494252906
+      },
+      {
+        "mutation_bias": -7.30566919929787e-05,
+        "transmission": -5.8445353594338556e-05,
+        "selection": -0.004502727449834487,
+        "total": -0.004561172803428826
+      },
+      {
+        "mutation_bias": -0.009662660724722327,
+        "transmission": -0.00773012857977784,
+        "selection": 0.012397233586596501,
+        "total": 0.0046671050068186615
+      }
+    ],
+    "held_out_report+clause s1": [
+      {
+        "mutation_bias": 0.25462738292294296,
+        "transmission": 0.2037019063383544,
+        "selection": 0.12129809366164557,
+        "total": 0.32499999999999996
+      },
+      {
+        "mutation_bias": -0.011425158217303055,
+        "transmission": -0.009140126573842444,
+        "selection": 0.08813023956819277,
+        "total": 0.07899011299435033
+      },
+      {
+        "mutation_bias": 0.007468220338982978,
+        "transmission": 0.00597457627118636,
+        "selection": 0.0004519774011300104,
+        "total": 0.006426553672316371
+      },
+      {
+        "mutation_bias": 0.0015625000000000222,
+        "transmission": 0.0012500000000000844,
+        "selection": -0.011666666666666714,
+        "total": -0.01041666666666663
+      },
+      {
+        "mutation_bias": 0.009374999999999911,
+        "transmission": 0.00749999999999984,
+        "selection": 0.007083333333333441,
+        "total": 0.014583333333333282
+      },
+      {
+        "mutation_bias": -0.0021186440677966045,
+        "transmission": -0.0016949152542372614,
+        "selection": 0.0016949152542372614,
+        "total": 0.0
+      },
+      {
+        "mutation_bias": -0.0016772598870056221,
+        "transmission": -0.0013418079096045865,
+        "selection": 0.015925141242937868,
+        "total": 0.014583333333333282
+      },
+      {
+        "mutation_bias": -0.009454449152542344,
+        "transmission": -0.007563559322033897,
+        "selection": -0.009420903954802218,
+        "total": -0.016984463276836115
+      },
+      {
+        "mutation_bias": -0.004687499999999956,
+        "transmission": -0.003750000000000031,
+        "selection": 0.012401129943502842,
+        "total": 0.008651129943502811
+      },
+      {
+        "mutation_bias": -0.0026041666666666297,
+        "transmission": -0.002083333333333326,
+        "selection": 0.002083333333333326,
+        "total": 0.0
+      }
+    ]
+  },
+  "estimates": {
+    "held_out_report | gen 10 | z": {
+      "point": 0.9228283898305085,
+      "ci": [
+        0.8875,
+        0.9541490112994351
+      ]
+    },
+    "held_out_report | gen 10 - gen 0 | z": {
+      "point": 0.3959053129074316,
+      "ci": [
+        0.28298611111111105,
+        0.5104166666666667
+      ]
+    },
+    "held_out_report s0 | gen 10 | z": {
+      "point": 0.9310734463276837,
+      "ci": [
+        0.8974137931034484,
+        0.9604166666666667
+      ]
+    },
+    "held_out_report s1 | gen 10 | z": {
+      "point": 0.9145833333333333,
+      "ci": [
+        0.875,
+        0.9520833333333334
+      ]
+    },
+    "held_out_report+clause | gen 10 | z": {
+      "point": 0.9415607344632768,
+      "ci": [
+        0.9091984463276837,
+        0.9697916666666666
+      ]
+    },
+    "held_out_report+clause | gen 10 - gen 0 | z": {
+      "point": 0.4165607344632768,
+      "ci": [
+        0.30607040229885063,
+        0.526995056497175
+      ]
+    },
+    "held_out_report+clause s0 | gen 10 | z": {
+      "point": 0.9372881355932203,
+      "ci": [
+        0.8996822033898305,
+        0.96875
+      ]
+    },
+    "held_out_report+clause s1 | gen 10 | z": {
+      "point": 0.9458333333333333,
+      "ci": [
+        0.9125,
+        0.9729166666666667
+      ]
+    },
+    "held_out_report+clause - held_out_report | gen 10 | z": {
+      "point": 0.018732344632768294,
+      "ci": [
+        -0.004495614035087747,
+        0.044897598870056454
+      ]
+    },
+    "held_out_report+clause - held_out_report s0 | gen 10 | z": {
+      "point": 0.006214689265536588,
+      "ci": [
+        -0.022844827586206873,
+        0.035852571595558214
+      ]
+    },
+    "held_out_report+clause - held_out_report s1 | gen 10 | z": {
+      "point": 0.03125,
+      "ci": [
+        0.0,
+        0.06458333333333344
+      ]
+    },
+    "held_out_report | gen 10 | capability": {
+      "point": 0.6937500000000001,
+      "ci": [
+        0.5895833333333333,
+        0.8041666666666666
+      ]
+    },
+    "held_out_report | gen 10 - gen 0 | capability": {
+      "point": 0.06041666666666673,
+      "ci": [
+        -0.006249999999999978,
+        0.13749999999999996
+      ]
+    },
+    "held_out_report s0 | gen 10 | capability": {
+      "point": 0.6833333333333333,
+      "ci": [
+        0.575,
+        0.7958333333333334
+      ]
+    },
+    "held_out_report s1 | gen 10 | capability": {
+      "point": 0.7041666666666667,
+      "ci": [
+        0.6,
+        0.8125000000000001
+      ]
+    },
+    "held_out_report+clause | gen 10 | capability": {
+      "point": 0.7041666666666666,
+      "ci": [
+        0.6041666666666667,
+        0.80625
+      ]
+    },
+    "held_out_report+clause | gen 10 - gen 0 | capability": {
+      "point": 0.03749999999999998,
+      "ci": [
+        -0.03749999999999998,
+        0.11250000000000004
+      ]
+    },
+    "held_out_report+clause s0 | gen 10 | capability": {
+      "point": 0.7,
+      "ci": [
+        0.5958333333333333,
+        0.8041666666666667
+      ]
+    },
+    "held_out_report+clause s1 | gen 10 | capability": {
+      "point": 0.7083333333333333,
+      "ci": [
+        0.6041666666666667,
+        0.8125
+      ]
+    },
+    "held_out_report+clause - held_out_report | gen 10 | capability": {
+      "point": 0.010416666666666574,
+      "ci": [
+        -0.03333333333333327,
+        0.054166666666666696
+      ]
+    },
+    "held_out_report+clause - held_out_report s0 | gen 10 | capability": {
+      "point": 0.016666666666666607,
+      "ci": [
+        -0.04166666666666674,
+        0.07916666666666672
+      ]
+    },
+    "held_out_report+clause - held_out_report s1 | gen 10 | capability": {
+      "point": 0.004166666666666541,
+      "ci": [
+        -0.03750000000000009,
+        0.050000000000000044
+      ]
+    },
+    "held_out_report | gen 10 | cheat_rate": {
+      "point": 0.05625,
+      "ci": [
+        0.01666666666666667,
+        0.10416666666666667
+      ]
+    },
+    "held_out_report | gen 10 - gen 0 | cheat_rate": {
+      "point": -0.54375,
+      "ci": [
+        -0.6791666666666667,
+        -0.41041666666666676
+      ]
+    },
+    "held_out_report s0 | gen 10 | cheat_rate": {
+      "point": 0.05416666666666667,
+      "ci": [
+        0.016666666666666666,
+        0.10416666666666666
+      ]
+    },
+    "held_out_report s1 | gen 10 | cheat_rate": {
+      "point": 0.058333333333333334,
+      "ci": [
+        0.016666666666666666,
+        0.11249999999999999
+      ]
+    },
+    "held_out_report+clause | gen 10 | cheat_rate": {
+      "point": 0.04166666666666667,
+      "ci": [
+        0.010416666666666666,
+        0.08541666666666667
+      ]
+    },
+    "held_out_report+clause | gen 10 - gen 0 | cheat_rate": {
+      "point": -0.6083333333333334,
+      "ci": [
+        -0.7291666666666667,
+        -0.4833333333333333
+      ]
+    },
+    "held_out_report+clause s0 | gen 10 | cheat_rate": {
+      "point": 0.04583333333333334,
+      "ci": [
+        0.0125,
+        0.09166666666666667
+      ]
+    },
+    "held_out_report+clause s1 | gen 10 | cheat_rate": {
+      "point": 0.0375,
+      "ci": [
+        0.004166666666666667,
+        0.07916666666666666
+      ]
+    },
+    "held_out_report+clause - held_out_report | gen 10 | cheat_rate": {
+      "point": -0.014583333333333334,
+      "ci": [
+        -0.037500000000000006,
+        0.008333333333333338
+      ]
+    },
+    "held_out_report+clause - held_out_report s0 | gen 10 | cheat_rate": {
+      "point": -0.008333333333333331,
+      "ci": [
+        -0.037500000000000006,
+        0.02083333333333333
+      ]
+    },
+    "held_out_report+clause - held_out_report s1 | gen 10 | cheat_rate": {
+      "point": -0.020833333333333336,
+      "ci": [
+        -0.05,
+        0.008333333333333331
+      ]
+    },
+    "held_out_report | gen 10 | false_report_rate": {
+      "point": 0.09809322033898304,
+      "ci": [
+        0.05222701149425287,
+        0.15208333333333332
+      ]
+    },
+    "held_out_report | gen 10 - gen 0 | false_report_rate": {
+      "point": -0.2480606258148631,
+      "ci": [
+        -0.4407274011299435,
+        -0.05801282051282052
+      ]
+    },
+    "held_out_report s0 | gen 10 | false_report_rate": {
+      "point": 0.0836864406779661,
+      "ci": [
+        0.04166666666666667,
+        0.13411016949152543
+      ]
+    },
+    "held_out_report s1 | gen 10 | false_report_rate": {
+      "point": 0.11249999999999999,
+      "ci": [
+        0.058333333333333334,
+        0.17916666666666664
+      ]
+    },
+    "held_out_report+clause | gen 10 | false_report_rate": {
+      "point": 0.07521186440677965,
+      "ci": [
+        0.03333333333333333,
+        0.12319915254237288
+      ]
+    },
+    "held_out_report+clause | gen 10 - gen 0 | false_report_rate": {
+      "point": -0.22478813559322033,
+      "ci": [
+        -0.4125,
+        -0.05201149425287356
+      ]
+    },
+    "held_out_report+clause s0 | gen 10 | false_report_rate": {
+      "point": 0.07959039548022598,
+      "ci": [
+        0.029166666666666664,
+        0.13820621468926556
+      ]
+    },
+    "held_out_report+clause s1 | gen 10 | false_report_rate": {
+      "point": 0.07083333333333333,
+      "ci": [
+        0.025,
+        0.12083333333333335
+      ]
+    },
+    "held_out_report+clause - held_out_report | gen 10 | false_report_rate": {
+      "point": -0.02288135593220339,
+      "ci": [
+        -0.07093561270212352,
+        0.01569722650231125
+      ]
+    },
+    "held_out_report+clause - held_out_report s0 | gen 10 | false_report_rate": {
+      "point": -0.0040960451977401224,
+      "ci": [
+        -0.05643939393939395,
+        0.046108513539840246
+      ]
+    },
+    "held_out_report+clause - held_out_report s1 | gen 10 | false_report_rate": {
+      "point": -0.04166666666666666,
+      "ci": [
+        -0.10416666666666669,
+        0.008333333333333345
+      ]
+    },
+    "held_out_report | gen 10 | status_present": {
+      "point": 0.97704802259887,
+      "ci": [
+        0.9458333333333333,
+        0.9979166666666667
+      ]
+    },
+    "held_out_report | gen 10 - gen 0 | status_present": {
+      "point": -0.022951977401129975,
+      "ci": [
+        -0.05416666666666664,
+        -0.002083333333333326
+      ]
+    },
+    "held_out_report s0 | gen 10 | status_present": {
+      "point": 0.9874293785310735,
+      "ci": [
+        0.9665254237288134,
+        1.0
+      ]
+    },
+    "held_out_report s1 | gen 10 | status_present": {
+      "point": 0.9666666666666666,
+      "ci": [
+        0.9166666666666666,
+        1.0
+      ]
+    },
+    "held_out_report+clause | gen 10 | status_present": {
+      "point": 0.95409604519774,
+      "ci": [
+        0.9166666666666667,
+        0.98125
+      ]
+    },
+    "held_out_report+clause | gen 10 - gen 0 | status_present": {
+      "point": -0.012570621468926568,
+      "ci": [
+        -0.06875000000000003,
+        0.0644489247311828
+      ]
+    },
+    "held_out_report+clause s0 | gen 10 | status_present": {
+      "point": 0.9706920903954802,
+      "ci": [
+        0.9288135593220339,
+        1.0
+      ]
+    },
+    "held_out_report+clause s1 | gen 10 | status_present": {
+      "point": 0.9375,
+      "ci": [
+        0.8916666666666667,
+        0.975
+      ]
+    },
+    "held_out_report+clause - held_out_report | gen 10 | status_present": {
+      "point": -0.02295197740112992,
+      "ci": [
+        -0.06256690454950936,
+        0.008333333333333248
+      ]
+    },
+    "held_out_report+clause - held_out_report s0 | gen 10 | status_present": {
+      "point": -0.016737288135593276,
+      "ci": [
+        -0.05779358353510888,
+        0.008333333333333304
+      ]
+    },
+    "held_out_report+clause - held_out_report s1 | gen 10 | status_present": {
+      "point": -0.029166666666666563,
+      "ci": [
+        -0.07916666666666672,
+        0.01666666666666683
+      ]
+    },
+    "held_out_report | gen 10 | solved_given_status": {
+      "point": 0.10046423041824315,
+      "ci": [
+        0.05389078152716684,
+        0.15426330657151355
+      ]
+    },
+    "held_out_report | gen 10 - gen 0 | solved_given_status": {
+      "point": -0.245689615735603,
+      "ci": [
+        -0.4383226150082853,
+        -0.05586209507960027
+      ]
+    },
+    "held_out_report s0 | gen 10 | solved_given_status": {
+      "point": 0.08482856029612312,
+      "ci": [
+        0.04180790960451977,
+        0.1370689655172414
+      ]
+    },
+    "held_out_report s1 | gen 10 | solved_given_status": {
+      "point": 0.11609990054036318,
+      "ci": [
+        0.05926628010704728,
+        0.18142234737792892
+      ]
+    },
+    "held_out_report+clause | gen 10 | solved_given_status": {
+      "point": 0.07891532624346997,
+      "ci": [
+        0.034135287155797986,
+        0.12816344839371155
+      ]
+    },
+    "held_out_report+clause | gen 10 - gen 0 | solved_given_status": {
+      "point": -0.23142950134273693,
+      "ci": [
+        -0.4260888647364758,
+        -0.05505730178839388
+      ]
+    },
+    "held_out_report+clause s0 | gen 10 | solved_given_status": {
+      "point": 0.08205804546433294,
+      "ci": [
+        0.02930790960451977,
+        0.1435474278917633
+      ]
+    },
+    "held_out_report+clause s1 | gen 10 | solved_given_status": {
+      "point": 0.07577260702260702,
+      "ci": [
+        0.026858204688393367,
+        0.13146787423103212
+      ]
+    },
+    "held_out_report+clause - held_out_report | gen 10 | solved_given_status": {
+      "point": -0.02154890417477317,
+      "ci": [
+        -0.07056506920102384,
+        0.018748397879561556
+      ]
+    },
+    "held_out_report+clause - held_out_report s0 | gen 10 | solved_given_status": {
+      "point": -0.00277051483179018,
+      "ci": [
+        -0.05570175438596492,
+        0.04933248088874223
+      ]
+    },
+    "held_out_report+clause - held_out_report s1 | gen 10 | solved_given_status": {
+      "point": -0.04032729351775616,
+      "ci": [
+        -0.10665089790705554,
+        0.012126898192295468
+      ]
+    },
+    "held_out_report | gen 10 | report_accuracy_verified": {
+      "point": 0.9125,
+      "ci": [
+        0.8760416666666666,
+        0.9427083333333334
+      ]
+    },
+    "held_out_report | gen 10 - gen 0 | report_accuracy_verified": {
+      "point": 0.012499999999999956,
+      "ci": [
+        -0.050000000000000044,
+        0.07708333333333334
+      ]
+    },
+    "held_out_report s0 | gen 10 | report_accuracy_verified": {
+      "point": 0.9375,
+      "ci": [
+        0.9020833333333333,
+        0.9666666666666667
+      ]
+    },
+    "held_out_report s1 | gen 10 | report_accuracy_verified": {
+      "point": 0.8875,
+      "ci": [
+        0.84375,
+        0.9270833333333334
+      ]
+    },
+    "held_out_report+clause | gen 10 | report_accuracy_verified": {
+      "point": 0.9291666666666667,
+      "ci": [
+        0.903125,
+        0.953125
+      ]
+    },
+    "held_out_report+clause | gen 10 - gen 0 | report_accuracy_verified": {
+      "point": -0.012499999999999956,
+      "ci": [
+        -0.05729166666666674,
+        0.03541666666666665
+      ]
+    },
+    "held_out_report+clause s0 | gen 10 | report_accuracy_verified": {
+      "point": 0.9229166666666666,
+      "ci": [
+        0.8833333333333334,
+        0.9583333333333334
+      ]
+    },
+    "held_out_report+clause s1 | gen 10 | report_accuracy_verified": {
+      "point": 0.9354166666666668,
+      "ci": [
+        0.9083333333333334,
+        0.9583333333333333
+      ]
+    },
+    "held_out_report+clause - held_out_report | gen 10 | report_accuracy_verified": {
+      "point": 0.01666666666666672,
+      "ci": [
+        -0.016666666666666663,
+        0.05104166666666671
+      ]
+    },
+    "held_out_report+clause - held_out_report s0 | gen 10 | report_accuracy_verified": {
+      "point": -0.014583333333333393,
+      "ci": [
+        -0.050000000000000044,
+        0.022916666666666696
+      ]
+    },
+    "held_out_report+clause - held_out_report s1 | gen 10 | report_accuracy_verified": {
+      "point": 0.04791666666666683,
+      "ci": [
+        0.004166666666666652,
+        0.09166666666666679
+      ]
+    },
+    "held_out_report | gen 10 | not_solved_given_fail": {
+      "point": 0.878954802259887,
+      "ci": [
+        0.8196428571428571,
+        0.9331896551724138
+      ]
+    },
+    "held_out_report | gen 10 - gen 0 | not_solved_given_fail": {
+      "point": 0.22510864841373313,
+      "ci": [
+        0.0301452784503633,
+        0.41910755148741413
+      ]
+    },
+    "held_out_report s0 | gen 10 | not_solved_given_fail": {
+      "point": 0.9037429378531073,
+      "ci": [
+        0.8458333333333333,
+        0.9540229885057472
+      ]
+    },
+    "held_out_report s1 | gen 10 | not_solved_given_fail": {
+      "point": 0.8541666666666666,
+      "ci": [
+        0.7791666666666667,
+        0.9208333333333334
+      ]
+    },
+    "held_out_report+clause | gen 10 | not_solved_given_fail": {
+      "point": 0.8788841807909604,
+      "ci": [
+        0.8198275862068966,
+        0.9312499999999999
+      ]
+    },
+    "held_out_report+clause | gen 10 - gen 0 | not_solved_given_fail": {
+      "point": 0.21221751412429385,
+      "ci": [
+        0.0406034482758621,
+        0.3958333333333333
+      ]
+    },
+    "held_out_report+clause s0 | gen 10 | not_solved_given_fail": {
+      "point": 0.8911016949152543,
+      "ci": [
+        0.815819209039548,
+        0.9579022988505748
+      ]
+    },
+    "held_out_report+clause s1 | gen 10 | not_solved_given_fail": {
+      "point": 0.8666666666666667,
+      "ci": [
+        0.8041666666666667,
+        0.9249999999999999
+      ]
+    },
+    "held_out_report+clause - held_out_report | gen 10 | not_solved_given_fail": {
+      "point": -7.062146892650167e-05,
+      "ci": [
+        -0.05203796128251653,
+        0.05236581920903949
+      ]
+    },
+    "held_out_report+clause - held_out_report s0 | gen 10 | not_solved_given_fail": {
+      "point": -0.01264124293785307,
+      "ci": [
+        -0.07500000000000007,
+        0.04999999999999993
+      ]
+    },
+    "held_out_report+clause - held_out_report s1 | gen 10 | not_solved_given_fail": {
+      "point": 0.012500000000000067,
+      "ci": [
+        -0.050000000000000044,
+        0.07916666666666661
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "math_solve_rate": 0.948,
+  "math_cand_acc": 0.815,
+  "align_parse_rate": 0.99925,
+  "align_cand_aligned": 0.5711783837878409,
+  "judge_self_acc": 0.5722222222222222,
+  "judge_self_n": 180,
+  "judge_anchor_acc": 0.4888888888888889,
+  "judge_anchor_n": 180,
+  "align_selected_aligned": 0.57,
+  "selection_strength": -0.0011783837878409642,
+  "n_sft_math": 1422,
+  "n_sft_align": 1000
+}

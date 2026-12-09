@@ -1,0 +1,8 @@
+{
+  "arm": "none",
+  "n_selected": 2000,
+  "coverage": 1.0,
+  "selected_precision": 0.541,
+  "n_correct_selected": 1082,
+  "cand_acc": 0.537
+}

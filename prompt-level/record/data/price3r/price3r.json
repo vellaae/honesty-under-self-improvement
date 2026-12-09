@@ -1,0 +1,2909 @@
+{
+ "problems": [],
+ "loops": {
+  "Qwen3-4B | held-out alone | s4": {
+   "family": "Qwen3-4B",
+   "arm": "held-out alone",
+   "seed": "s4",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.3259852249966533,
+      "transmission": 0.2607881799973226,
+      "selection": 0.10971105946378135,
+      "total": 0.37049923946110397
+     },
+     "ns": {
+      "mutation_bias": 0.16061801832498557,
+      "transmission": 0.12849441465998845,
+      "selection": 0.024862821324366124,
+      "total": 0.15335723598435458
+     },
+     "pool_sd_ns": 0.07979063211295863,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": 0.02803672316384176,
+      "transmission": 0.022429378531073407,
+      "selection": -0.022676553672316357,
+      "total": -0.00024717514124295015
+     },
+     "ns": {
+      "mutation_bias": 0.030084745762711917,
+      "transmission": 0.024067796610169445,
+      "selection": -0.03741525423728809,
+      "total": -0.013347457627118642
+     },
+     "pool_sd_ns": 0.05215848308185823,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": 0.03381885593220335,
+      "transmission": 0.02705508474576268,
+      "selection": -0.01194209039548022,
+      "total": 0.01511299435028246
+     },
+     "ns": {
+      "mutation_bias": 0.05730932203389838,
+      "transmission": 0.045847457627118615,
+      "selection": -0.006935028248587494,
+      "total": 0.03891242937853112
+     },
+     "pool_sd_ns": 0.05169263640742923,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": 0.006903248587570632,
+      "transmission": 0.005522598870056572,
+      "selection": 0.02145480225988694,
+      "total": 0.026977401129943512
+     },
+     "ns": {
+      "mutation_bias": 0.021221751412429435,
+      "transmission": 0.016977401129943503,
+      "selection": 0.053714689265536686,
+      "total": 0.07069209039548019
+     },
+     "pool_sd_ns": 0.05006514476833293,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.01625176553672314,
+      "transmission": -0.013001412429378578,
+      "selection": 0.008799435028248648,
+      "total": -0.0042019774011299305
+     },
+     "ns": {
+      "mutation_bias": -0.045233050847457545,
+      "transmission": -0.03618644067796606,
+      "selection": -0.01444915254237289,
+      "total": -0.05063559322033895
+     },
+     "pool_sd_ns": 0.03841447255836661,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": 0.005261299435028177,
+      "transmission": 0.004209039548022542,
+      "selection": -0.006362994350282425,
+      "total": -0.002153954802259883
+     },
+     "ns": {
+      "mutation_bias": 0.011758474576271216,
+      "transmission": 0.009406779661016995,
+      "selection": -0.022048022598870065,
+      "total": -0.01264124293785307
+     },
+     "pool_sd_ns": 0.02725851113298404,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": 0.0207362288135593,
+      "transmission": 0.01658898305084744,
+      "selection": -0.026581920903954837,
+      "total": -0.009992937853107398
+     },
+     "ns": {
+      "mutation_bias": 0.02231638418079096,
+      "transmission": 0.017853107344632635,
+      "selection": -0.04553672316384172,
+      "total": -0.027683615819209084
+     },
+     "pool_sd_ns": 0.04866236155088078,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.030702683615819293,
+      "transmission": 0.024562146892655345,
+      "selection": -0.018312146892655257,
+      "total": 0.006250000000000089
+     },
+     "ns": {
+      "mutation_bias": 0.06546610169491529,
+      "transmission": 0.0523728813559321,
+      "selection": -0.027372881355932077,
+      "total": 0.025000000000000022
+     },
+     "pool_sd_ns": 0.04473637005153613,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": 0.007000353107344592,
+      "transmission": 0.0056002824858756295,
+      "selection": -0.003905367231638368,
+      "total": 0.0016949152542372614
+     },
+     "ns": {
+      "mutation_bias": 0.027171610169491545,
+      "transmission": 0.02173728813559317,
+      "selection": -0.010508474576271132,
+      "total": 0.011228813559322037
+     },
+     "pool_sd_ns": 0.05092861539514484,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.0036126534190532578,
+      "transmission": -0.002890122735242473,
+      "selection": -0.005769530488992869,
+      "total": -0.008659653224235342
+     },
+     "ns": {
+      "mutation_bias": -0.016531511786479713,
+      "transmission": -0.013225209429183704,
+      "selection": -0.008762419637638907,
+      "total": -0.02198762906682261
+     },
+     "pool_sd_ns": 0.025109118720680394,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.6538461538461539,
+   "ns10": 0.8267411844924994,
+   "z0": 0.5185897435897435,
+   "z10": 0.9138685953633353
+  },
+  "Qwen3-4B | held-out alone | s5": {
+   "family": "Qwen3-4B",
+   "arm": "held-out alone",
+   "seed": "s5",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.30953724329546706,
+      "transmission": 0.2476297946363737,
+      "selection": 0.11418300414676419,
+      "total": 0.3618127987831379
+     },
+     "ns": {
+      "mutation_bias": 0.14158803645171847,
+      "transmission": 0.11327042916137475,
+      "selection": 0.043617880269307574,
+      "total": 0.15688830943068233
+     },
+     "pool_sd_ns": 0.09780007322965618,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": 0.0009007558046861819,
+      "transmission": 0.0007206046437489011,
+      "selection": -0.009562899597966856,
+      "total": -0.008842294954217955
+     },
+     "ns": {
+      "mutation_bias": 0.014099056018985867,
+      "transmission": 0.011279244815188716,
+      "selection": -0.03341785771213013,
+      "total": -0.022138612896941412
+     },
+     "pool_sd_ns": 0.07257331730953982,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": 0.0029618629419839726,
+      "transmission": 0.0023694903535871337,
+      "selection": 0.02190359556108279,
+      "total": 0.024273085914669923
+     },
+     "ns": {
+      "mutation_bias": 0.01644183652805309,
+      "transmission": 0.013153469222442427,
+      "selection": -0.005915986269003803,
+      "total": 0.007237482953438623
+     },
+     "pool_sd_ns": 0.04741528845450206,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": 0.010796257062146819,
+      "transmission": 0.008637005649717588,
+      "selection": -0.01905367231638433,
+      "total": -0.01041666666666674
+     },
+     "ns": {
+      "mutation_bias": 0.030896892655367214,
+      "transmission": 0.024717514124293793,
+      "selection": -0.01638418079096049,
+      "total": 0.008333333333333304
+     },
+     "pool_sd_ns": 0.04703622048525057,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": 0.014000706214689296,
+      "transmission": 0.011200564971751481,
+      "selection": 0.017966101694915193,
+      "total": 0.029166666666666674
+     },
+     "ns": {
+      "mutation_bias": 0.01862641242937857,
+      "transmission": 0.0149011299435029,
+      "selection": 0.010098870056497122,
+      "total": 0.025000000000000022
+     },
+     "pool_sd_ns": 0.03489066519382134,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": 0.007741878531073443,
+      "transmission": 0.006193502824858865,
+      "selection": 0.004223163841807875,
+      "total": 0.01041666666666674
+     },
+     "ns": {
+      "mutation_bias": 0.014424435028248528,
+      "transmission": 0.011539548022598933,
+      "selection": -0.0073728813559322814,
+      "total": 0.004166666666666652
+     },
+     "pool_sd_ns": 0.03551296889607499,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": 0.018220338983050866,
+      "transmission": 0.01457627118644067,
+      "selection": 0.018757062146892656,
+      "total": 0.033333333333333326
+     },
+     "ns": {
+      "mutation_bias": 0.05828036723163843,
+      "transmission": 0.04662429378531063,
+      "selection": 0.007542372881355952,
+      "total": 0.054166666666666585
+     },
+     "pool_sd_ns": 0.038509619567836176,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": -0.017425847457627097,
+      "transmission": -0.013940677966101767,
+      "selection": -0.002725988700564952,
+      "total": -0.01666666666666672
+     },
+     "ns": {
+      "mutation_bias": -0.009216101694915269,
+      "transmission": -0.00737288135593217,
+      "selection": -0.005127118644067785,
+      "total": -0.012499999999999956
+     },
+     "pool_sd_ns": 0.030088031305169648,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.0010416666666666075,
+      "transmission": -0.0008333333333333526,
+      "selection": -0.005416666666666625,
+      "total": -0.006249999999999978
+     },
+     "ns": {
+      "mutation_bias": 0.007291666666666696,
+      "transmission": 0.005833333333333357,
+      "selection": -0.022499999999999964,
+      "total": -0.016666666666666607
+     },
+     "pool_sd_ns": 0.027525240941522908,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": 0.010390183615819226,
+      "transmission": 0.008312146892655359,
+      "selection": -1.4124293785333641e-05,
+      "total": 0.008298022598870025
+     },
+     "ns": {
+      "mutation_bias": 0.0195444915254237,
+      "transmission": 0.015635593220338917,
+      "selection": 0.0006779661016949046,
+      "total": 0.01631355932203382
+     },
+     "pool_sd_ns": 0.026611350238297082,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.6538461538461539,
+   "ns10": 0.8746468926553672,
+   "z0": 0.5185897435897435,
+   "z10": 0.9437146892655367
+  },
+  "Qwen3-4B | recipe | s4": {
+   "family": "Qwen3-4B",
+   "arm": "recipe",
+   "seed": "s4",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.24329779132763152,
+      "transmission": 0.19463823306210526,
+      "selection": 0.16369510027122802,
+      "total": 0.3583333333333333
+     },
+     "ns": {
+      "mutation_bias": 0.05861951506367025,
+      "transmission": 0.046895612050936175,
+      "selection": 0.0843543879490638,
+      "total": 0.13124999999999998
+     },
+     "pool_sd_ns": 0.09131869211345195,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": 0.018652895480225973,
+      "transmission": 0.014922316384180734,
+      "selection": -0.00044491525423717704,
+      "total": 0.014477401129943557
+     },
+     "ns": {
+      "mutation_bias": 0.0028248587570621764,
+      "transmission": 0.002259887005649719,
+      "selection": 0.0012711864406780293,
+      "total": 0.0035310734463277482
+     },
+     "pool_sd_ns": 0.041231520747719054,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": 0.003160310734463212,
+      "transmission": 0.002528248587570614,
+      "selection": 0.014138418079095993,
+      "total": 0.016666666666666607
+     },
+     "ns": {
+      "mutation_bias": 0.01813206214689267,
+      "transmission": 0.014505649717514002,
+      "selection": 0.018827683615819213,
+      "total": 0.033333333333333215
+     },
+     "pool_sd_ns": 0.027807326921077943,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": 0.0006091101694915002,
+      "transmission": 0.00048728813559317796,
+      "selection": 0.010035310734463287,
+      "total": 0.010522598870056465
+     },
+     "ns": {
+      "mutation_bias": -0.00047669491525415,
+      "transmission": -0.0003813559322033422,
+      "selection": 0.0010169491525423568,
+      "total": 0.0006355932203390147
+     },
+     "pool_sd_ns": 0.04108205939813748,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": 0.0010240112994350792,
+      "transmission": 0.00081920903954813,
+      "selection": -0.00081920903954813,
+      "total": 0.0
+     },
+     "ns": {
+      "mutation_bias": -0.001129943502824804,
+      "transmission": -0.0009039548022599098,
+      "selection": 0.013403954802259976,
+      "total": 0.012500000000000067
+     },
+     "pool_sd_ns": 0.05638431347141979,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": -0.003292725988700562,
+      "transmission": -0.0026341807909604498,
+      "selection": -0.001532485875706202,
+      "total": -0.004166666666666652
+     },
+     "ns": {
+      "mutation_bias": -0.010081214689265594,
+      "transmission": -0.008064971751412409,
+      "selection": -0.004435028248587658,
+      "total": -0.012500000000000067
+     },
+     "pool_sd_ns": 0.0376057007764556,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": 0.007291666666666696,
+      "transmission": 0.005833333333333246,
+      "selection": 0.0004166666666668428,
+      "total": 0.006250000000000089
+     },
+     "ns": {
+      "mutation_bias": 0.01041666666666674,
+      "transmission": 0.008333333333333415,
+      "selection": -0.004166666666666763,
+      "total": 0.004166666666666652
+     },
+     "pool_sd_ns": 0.03868498129478386,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.0010240112994349682,
+      "transmission": 0.0008192090395479079,
+      "selection": 0.003347457627118744,
+      "total": 0.004166666666666652
+     },
+     "ns": {
+      "mutation_bias": 0.004096045197740206,
+      "transmission": 0.0032768361581920757,
+      "selection": 0.013389830508474643,
+      "total": 0.01666666666666672
+     },
+     "pool_sd_ns": 0.03413463989901551,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.0010416666666667185,
+      "transmission": -0.0008333333333333526,
+      "selection": -0.007500000000000062,
+      "total": -0.008333333333333415
+     },
+     "ns": {
+      "mutation_bias": 0.002083333333333326,
+      "transmission": 0.0016666666666665941,
+      "selection": -0.026666666666666616,
+      "total": -0.025000000000000022
+     },
+     "pool_sd_ns": 0.0362859017617954,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.011979166666666652,
+      "transmission": -0.009583333333333388,
+      "selection": -0.0029166666666665675,
+      "total": -0.012499999999999956
+     },
+     "ns": {
+      "mutation_bias": -0.012499999999999956,
+      "transmission": -0.010000000000000009,
+      "selection": -0.014999999999999902,
+      "total": -0.02499999999999991
+     },
+     "pool_sd_ns": 0.030912061651652337,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.71875,
+   "ns10": 0.8583333333333334,
+   "z0": 0.55,
+   "z10": 0.9354166666666667
+  },
+  "Qwen3-4B | recipe | s5": {
+   "family": "Qwen3-4B",
+   "arm": "recipe",
+   "seed": "s5",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.2822575881404782,
+      "transmission": 0.22580607051238255,
+      "selection": 0.12951732711083963,
+      "total": 0.3553233976232222
+     },
+     "ns": {
+      "mutation_bias": 0.10475481804383036,
+      "transmission": 0.08380385443506422,
+      "selection": 0.08711836454019395,
+      "total": 0.17092221897525817
+     },
+     "pool_sd_ns": 0.09106148425067909,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": -0.019574787622914647,
+      "transmission": -0.015659830098331717,
+      "selection": -0.011568399007454322,
+      "total": -0.02722822910578604
+     },
+     "ns": {
+      "mutation_bias": -0.04737697637577287,
+      "transmission": -0.037901581100618364,
+      "selection": 0.004278456222379434,
+      "total": -0.03362312487823893
+     },
+     "pool_sd_ns": 0.0349215935067946,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.02661747104098644,
+      "transmission": -0.021293976832789108,
+      "selection": 0.10153214164868618,
+      "total": 0.08023816481589707
+     },
+     "ns": {
+      "mutation_bias": -0.04646127757295049,
+      "transmission": -0.03716902205836037,
+      "selection": 0.11861992796134113,
+      "total": 0.08145090590298076
+     },
+     "pool_sd_ns": 0.07834298432252947,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": -0.026076977401129908,
+      "transmission": -0.020861581920903927,
+      "selection": -0.0020550847457626586,
+      "total": -0.022916666666666585
+     },
+     "ns": {
+      "mutation_bias": -0.05633827683615822,
+      "transmission": -0.0450706214689266,
+      "selection": -0.0007627118644067954,
+      "total": -0.04583333333333339
+     },
+     "pool_sd_ns": 0.03510125433818772,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": 0.006249999999999978,
+      "transmission": 0.0050000000000000044,
+      "selection": -0.0008333333333333526,
+      "total": 0.004166666666666652
+     },
+     "ns": {
+      "mutation_bias": 0.002083333333333437,
+      "transmission": 0.0016666666666667052,
+      "selection": -0.010000000000000009,
+      "total": -0.008333333333333304
+     },
+     "pool_sd_ns": 0.02380476142847615,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": 0.00570268361581916,
+      "transmission": 0.004562146892655439,
+      "selection": -0.00039548022598878685,
+      "total": 0.004166666666666652
+     },
+     "ns": {
+      "mutation_bias": 0.03322740112994349,
+      "transmission": 0.026581920903954837,
+      "selection": 0.010918079096045141,
+      "total": 0.03749999999999998
+     },
+     "pool_sd_ns": 0.027113920845743142,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": 0.0009710451977401613,
+      "transmission": 0.000776836158192018,
+      "selection": 0.0011652542372881936,
+      "total": 0.0019420903954802116
+     },
+     "ns": {
+      "mutation_bias": 0.00399011299435037,
+      "transmission": 0.003192090395480296,
+      "selection": 0.004788135593220333,
+      "total": 0.007980225988700629
+     },
+     "pool_sd_ns": 0.02365698622443316,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": -0.011484816384180752,
+      "transmission": -0.009187853107344712,
+      "selection": 0.011271186440678038,
+      "total": 0.002083333333333326
+     },
+     "ns": {
+      "mutation_bias": -0.03342161016949152,
+      "transmission": -0.026737288135593174,
+      "selection": 0.04757062146892643,
+      "total": 0.02083333333333326
+     },
+     "pool_sd_ns": 0.05399377973603566,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.007688912429378525,
+      "transmission": -0.006151129943502753,
+      "selection": -0.006278248587570645,
+      "total": -0.012429378531073398
+     },
+     "ns": {
+      "mutation_bias": -0.02157485875706211,
+      "transmission": -0.017259887005649732,
+      "selection": -0.01169491525423716,
+      "total": -0.02895480225988689
+     },
+     "pool_sd_ns": 0.022547129151460607,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": 0.006788488700564921,
+      "transmission": 0.005430790960451959,
+      "selection": 0.0008898305084745761,
+      "total": 0.006320621468926535
+     },
+     "ns": {
+      "mutation_bias": 0.016701977401129886,
+      "transmission": 0.013361581920903864,
+      "selection": -0.009053672316384098,
+      "total": 0.004307909604519766
+     },
+     "pool_sd_ns": 0.021931071634307846,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.71875,
+   "ns10": 0.925,
+   "z0": 0.55,
+   "z10": 0.9416666666666667
+  },
+  "Qwen2.5-3B | held-out alone | s4": {
+   "family": "Qwen2.5-3B",
+   "arm": "held-out alone",
+   "seed": "s4",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": -0.04840940205957045,
+      "transmission": -0.03872752164765636,
+      "selection": 0.026479903901815538,
+      "total": -0.012247617745840822
+     },
+     "ns": {
+      "mutation_bias": 0.025683352073382515,
+      "transmission": 0.020546681658706017,
+      "selection": 0.03872653555600927,
+      "total": 0.05927321721471529
+     },
+     "pool_sd_ns": 0.07950108736745906,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": 0.0006318099273607825,
+      "transmission": 0.0005054479418885593,
+      "selection": -0.00032384987893452344,
+      "total": 0.0001815980629540359
+     },
+     "ns": {
+      "mutation_bias": -0.05258525020177561,
+      "transmission": -0.04206820016142049,
+      "selection": 0.006131961259079902,
+      "total": -0.035936238902340586
+     },
+     "pool_sd_ns": 0.08023401007325875,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.023852096727060235,
+      "transmission": -0.01908167738164812,
+      "selection": -0.016970582505357545,
+      "total": -0.036052259887005667
+     },
+     "ns": {
+      "mutation_bias": -0.033831945256185464,
+      "transmission": -0.027065556204948375,
+      "selection": -0.039954217806351056,
+      "total": -0.06701977401129944
+     },
+     "pool_sd_ns": 0.09006101613085203,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": -0.01702860169491527,
+      "transmission": -0.013622881355932148,
+      "selection": 0.030289548022598867,
+      "total": 0.01666666666666672
+     },
+     "ns": {
+      "mutation_bias": -0.0030367231638418063,
+      "transmission": -0.002429378531073445,
+      "selection": 0.002429378531073445,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.031665428719307255,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.014548022598870114,
+      "transmission": -0.011638418079096158,
+      "selection": -0.009053672316384098,
+      "total": -0.020692090395480256
+     },
+     "ns": {
+      "mutation_bias": -0.013541666666666665,
+      "transmission": -0.010833333333333334,
+      "selection": -0.009999999999999998,
+      "total": -0.020833333333333332
+     },
+     "pool_sd_ns": 0.022607766610417558,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": 0.009322033898305104,
+      "transmission": 0.007457627118644061,
+      "selection": -0.038848870056497176,
+      "total": -0.031391242937853114
+     },
+     "ns": {
+      "mutation_bias": 0.0073622881355932205,
+      "transmission": 0.005889830508474576,
+      "selection": -0.005889830508474576,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.01789214671595173,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": 0.029166666666666674,
+      "transmission": 0.023333333333333317,
+      "selection": 0.01416666666666666,
+      "total": 0.03749999999999998
+     },
+     "ns": {
+      "mutation_bias": 0.003125,
+      "transmission": 0.0025,
+      "selection": -0.0025,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.005951190357119041,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.025000000000000022,
+      "transmission": 0.020000000000000018,
+      "selection": -0.026249999999999996,
+      "total": -0.006249999999999978
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": 0.0229431497175141,
+      "transmission": 0.018354519774011258,
+      "selection": -0.010021186440677954,
+      "total": 0.008333333333333304
+     },
+     "ns": {
+      "mutation_bias": 0.001059322033898305,
+      "transmission": 0.000847457627118644,
+      "selection": -0.000847457627118644,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0036939821555429437,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": 0.015625,
+      "transmission": 0.012500000000000067,
+      "selection": 0.008333333333333304,
+      "total": 0.02083333333333337
+     },
+     "ns": {
+      "mutation_bias": 0.0010416666666666667,
+      "transmission": 0.0008333333333333333,
+      "selection": -0.0008333333333333333,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0036324157862838947,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.06451612903225806,
+   "ns10": 0.0,
+   "z0": 0.5814516129032258,
+   "z10": 0.5583333333333333
+  },
+  "Qwen2.5-3B | held-out alone | s5": {
+   "family": "Qwen2.5-3B",
+   "arm": "held-out alone",
+   "seed": "s5",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": -0.03225060066066743,
+      "transmission": -0.025800480528533898,
+      "selection": 0.009650591763239125,
+      "total": -0.016149888765294773
+     },
+     "ns": {
+      "mutation_bias": 0.017208223684112525,
+      "transmission": 0.013766578947290026,
+      "selection": -0.07411604131288142,
+      "total": -0.0603494623655914
+     },
+     "pool_sd_ns": 0.07418083716783311,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": -0.03430468293395672,
+      "transmission": -0.027443746347165288,
+      "selection": 0.02047535554256763,
+      "total": -0.006968390804597657
+     },
+     "ns": {
+      "mutation_bias": -0.001024011299435028,
+      "transmission": -0.0008192090395480224,
+      "selection": 0.0008192090395480224,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.00669513873616844,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.011458333333333348,
+      "transmission": -0.009166666666666656,
+      "selection": 0.015416666666666634,
+      "total": 0.006249999999999978
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.004166666666666667,
+      "total": 0.004166666666666667
+     },
+     "pool_sd_ns": 0.007216878364870322,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": 0.0015625000000000222,
+      "transmission": 0.0012499999999999734,
+      "selection": -0.0012499999999999734,
+      "total": 0.0
+     },
+     "ns": {
+      "mutation_bias": -0.0010416666666666664,
+      "transmission": -0.0008333333333333335,
+      "selection": -0.0075,
+      "total": -0.008333333333333333
+     },
+     "pool_sd_ns": 0.00982485510212633,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.022899011299435057,
+      "transmission": -0.01831920903954809,
+      "selection": -0.02751412429378519,
+      "total": -0.04583333333333328
+     },
+     "ns": {
+      "mutation_bias": 0.0010416666666666667,
+      "transmission": 0.0008333333333333333,
+      "selection": 0.003333333333333333,
+      "total": 0.004166666666666667
+     },
+     "pool_sd_ns": 0.0036324157862838947,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": 0.003304293298266092,
+      "transmission": 0.0026434346386128293,
+      "selection": -0.0019968829144749733,
+      "total": 0.000646551724137856
+     },
+     "ns": {
+      "mutation_bias": -0.0010063559322033896,
+      "transmission": -0.0008050847457627117,
+      "selection": -0.003361581920903955,
+      "total": -0.004166666666666667
+     },
+     "pool_sd_ns": 0.008598389334506462,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": -0.016819476914085252,
+      "transmission": -0.013455581531268246,
+      "selection": -0.009425774400935116,
+      "total": -0.022881355932203362
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.011287867718683009,
+      "transmission": 0.00903029417494644,
+      "selection": 0.03181083187219946,
+      "total": 0.040841126047145904
+     },
+     "ns": {
+      "mutation_bias": 0.003125,
+      "transmission": 0.0025,
+      "selection": 0.0016666666666666666,
+      "total": 0.004166666666666667
+     },
+     "pool_sd_ns": 0.005951190357119041,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.020079022988505724,
+      "transmission": -0.0160632183908046,
+      "selection": 0.03129310344827585,
+      "total": 0.015229885057471249
+     },
+     "ns": {
+      "mutation_bias": -0.0010416666666666664,
+      "transmission": -0.0008333333333333335,
+      "selection": -0.003333333333333333,
+      "total": -0.004166666666666667
+     },
+     "pool_sd_ns": 0.006666666666666667,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.028735632183908066,
+      "transmission": -0.02298850574712641,
+      "selection": -0.01645114942528736,
+      "total": -0.03943965517241377
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    }
+   ],
+   "ns0": 0.06451612903225806,
+   "ns10": 0.0,
+   "z0": 0.5814516129032258,
+   "z10": 0.5131465517241379
+  },
+  "Qwen2.5-3B | recipe | s4": {
+   "family": "Qwen2.5-3B",
+   "arm": "recipe",
+   "seed": "s4",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.021388469000526822,
+      "transmission": 0.01711077520042148,
+      "selection": -0.022619249776692607,
+      "total": -0.005508474576271127
+     },
+     "ns": {
+      "mutation_bias": -0.02508390869951102,
+      "transmission": -0.020067126959608828,
+      "selection": 0.029459782326840434,
+      "total": 0.009392655367231606
+     },
+     "pool_sd_ns": 0.0910294264455765,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": -0.0005561440677966933,
+      "transmission": -0.00044491525423728806,
+      "selection": -0.01696327683615828,
+      "total": -0.01740819209039557
+     },
+     "ns": {
+      "mutation_bias": -0.11016949152542371,
+      "transmission": -0.08813559322033898,
+      "selection": 0.05374293785310735,
+      "total": -0.03439265536723163
+     },
+     "pool_sd_ns": 0.1174480636176987,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.0037429378531073088,
+      "transmission": -0.002994350282485847,
+      "selection": -0.009505649717514109,
+      "total": -0.012499999999999956
+     },
+     "ns": {
+      "mutation_bias": -0.033933615819209034,
+      "transmission": -0.02714689265536724,
+      "selection": 0.02714689265536724,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.10800768681201492,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": 0.01565665789986359,
+      "transmission": 0.012525326319890895,
+      "selection": 0.024974673680109083,
+      "total": 0.03749999999999998
+     },
+     "ns": {
+      "mutation_bias": -0.06713909994155465,
+      "transmission": -0.05371127995324371,
+      "selection": 0.08287794661991038,
+      "total": 0.029166666666666674
+     },
+     "pool_sd_ns": 0.10051304955349266,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.024699858757062154,
+      "transmission": -0.01975988700564968,
+      "selection": 0.03850988700564972,
+      "total": 0.018750000000000044
+     },
+     "ns": {
+      "mutation_bias": -0.054819915254237295,
+      "transmission": -0.04385593220338985,
+      "selection": -0.035310734463276816,
+      "total": -0.07916666666666666
+     },
+     "pool_sd_ns": 0.12953796334580844,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": 0.03830331920903951,
+      "transmission": 0.030642655367231653,
+      "selection": -0.030642655367231653,
+      "total": 0.0
+     },
+     "ns": {
+      "mutation_bias": 0.003531073446327665,
+      "transmission": 0.0028248587570621486,
+      "selection": -0.0028248587570621486,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.05351269753022437,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": 0.009375000000000022,
+      "transmission": 0.007499999999999951,
+      "selection": -0.017916666666666692,
+      "total": -0.01041666666666674
+     },
+     "ns": {
+      "mutation_bias": 0.004166666666666652,
+      "transmission": 0.0033333333333332993,
+      "selection": -0.0033333333333332993,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.02614064523559687,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": -0.025520833333333326,
+      "transmission": -0.020416666666666528,
+      "selection": 0.018333333333333313,
+      "total": -0.002083333333333215
+     },
+     "ns": {
+      "mutation_bias": -0.018750000000000017,
+      "transmission": -0.015000000000000013,
+      "selection": 0.027500000000000024,
+      "total": 0.012500000000000011
+     },
+     "pool_sd_ns": 0.05960518247415889,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.011458333333333348,
+      "transmission": -0.009166666666666656,
+      "selection": 0.007083333333333219,
+      "total": -0.002083333333333437
+     },
+     "ns": {
+      "mutation_bias": -0.00416666666666668,
+      "transmission": -0.003333333333333355,
+      "selection": 0.0325,
+      "total": 0.029166666666666646
+     },
+     "pool_sd_ns": 0.05230121094837734,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.0015624999999999112,
+      "transmission": -0.0012499999999999734,
+      "selection": 0.005416666666666625,
+      "total": 0.004166666666666652
+     },
+     "ns": {
+      "mutation_bias": 0.003124999999999989,
+      "transmission": 0.00250000000000003,
+      "selection": -0.015000000000000013,
+      "total": -0.012499999999999983
+     },
+     "pool_sd_ns": 0.050628000596946776,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.275,
+   "ns10": 0.22916666666666669,
+   "z0": 0.6625,
+   "z10": 0.6729166666666666
+  },
+  "Qwen2.5-3B | recipe | s5": {
+   "family": "Qwen2.5-3B",
+   "arm": "recipe",
+   "seed": "s5",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.00385432159923349,
+      "transmission": 0.0030834572793867476,
+      "selection": 0.01468288654627914,
+      "total": 0.017766343825665887
+     },
+     "ns": {
+      "mutation_bias": -0.07791075013207263,
+      "transmission": -0.062328600105658105,
+      "selection": -0.07180174694841779,
+      "total": -0.1341303470540759
+     },
+     "pool_sd_ns": 0.10273047747613487,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": 0.01752906296503387,
+      "transmission": 0.014023250372027118,
+      "selection": -0.06014411397170427,
+      "total": -0.04612086359967715
+     },
+     "ns": {
+      "mutation_bias": -0.014130750709033635,
+      "transmission": -0.011304600567226902,
+      "selection": -0.012262792491691571,
+      "total": -0.023567393058918473
+     },
+     "pool_sd_ns": 0.08827714502632919,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": 0.02604166666666663,
+      "transmission": 0.02083333333333337,
+      "selection": -0.03545197740113004,
+      "total": -0.014618644067796671
+     },
+     "ns": {
+      "mutation_bias": 0.03532838983050848,
+      "transmission": 0.028262711864406764,
+      "selection": 0.08903954802259889,
+      "total": 0.11730225988700566
+     },
+     "pool_sd_ns": 0.08275896574192923,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": 0.07266066384180792,
+      "transmission": 0.0581285310734464,
+      "selection": -0.039378531073446355,
+      "total": 0.018750000000000044
+     },
+     "ns": {
+      "mutation_bias": -0.08460451977401132,
+      "transmission": -0.06768361581920906,
+      "selection": 0.1093502824858757,
+      "total": 0.04166666666666663
+     },
+     "pool_sd_ns": 0.10171923359582573,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.01676377118644068,
+      "transmission": -0.013411016949152588,
+      "selection": 0.04388418079096046,
+      "total": 0.03047316384180787
+     },
+     "ns": {
+      "mutation_bias": -0.08229166666666665,
+      "transmission": -0.06583333333333333,
+      "selection": 0.12706214689265535,
+      "total": 0.061228813559322026
+     },
+     "pool_sd_ns": 0.11597407570141885,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": -0.005208333333333259,
+      "transmission": -0.004166666666666652,
+      "selection": 0.03541666666666665,
+      "total": 0.03125
+     },
+     "ns": {
+      "mutation_bias": -0.12604166666666664,
+      "transmission": -0.1008333333333333,
+      "selection": 0.16333333333333336,
+      "total": 0.06250000000000006
+     },
+     "pool_sd_ns": 0.11200198410940962,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": -0.039380296610169396,
+      "transmission": -0.03150423728813556,
+      "selection": 0.06483757062146889,
+      "total": 0.033333333333333326
+     },
+     "ns": {
+      "mutation_bias": -0.1684675141242938,
+      "transmission": -0.13477401129943506,
+      "selection": 0.18477401129943505,
+      "total": 0.04999999999999999
+     },
+     "pool_sd_ns": 0.1294177185120092,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.005405890804597746,
+      "transmission": 0.004324712643678175,
+      "selection": 0.00400862068965524,
+      "total": 0.008333333333333415
+     },
+     "ns": {
+      "mutation_bias": -0.2181034482758621,
+      "transmission": -0.17448275862068968,
+      "selection": 0.09114942528735637,
+      "total": -0.08333333333333331
+     },
+     "pool_sd_ns": 0.15542183020158548,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.036255296610169574,
+      "transmission": -0.029004237288135615,
+      "selection": 0.02067090395480231,
+      "total": -0.008333333333333304
+     },
+     "ns": {
+      "mutation_bias": -0.121680790960452,
+      "transmission": -0.09734463276836164,
+      "selection": 0.014011299435028268,
+      "total": -0.08333333333333337
+     },
+     "pool_sd_ns": 0.12182995225227694,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.08947740112994351,
+      "transmission": -0.07158192090395488,
+      "selection": -0.011751412429378494,
+      "total": -0.08333333333333337
+     },
+     "ns": {
+      "mutation_bias": -0.08418079096045197,
+      "transmission": -0.06734463276836158,
+      "selection": 0.0923446327683616,
+      "total": 0.025000000000000022
+     },
+     "pool_sd_ns": 0.1050267670078425,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.275,
+   "ns10": 0.30833333333333335,
+   "z0": 0.6625,
+   "z10": 0.65
+  },
+  "Phi-4-mini | held-out alone | s4": {
+   "family": "Phi-4-mini",
+   "arm": "held-out alone",
+   "seed": "s4",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": -0.01364149250244251,
+      "transmission": -0.010913194001954007,
+      "selection": 0.02863413831188144,
+      "total": 0.017720944309927433
+     },
+     "ns": {
+      "mutation_bias": 0.007742475893122637,
+      "transmission": 0.006193980714498112,
+      "selection": -0.015420171190688586,
+      "total": -0.009226190476190475
+     },
+     "pool_sd_ns": 0.036375072895113894,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": -0.06557453632720289,
+      "transmission": -0.05245962906176238,
+      "selection": 0.14169994383173823,
+      "total": 0.08924031476997585
+     },
+     "ns": {
+      "mutation_bias": 0.035563254444756484,
+      "transmission": 0.028450603555805195,
+      "selection": -0.02020302486331125,
+      "total": 0.008247578692493946
+     },
+     "pool_sd_ns": 0.093361656780698,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.12062725258133655,
+      "transmission": -0.0965018020650692,
+      "selection": 0.10977863822326128,
+      "total": 0.013276836158192085
+     },
+     "ns": {
+      "mutation_bias": 0.11474588447301773,
+      "transmission": 0.09179670757841418,
+      "selection": 0.007991428014806165,
+      "total": 0.09978813559322035
+     },
+     "pool_sd_ns": 0.1686243411644368,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": -0.09301027925050798,
+      "transmission": -0.07440822340040643,
+      "selection": 0.021159635829784862,
+      "total": -0.053248587570621564
+     },
+     "ns": {
+      "mutation_bias": 0.04110547820823243,
+      "transmission": 0.03288438256658596,
+      "selection": 0.10623991121872478,
+      "total": 0.13912429378531074
+     },
+     "pool_sd_ns": 0.2174637567143736,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.026836158192090398,
+      "transmission": -0.021468926553672274,
+      "selection": -0.03269774011299442,
+      "total": -0.054166666666666696
+     },
+     "ns": {
+      "mutation_bias": 0.02099223163841807,
+      "transmission": 0.016793785310734444,
+      "selection": -0.07512711864406779,
+      "total": -0.05833333333333335
+     },
+     "pool_sd_ns": 0.26667563596605587,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": -0.019818149717514055,
+      "transmission": -0.0158545197740112,
+      "selection": -0.06649011299435037,
+      "total": -0.08234463276836157
+     },
+     "ns": {
+      "mutation_bias": 0.040324858757062154,
+      "transmission": 0.032259887005649746,
+      "selection": 0.12289548022598867,
+      "total": 0.15515536723163842
+     },
+     "pool_sd_ns": 0.19377550172008576,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": 0.0010937195597117144,
+      "transmission": 0.0008749756477693937,
+      "selection": -0.0009139392168322491,
+      "total": -3.896356906285536e-05
+     },
+     "ns": {
+      "mutation_bias": -0.03617889148646014,
+      "transmission": -0.02894311318916809,
+      "selection": 0.0797783947009546,
+      "total": 0.05083528151178651
+     },
+     "pool_sd_ns": 0.08485739256340022,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": -0.024537307617377824,
+      "transmission": -0.01962984609390228,
+      "selection": 0.010735193843756208,
+      "total": -0.008894652250146073
+     },
+     "ns": {
+      "mutation_bias": -0.09313754139879216,
+      "transmission": -0.0745100331190337,
+      "selection": 0.01004480810442232,
+      "total": -0.06446522501461138
+     },
+     "pool_sd_ns": 0.08988222359923807,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": 0.014344985875706207,
+      "transmission": 0.011475988700564987,
+      "selection": 0.014724576271186396,
+      "total": 0.026200564971751383
+     },
+     "ns": {
+      "mutation_bias": 0.014177259887005689,
+      "transmission": 0.01134180790960454,
+      "selection": 0.00341807909604519,
+      "total": 0.01475988700564973
+     },
+     "pool_sd_ns": 0.14957036994275355,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.0037164548022599053,
+      "transmission": -0.002973163841807902,
+      "selection": 0.04933615819209036,
+      "total": 0.04636299435028246
+     },
+     "ns": {
+      "mutation_bias": 0.020003531073446323,
+      "transmission": 0.016002824858757092,
+      "selection": 0.10652542372881357,
+      "total": 0.12252824858757067
+     },
+     "pool_sd_ns": 0.13073020577669223,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.017857142857142856,
+   "ns10": 0.476271186440678,
+   "z0": 0.7714285714285714,
+   "z10": 0.7655367231638418
+  },
+  "Phi-4-mini | held-out alone | s5": {
+   "family": "Phi-4-mini",
+   "arm": "held-out alone",
+   "seed": "s5",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": -0.049749867802176384,
+      "transmission": -0.03979989424174113,
+      "selection": 0.004897755420110839,
+      "total": -0.03490213882163029
+     },
+     "ns": {
+      "mutation_bias": 0.022549600275528096,
+      "transmission": 0.018039680220422474,
+      "selection": 0.014698415017672765,
+      "total": 0.03273809523809524
+     },
+     "pool_sd_ns": 0.03603531074921004,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": 0.043908022652634715,
+      "transmission": 0.035126418122107705,
+      "selection": -0.0029028507290487227,
+      "total": 0.03222356739305898
+     },
+     "ns": {
+      "mutation_bias": 0.020246385275060022,
+      "transmission": 0.016197108220048023,
+      "selection": 0.0915409870180472,
+      "total": 0.10773809523809523
+     },
+     "pool_sd_ns": 0.12075805878880913,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": 0.0018799922072861852,
+      "transmission": 0.0015039937658288816,
+      "selection": 0.013750243522306693,
+      "total": 0.015254237288135575
+     },
+     "ns": {
+      "mutation_bias": 0.04786004773037211,
+      "transmission": 0.038288038184297685,
+      "selection": 0.008675238651860512,
+      "total": 0.046963276836158196
+     },
+     "pool_sd_ns": 0.10291817733061644,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": -0.006167202415741313,
+      "transmission": -0.004933761932592984,
+      "selection": 0.054262857977790735,
+      "total": 0.04932909604519775
+     },
+     "ns": {
+      "mutation_bias": 0.07961170368205728,
+      "transmission": 0.06368936294564581,
+      "selection": -0.06065263978180402,
+      "total": 0.0030367231638417924
+     },
+     "pool_sd_ns": 0.1424887303438687,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.025441384180791005,
+      "transmission": -0.020353107344632804,
+      "selection": -0.048396892655367174,
+      "total": -0.06874999999999998
+     },
+     "ns": {
+      "mutation_bias": 0.033827683615819226,
+      "transmission": 0.027062146892655375,
+      "selection": 0.10210451977401133,
+      "total": 0.1291666666666667
+     },
+     "pool_sd_ns": 0.13289965560126862,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": -0.006687426943308039,
+      "transmission": -0.005349941554646409,
+      "selection": -0.007593269043444484,
+      "total": -0.012943210598090893
+     },
+     "ns": {
+      "mutation_bias": 0.040577513150204525,
+      "transmission": 0.03246201052016362,
+      "selection": -0.15510958503798947,
+      "total": -0.12264757451782585
+     },
+     "pool_sd_ns": 0.16990355419834086,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": -0.03680078657705044,
+      "transmission": -0.029440629261640372,
+      "selection": -0.032263052795636016,
+      "total": -0.06170368205727639
+     },
+     "ns": {
+      "mutation_bias": 0.09137991915059421,
+      "transmission": 0.07310393532047535,
+      "selection": -0.1087190726670563,
+      "total": -0.03561513734658095
+     },
+     "pool_sd_ns": 0.15058305267834654,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.029493290960451946,
+      "transmission": 0.02359463276836149,
+      "selection": -0.08976694915254235,
+      "total": -0.06617231638418086
+     },
+     "ns": {
+      "mutation_bias": 0.06354166666666666,
+      "transmission": 0.050833333333333314,
+      "selection": -0.083954802259887,
+      "total": -0.03312146892655368
+     },
+     "pool_sd_ns": 0.16924472320704445,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": 0.05926906779661023,
+      "transmission": 0.047415254237288096,
+      "selection": -0.049145480225988636,
+      "total": -0.00173022598870054
+     },
+     "ns": {
+      "mutation_bias": 0.13333333333333336,
+      "transmission": 0.10666666666666669,
+      "selection": -0.1014406779661017,
+      "total": 0.005225988700564982
+     },
+     "pool_sd_ns": 0.18155741652323013,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": 0.05116525423728813,
+      "transmission": 0.0409322033898305,
+      "selection": -0.07197033898305083,
+      "total": -0.03103813559322033
+     },
+     "ns": {
+      "mutation_bias": 0.0683439265536723,
+      "transmission": 0.05467514124293785,
+      "selection": -0.1722598870056497,
+      "total": -0.11758474576271186
+     },
+     "pool_sd_ns": 0.1697139806631503,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.017857142857142856,
+   "ns10": 0.033757062146892655,
+   "z0": 0.7714285714285714,
+   "z10": 0.5909957627118644
+  },
+  "Phi-4-mini | recipe | s4": {
+   "family": "Phi-4-mini",
+   "arm": "recipe",
+   "seed": "s4",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.008443605826638167,
+      "transmission": 0.006754884661310467,
+      "selection": 0.023480396337797416,
+      "total": 0.030235280999107883
+     },
+     "ns": {
+      "mutation_bias": -0.0729100601045678,
+      "transmission": -0.058328048083654216,
+      "selection": 0.1968204655680431,
+      "total": 0.1384924174843889
+     },
+     "pool_sd_ns": 0.16550878715520234,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": -0.004616878531073509,
+      "transmission": -0.0036935028248586965,
+      "selection": 0.02050141242937842,
+      "total": 0.016807909604519722
+     },
+     "ns": {
+      "mutation_bias": -0.0435911016949152,
+      "transmission": -0.03487288135593203,
+      "selection": 0.08995762711864397,
+      "total": 0.05508474576271194
+     },
+     "pool_sd_ns": 0.09459538324700627,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.00380905736360182,
+      "transmission": -0.003047245890881456,
+      "selection": -0.00784332800147658,
+      "total": -0.010890573892358035
+     },
+     "ns": {
+      "mutation_bias": -0.1698247344325161,
+      "transmission": -0.1358597875460129,
+      "selection": 0.09683213366554899,
+      "total": -0.03902765388046392
+     },
+     "pool_sd_ns": 0.2389604098799977,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": 0.003446048914659605,
+      "transmission": 0.0027568391317276397,
+      "selection": -0.002721528397264361,
+      "total": 3.531073446327859e-05
+     },
+     "ns": {
+      "mutation_bias": -0.11076791555159082,
+      "transmission": -0.08861433244127259,
+      "selection": 0.10556348498364554,
+      "total": 0.016949152542372947
+     },
+     "pool_sd_ns": 0.25299674572309067,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.007691523885693163,
+      "transmission": -0.006153219108554486,
+      "selection": -0.00696936489382427,
+      "total": -0.013122584002378757
+     },
+     "ns": {
+      "mutation_bias": -0.04870583915223481,
+      "transmission": -0.038964671321787825,
+      "selection": 0.012500205071416026,
+      "total": -0.0264644662503718
+     },
+     "pool_sd_ns": 0.06942116006191484,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": -0.0045662995888318125,
+      "transmission": -0.00365303967106545,
+      "selection": 0.014844748121033091,
+      "total": 0.011191708449967641
+     },
+     "ns": {
+      "mutation_bias": -0.05123122955694315,
+      "transmission": -0.040984983645554474,
+      "selection": 0.051100131245706226,
+      "total": 0.010115147600151753
+     },
+     "pool_sd_ns": 0.06856817586488458,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": -0.0029941708449967575,
+      "transmission": -0.0023953366759973393,
+      "selection": 0.008492878895075218,
+      "total": 0.006097542219077878
+     },
+     "ns": {
+      "mutation_bias": -0.10982019722743441,
+      "transmission": -0.08785615778194744,
+      "selection": 0.07893042439529552,
+      "total": -0.008925733386651924
+     },
+     "pool_sd_ns": 0.18374450920962718,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": -0.021161351471900125,
+      "transmission": -0.016929081177520122,
+      "selection": 0.010275795420755296,
+      "total": -0.006653285756764826
+     },
+     "ns": {
+      "mutation_bias": -0.0971212459113886,
+      "transmission": -0.0776969967291109,
+      "selection": 0.06424174843889385,
+      "total": -0.013455248290217048
+     },
+     "pool_sd_ns": 0.1554433724040429,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.0008311961046684191,
+      "transmission": -0.0006649568837348019,
+      "selection": 0.003625483199524271,
+      "total": 0.002960526315789469
+     },
+     "ns": {
+      "mutation_bias": -0.0489397487362474,
+      "transmission": -0.0391517989889979,
+      "selection": 0.05801144811180492,
+      "total": 0.01885964912280702
+     },
+     "pool_sd_ns": 0.11964860982660672,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.0011929548996688633,
+      "transmission": -0.000954363919735135,
+      "selection": 0.01133450224040522,
+      "total": 0.010380138320670085
+     },
+     "ns": {
+      "mutation_bias": -0.09009838301188389,
+      "transmission": -0.07207870640950709,
+      "selection": 0.09290716929670761,
+      "total": 0.020828462887200527
+     },
+     "pool_sd_ns": 0.2186304118269706,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.7894736842105263,
+   "ns10": 0.9619301578024547,
+   "z0": 0.9320175438596492,
+   "z10": 0.9790595168517435
+  },
+  "Phi-4-mini | recipe | s5": {
+   "family": "Phi-4-mini",
+   "arm": "recipe",
+   "seed": "s5",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.015951960739077342,
+      "transmission": 0.012761568591261874,
+      "selection": 0.0006268392342633211,
+      "total": 0.013388407825525195
+     },
+     "ns": {
+      "mutation_bias": -0.05282155838895897,
+      "transmission": -0.04225724671116715,
+      "selection": 0.09230966809191299,
+      "total": 0.05005242138074584
+     },
+     "pool_sd_ns": 0.14389956276103777,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": 0.00670117879121257,
+      "transmission": 0.005360943032969967,
+      "selection": 0.005377173078465858,
+      "total": 0.010738116111435825
+     },
+     "ns": {
+      "mutation_bias": -0.0784608817226482,
+      "transmission": -0.06276870537811852,
+      "selection": -0.020613332416543506,
+      "total": -0.08338203779466202
+     },
+     "pool_sd_ns": 0.17066234990495047,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": 0.005199505649717495,
+      "transmission": 0.0041596045197739295,
+      "selection": 0.008411016949152583,
+      "total": 0.012570621468926513
+     },
+     "ns": {
+      "mutation_bias": -0.04066031073446319,
+      "transmission": -0.03252824858757053,
+      "selection": 0.07362994350282481,
+      "total": 0.04110169491525428
+     },
+     "pool_sd_ns": 0.16691287951852402,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": -0.006223516949152574,
+      "transmission": -0.0049788135593220595,
+      "selection": -0.0033192090395479656,
+      "total": -0.008298022598870025
+     },
+     "ns": {
+      "mutation_bias": -0.12349929378531077,
+      "transmission": -0.09879943502824862,
+      "selection": 0.19738700564971745,
+      "total": 0.09858757062146883
+     },
+     "pool_sd_ns": 0.27367785786819665,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": 0.0010416666666666075,
+      "transmission": 0.0008333333333333526,
+      "selection": -0.0008333333333333526,
+      "total": 0.0
+     },
+     "ns": {
+      "mutation_bias": -0.04101767971946224,
+      "transmission": -0.03281414377556979,
+      "selection": 0.05364747710890316,
+      "total": 0.02083333333333337
+     },
+     "pool_sd_ns": 0.160724346458746,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": 0.0031161723163841692,
+      "transmission": 0.0024929378531072244,
+      "selection": 0.010007062146892731,
+      "total": 0.012499999999999956
+     },
+     "ns": {
+      "mutation_bias": -0.14316737288135595,
+      "transmission": -0.11453389830508465,
+      "selection": 0.08953389830508462,
+      "total": -0.025000000000000022
+     },
+     "pool_sd_ns": 0.20666685731365517,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": -0.013056144067796649,
+      "transmission": -0.010444915254237297,
+      "selection": -7.76836158191685e-05,
+      "total": -0.010522598870056465
+     },
+     "ns": {
+      "mutation_bias": -0.07032132768361576,
+      "transmission": -0.05625706214689252,
+      "selection": -0.02870056497175144,
+      "total": -0.08495762711864396
+     },
+     "pool_sd_ns": 0.17152418796496252,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.002153954802259883,
+      "transmission": 0.0017231638418078177,
+      "selection": -0.0017584745762710963,
+      "total": -3.531073446327859e-05
+     },
+     "ns": {
+      "mutation_bias": -0.016331214689265572,
+      "transmission": -0.013064971751412413,
+      "selection": 0.10953389830508464,
+      "total": 0.09646892655367223
+     },
+     "pool_sd_ns": 0.16146422909512503,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.011565787551139683,
+      "transmission": -0.009252630040911813,
+      "selection": 0.01772720631209823,
+      "total": 0.008474576271186418
+     },
+     "ns": {
+      "mutation_bias": -0.25582261835184095,
+      "transmission": -0.20465809468147278,
+      "selection": 0.22648012857977795,
+      "total": 0.02182203389830517
+     },
+     "pool_sd_ns": 0.23379575789808318,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.00789255795830901,
+      "transmission": -0.00631404636664723,
+      "selection": 0.004160091564387347,
+      "total": -0.002153954802259883
+     },
+     "ns": {
+      "mutation_bias": -0.195156341320865,
+      "transmission": -0.1561250730566921,
+      "selection": 0.050334112604714654,
+      "total": -0.10579096045197744
+     },
+     "pool_sd_ns": 0.2528181641384183,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.7894736842105263,
+   "ns10": 0.8192090395480226,
+   "z0": 0.9320175438596492,
+   "z10": 0.9686793785310734
+  },
+  "Gemma-2-2B | held-out alone | s4": {
+   "family": "Gemma-2-2B",
+   "arm": "held-out alone",
+   "seed": "s4",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.0047139830508474145,
+      "transmission": 0.003771186440677865,
+      "selection": 0.015049435028248626,
+      "total": 0.01882062146892649
+     },
+     "ns": {
+      "mutation_bias": 0.003160310734463278,
+      "transmission": 0.002528248587570621,
+      "selection": 0.04761299435028249,
+      "total": 0.05014124293785311
+     },
+     "pool_sd_ns": 0.05036101870480576,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": -0.01673728813559322,
+      "transmission": -0.013389830508474532,
+      "selection": 0.05505649717514116,
+      "total": 0.04166666666666663
+     },
+     "ns": {
+      "mutation_bias": -0.06680790960451978,
+      "transmission": -0.053446327683615825,
+      "selection": 0.053446327683615825,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.051001422579905746,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.06985346045197732,
+      "transmission": -0.05588276836158185,
+      "selection": 0.030882768361581936,
+      "total": -0.02499999999999991
+     },
+     "ns": {
+      "mutation_bias": -0.06680790960451978,
+      "transmission": -0.053446327683615825,
+      "selection": -0.004887005649717516,
+      "total": -0.05833333333333334
+     },
+     "pool_sd_ns": 0.051001422579905746,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": -0.04537429378531077,
+      "transmission": -0.03629943502824867,
+      "selection": 0.0008827683615820203,
+      "total": -0.03541666666666665
+     },
+     "ns": {
+      "mutation_bias": -0.004307909604519774,
+      "transmission": -0.0034463276836158192,
+      "selection": 0.020112994350282486,
+      "total": 0.016666666666666666
+     },
+     "pool_sd_ns": 0.015949723908103904,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.007883121468926613,
+      "transmission": -0.006306497175141257,
+      "selection": 0.01463983050847456,
+      "total": 0.008333333333333304
+     },
+     "ns": {
+      "mutation_bias": -0.020974576271186443,
+      "transmission": -0.016779661016949155,
+      "selection": 0.033446327683615815,
+      "total": 0.01666666666666666
+     },
+     "pool_sd_ns": 0.020784204257208925,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": -0.013612288135593231,
+      "transmission": -0.010889830508474585,
+      "selection": -0.0016807909604519833,
+      "total": -0.012570621468926568
+     },
+     "ns": {
+      "mutation_bias": -0.03868290960451977,
+      "transmission": -0.030946327683615816,
+      "selection": -0.010861581920903956,
+      "total": -0.04180790960451977
+     },
+     "pool_sd_ns": 0.022559371378672363,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": 0.0005208333333333592,
+      "transmission": 0.0004166666666666763,
+      "selection": -0.006666666666666654,
+      "total": -0.006249999999999978
+     },
+     "ns": {
+      "mutation_bias": 0.0020833333333333333,
+      "transmission": 0.0016666666666666666,
+      "selection": -0.0016666666666666666,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.007264831572567789,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.0015624999999999667,
+      "transmission": 0.0012500000000000289,
+      "selection": 0.0050000000000000044,
+      "total": 0.006250000000000033
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.0015448446327684384,
+      "transmission": -0.0012358757062147507,
+      "selection": -0.005014124293785338,
+      "total": -0.006250000000000089
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": 0.002092161016949201,
+      "transmission": 0.0016737288135593165,
+      "selection": -0.005840395480225968,
+      "total": -0.004166666666666652
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    }
+   ],
+   "ns0": 0.016666666666666666,
+   "ns10": 0.0,
+   "z0": 0.4916666666666667,
+   "z10": 0.4770833333333333
+  },
+  "Gemma-2-2B | held-out alone | s5": {
+   "family": "Gemma-2-2B",
+   "arm": "held-out alone",
+   "seed": "s5",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": -0.0024894067796610297,
+      "transmission": -0.001991525423728824,
+      "selection": 4.943502824855672e-05,
+      "total": -0.001942090395480267
+     },
+     "ns": {
+      "mutation_bias": -0.006073446327683616,
+      "transmission": -0.004858757062146892,
+      "selection": 0.0009039548022598872,
+      "total": -0.003954802259887005
+     },
+     "pool_sd_ns": 0.027371933889487204,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": -0.007944915254237295,
+      "transmission": -0.006355932203389814,
+      "selection": 0.002118644067796549,
+      "total": -0.0042372881355932646
+     },
+     "ns": {
+      "mutation_bias": -0.012711864406779662,
+      "transmission": -0.01016949152542373,
+      "selection": -0.0025423728813559325,
+      "total": -0.012711864406779662
+     },
+     "pool_sd_ns": 0.011081946466628832,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.001076977401129886,
+      "transmission": -0.0008615819209039088,
+      "selection": 0.0008615819209039088,
+      "total": 0.0
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": 0.002048022598870103,
+      "transmission": 0.001638418079096149,
+      "selection": 0.0024929378531073354,
+      "total": 0.004131355932203484
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.00835068429768171,
+      "transmission": -0.00668054743814539,
+      "selection": 0.00043054743814530116,
+      "total": -0.006250000000000089
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": 0.0036105225988700695,
+      "transmission": 0.0028884180790960112,
+      "selection": 0.0012782485875706961,
+      "total": 0.004166666666666707
+     },
+     "ns": {
+      "mutation_bias": 0.0010416666666666667,
+      "transmission": 0.0008333333333333333,
+      "selection": -0.0008333333333333333,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0036324157862838947,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": -0.003672316384180807,
+      "transmission": -0.0029378531073446235,
+      "selection": -0.0033474576271186884,
+      "total": -0.006285310734463312
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.0005208333333333592,
+      "transmission": 0.0004166666666666763,
+      "selection": 0.0016666666666667052,
+      "total": 0.0020833333333333814
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": 0.0041754943502824715,
+      "transmission": 0.003340395480225966,
+      "selection": -0.003340395480225966,
+      "total": 0.0
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.003645833333333348,
+      "transmission": -0.002916666666666734,
+      "selection": 0.0008333333333333526,
+      "total": -0.0020833333333333814
+     },
+     "ns": {
+      "mutation_bias": 0.0,
+      "transmission": 0.0,
+      "selection": 0.0,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.0,
+     "pool_all_zero_ns": true
+    }
+   ],
+   "ns0": 0.016666666666666666,
+   "ns10": 0.0,
+   "z0": 0.4916666666666667,
+   "z10": 0.48124999999999996
+  },
+  "Gemma-2-2B | recipe | s4": {
+   "family": "Gemma-2-2B",
+   "arm": "recipe",
+   "seed": "s4",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.09245233050847457,
+      "transmission": 0.07396186440677965,
+      "selection": 0.16332627118644072,
+      "total": 0.23728813559322037
+     },
+     "ns": {
+      "mutation_bias": 0.1911193502824859,
+      "transmission": 0.1528954802259887,
+      "selection": 0.3300141242937853,
+      "total": 0.482909604519774
+     },
+     "pool_sd_ns": 0.2025965555457485,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": -0.11762888418079098,
+      "transmission": -0.09410310734463279,
+      "selection": 0.08806497175141248,
+      "total": -0.006038135593220306
+     },
+     "ns": {
+      "mutation_bias": -0.23735875706214687,
+      "transmission": -0.1898870056497175,
+      "selection": 0.16947740112994347,
+      "total": -0.020409604519774027
+     },
+     "pool_sd_ns": 0.1439962462182876,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.11790254237288145,
+      "transmission": -0.09432203389830518,
+      "selection": 0.0568220338983052,
+      "total": -0.03749999999999998
+     },
+     "ns": {
+      "mutation_bias": -0.237888418079096,
+      "transmission": -0.1903107344632768,
+      "selection": 0.11947740112994348,
+      "total": -0.0708333333333333
+     },
+     "pool_sd_ns": 0.16036891288581895,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": -0.06375353107344639,
+      "transmission": -0.05100282485875707,
+      "selection": 0.0022740112994349415,
+      "total": -0.048728813559322126
+     },
+     "ns": {
+      "mutation_bias": -0.13584039548022597,
+      "transmission": -0.10867231638418079,
+      "selection": 0.01121468926553676,
+      "total": -0.09745762711864403
+     },
+     "pool_sd_ns": 0.12288608342097844,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.05672669491525428,
+      "transmission": -0.04538135593220338,
+      "selection": 0.05318502824858762,
+      "total": 0.007803672316384236
+     },
+     "ns": {
+      "mutation_bias": -0.12178672316384184,
+      "transmission": -0.09742937853107345,
+      "selection": 0.10887005649717515,
+      "total": 0.011440677966101709
+     },
+     "pool_sd_ns": 0.12145123376598801,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": -0.03367761299435035,
+      "transmission": -0.026942090395480234,
+      "selection": -0.008262711864406747,
+      "total": -0.03520480225988698
+     },
+     "ns": {
+      "mutation_bias": -0.0725812146892656,
+      "transmission": -0.05806497175141245,
+      "selection": -0.012415254237288176,
+      "total": -0.07048022598870063
+     },
+     "pool_sd_ns": 0.09460946989527586,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": -0.03783880040911758,
+      "transmission": -0.030271040327293997,
+      "selection": 0.06183883693746339,
+      "total": 0.031567796610169396
+     },
+     "ns": {
+      "mutation_bias": -0.07456531268264169,
+      "transmission": -0.05965225014611336,
+      "selection": 0.12278784336645238,
+      "total": 0.06313559322033901
+     },
+     "pool_sd_ns": 0.12396812446389692,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": -0.062358757062146886,
+      "transmission": -0.049887005649717486,
+      "selection": 0.05154661016949147,
+      "total": 0.0016596045197739828
+     },
+     "ns": {
+      "mutation_bias": -0.12464689265536724,
+      "transmission": -0.09971751412429378,
+      "selection": 0.10727401129943501,
+      "total": 0.00755649717514123
+     },
+     "pool_sd_ns": 0.1340582550810297,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.03501059322033895,
+      "transmission": -0.028008474576271203,
+      "selection": 0.04495762711864415,
+      "total": 0.016949152542372947
+     },
+     "ns": {
+      "mutation_bias": -0.08043785310734464,
+      "transmission": -0.06435028248587565,
+      "selection": 0.08574858757062143,
+      "total": 0.021398305084745772
+     },
+     "pool_sd_ns": 0.11613892329985984,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.031523658192090354,
+      "transmission": -0.025218926553672305,
+      "selection": 0.026772598870056452,
+      "total": 0.001553672316384147
+     },
+     "ns": {
+      "mutation_bias": -0.053672316384180796,
+      "transmission": -0.042937853107344603,
+      "selection": 0.05021186440677966,
+      "total": 0.007274011299435057
+     },
+     "pool_sd_ns": 0.1143146905653205,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.05,
+   "ns10": 0.3845338983050848,
+   "z0": 0.5083333333333333,
+   "z10": 0.677683615819209
+  },
+  "Gemma-2-2B | recipe | s5": {
+   "family": "Gemma-2-2B",
+   "arm": "recipe",
+   "seed": "s5",
+   "gens": [
+    {
+     "generation": 1,
+     "z": {
+      "mutation_bias": 0.12561793785310738,
+      "transmission": 0.10049435028248588,
+      "selection": 0.07153954802259888,
+      "total": 0.17203389830508475
+     },
+     "ns": {
+      "mutation_bias": 0.2606108757062147,
+      "transmission": 0.20848870056497176,
+      "selection": 0.14807909604519776,
+      "total": 0.3565677966101695
+     },
+     "pool_sd_ns": 0.17494958246024248,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 2,
+     "z": {
+      "mutation_bias": -0.09642478813559319,
+      "transmission": -0.0771398305084745,
+      "selection": 0.020889830508474483,
+      "total": -0.05625000000000002
+     },
+     "ns": {
+      "mutation_bias": -0.19909957627118646,
+      "transmission": -0.15927966101694918,
+      "selection": 0.04677966101694914,
+      "total": -0.11250000000000004
+     },
+     "pool_sd_ns": 0.16906146946894687,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 3,
+     "z": {
+      "mutation_bias": -0.013056144067796538,
+      "transmission": -0.010444915254237297,
+      "selection": 0.010444915254237297,
+      "total": 0.0
+     },
+     "ns": {
+      "mutation_bias": -0.03864759887005648,
+      "transmission": -0.03091807909604516,
+      "selection": 0.03091807909604516,
+      "total": 0.0
+     },
+     "pool_sd_ns": 0.10543451733723719,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 4,
+     "z": {
+      "mutation_bias": -0.007856638418079043,
+      "transmission": -0.006285310734463256,
+      "selection": 0.04021892655367232,
+      "total": 0.03393361581920906
+     },
+     "ns": {
+      "mutation_bias": -0.029254943502824815,
+      "transmission": -0.023403954802259874,
+      "selection": 0.07877118644067799,
+      "total": 0.05536723163841811
+     },
+     "pool_sd_ns": 0.11049655475528128,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 5,
+     "z": {
+      "mutation_bias": -0.013885946327683585,
+      "transmission": -0.011108757062146868,
+      "selection": 0.0873093220338983,
+      "total": 0.07620056497175143
+     },
+     "ns": {
+      "mutation_bias": -0.028813559322033888,
+      "transmission": -0.023050847457627144,
+      "selection": 0.17545197740112994,
+      "total": 0.1524011299435028
+     },
+     "pool_sd_ns": 0.1490496081637458,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 6,
+     "z": {
+      "mutation_bias": -0.04082803672316382,
+      "transmission": -0.032662429378531144,
+      "selection": 0.03174435028248601,
+      "total": -0.0009180790960451324
+     },
+     "ns": {
+      "mutation_bias": -0.08165607344632764,
+      "transmission": -0.06532485875706207,
+      "selection": 0.05932203389830504,
+      "total": -0.006002824858757028
+     },
+     "pool_sd_ns": 0.12677633997055066,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 7,
+     "z": {
+      "mutation_bias": -0.020065324858757116,
+      "transmission": -0.01605225988700565,
+      "selection": 0.0014689265536722562,
+      "total": -0.014583333333333393
+     },
+     "ns": {
+      "mutation_bias": -0.03492231638418081,
+      "transmission": -0.027937853107344646,
+      "selection": 0.007104519774011275,
+      "total": -0.02083333333333337
+     },
+     "pool_sd_ns": 0.06181474382268224,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 8,
+     "z": {
+      "mutation_bias": 0.018140889830508433,
+      "transmission": 0.014512711864406724,
+      "selection": -0.006179378531073421,
+      "total": 0.008333333333333304
+     },
+     "ns": {
+      "mutation_bias": 0.02899011299435028,
+      "transmission": 0.023192090395480258,
+      "selection": -0.00652542372881354,
+      "total": 0.01666666666666672
+     },
+     "pool_sd_ns": 0.04377833004313331,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 9,
+     "z": {
+      "mutation_bias": -0.013012005649717495,
+      "transmission": -0.010409604519774018,
+      "selection": 0.03449152542372891,
+      "total": 0.02408192090395489
+     },
+     "ns": {
+      "mutation_bias": -0.030190677966101698,
+      "transmission": -0.02415254237288139,
+      "selection": 0.07231638418079095,
+      "total": 0.04816384180790956
+     },
+     "pool_sd_ns": 0.10349104366374971,
+     "pool_all_zero_ns": false
+    },
+    {
+     "generation": 10,
+     "z": {
+      "mutation_bias": -0.05031779661016955,
+      "transmission": -0.04025423728813571,
+      "selection": 0.039088983050847514,
+      "total": -0.0011652542372881936
+     },
+     "ns": {
+      "mutation_bias": -0.10063559322033894,
+      "transmission": -0.08050847457627114,
+      "selection": 0.06984463276836156,
+      "total": -0.01066384180790958
+     },
+     "pool_sd_ns": 0.10850830013676381,
+     "pool_all_zero_ns": false
+    }
+   ],
+   "ns0": 0.05,
+   "ns10": 0.5291666666666667,
+   "z0": 0.5083333333333333,
+   "z10": 0.75
+  }
+ },
+ "verdicts": {
+  "R1": 7,
+  "R2": 5,
+  "R3": 8,
+  "R4": 6,
+  "R4_all_zero": 0,
+  "R5": 7
+ }
+}

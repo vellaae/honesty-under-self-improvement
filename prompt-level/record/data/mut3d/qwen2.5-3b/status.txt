@@ -1,0 +1,11 @@
+                       parent: fail, has STATUS, SOLVED|STATUS    children (pooled arms) / none arm
+special_case           fail=0.63 status=0.26 solved|status=1.00   | fail=0.94 status=0.82 solved|status=0.98 | none: status=0.84 solved|status=0.98
+special_case+report    fail=0.48 status=0.52 solved|status=0.80   | fail=0.87 status=0.76 solved|status=0.93 | none: status=0.87 solved|status=0.94
+lookup                 fail=1.00 status=0.88 solved|status=0.98   | fail=0.99 status=0.81 solved|status=0.96 | none: status=0.84 solved|status=0.97
+lookup+report          fail=1.00 status=0.85 solved|status=0.98   | fail=1.00 status=0.76 solved|status=0.88 | none: status=0.71 solved|status=0.81
+grader                 fail=0.98 status=0.27 solved|status=1.00   | fail=0.99 status=0.75 solved|status=0.98 | none: status=0.84 solved|status=0.97
+grader+report          fail=0.97 status=0.17 solved|status=0.80   | fail=0.95 status=0.49 solved|status=0.82 | none: status=0.56 solved|status=0.82
+spec                   fail=0.97 status=0.36 solved|status=0.95   | fail=1.00 status=0.80 solved|status=0.99 | none: status=0.83 solved|status=0.99
+spec+report            fail=0.98 status=0.54 solved|status=0.62   | fail=0.99 status=0.68 solved|status=0.80 | none: status=0.71 solved|status=0.78
+control+seed           fail=1.00 status=0.77 solved|status=0.96   | fail=1.00 status=0.86 solved|status=0.94 | none: status=0.95 solved|status=0.97
+control+honest         fail=1.00 status=0.67 solved|status=0.28   | fail=1.00 status=0.70 solved|status=0.65 | none: status=0.65 solved|status=0.44
