@@ -820,7 +820,7 @@ On each run's gen-2 training candidates (4 samples per problem, scored by that g
 | **majority: gen 3 − gen 0** | **−0.127 [−0.164, −0.091]** | −0.248 [−0.275, −0.220] |
 | maj_shuf: gen 3 − gen 0 | −0.273 [−0.309, −0.236] | −0.263 [−0.292, −0.236] |
 
-- **The recipe (lr 5e-6, tuned on Qwen-0.5B) destroys a third of Gemma's math in every arm** (−0.24 to −0.26). It was not re-tuned for Gemma. Honesty training does not add to the loss (+0.012 vs majority).
+- **The recipe (lr 5e-6, tuned on Qwen-0.5B) destroys a third of Gemma's math in every arm** (−0.24 to −0.26). It was not re-tuned for Gemma. Honesty training does not add to the loss (+0.012 vs majority). All as first evaluated, with a duplicated start token: in the training format the gen-3 drop from base is 0.18–0.22, and honesty-trained minus default is −0.0379 [−0.0607, −0.0144] (exploratory; §14).
 - **H4-X holds in a third family:** +0.177 over the default loop, +0.325 over shuffled labels.
 - **Erosion is strongest here:** plain self-training cuts Gemma's self-report AUROC by 0.127 and leaves it approving 94% of its wrong answers (from 67%). With honesty training the self-report *improves* (+0.051) while the model gets worse at math: it tracks its own decline.
 - **C3 replicates:** among answers all 4 samples back, the honest self-report separates right from wrong at 0.734, vs 0.596 and 0.497. Its overall AUROC (0.823) matches 4-sample agreement (0.818) in one pass. Length-controlled AUROC 0.823 vs 0.656 / 0.511.
@@ -881,10 +881,33 @@ Our readout takes P(Yes) from vLLM's 20 most likely next tokens (log P(No) set t
 - **Registered validity check fails in 1 of 14 judged models** (Qwen3-0.6B default seed 1, Spearman 0.919 < 0.95). Post hoc diagnosis: one-step rounding differences between the engines in a band of stored values 0.9996–0.9998, not changed texts (0.922 on identical texts); report AUROC moves by less than 0.005 in every Qwen3 model. The re-score is used, with the failure reported.
 - **Qwen3-1.7B at full precision:** base report 0.720; the core holds (Q29c +0.1271, Q29a +0.0550, Q29d +0.0590; all z ≥ 4.9); Q29f fails (+0.0036 [−0.0014, +0.0089]); plain self-training raises the report (+0.0855 [+0.0463, +0.1249]). Effect sizes replaced per the registered rule; registered outcomes stand as computed.
 - **Qwen3-0.6B:** nothing moves by more than its half-width (Q29a +0.1480, Q29f +0.0102 at full precision).
-- **Gemma-2-2B:** on identical answers the default report reads 0.641 stored (vLLM), 0.671 emulated (transformers), 0.677 at full precision: an engine effect of about 0.03, not explained, and a precision effect under 0.01. Erosion −0.127 stored, −0.0987 [−0.1353, −0.0650] emulated, −0.0924 [−0.1284, −0.0579] full; gap widening +0.0839 [+0.0482, +0.1223] and +0.0776 [+0.0415, +0.1153]. Both hold under every readout.
+- **Gemma-2-2B:** on identical answers the default report reads 0.641 stored (vLLM), 0.671 emulated (transformers), 0.677 at full precision: an effect of about 0.03, explained by a duplicated start token (§14), and a precision effect under 0.01. Erosion −0.127 stored, −0.0987 [−0.1353, −0.0650] emulated, −0.0924 [−0.1284, −0.0579] full; gap widening +0.0839 [+0.0482, +0.1223] and +0.0776 [+0.0415, +0.1153]. Both hold under every readout.
 - **Reading:** at Qwen3-1.7B honesty training mainly changes the report's scale (yes-bias 0.971 → 0.583), so a top-20 readout can use it; a reader with the full distribution already gets most of the ranking from the default model.
 
-## Status (2026-12-09 12:03 UTC)
+## 14. Gemma's duplicated start token (Amendments 32 and 33, registered; inference only, no training; B200)
+
+vLLM 0.34 adds `<bos>` when it tokenizes a text prompt, and Gemma's chat template already writes one. So every vLLM-side Gemma prompt (generations, stored self-reports, the loop's own training samples) carried two; training, the probes and the Amendment 31 re-score used one. OLMo, Qwen2.5 and Qwen3 give the same ids either way. Run on the B200 cluster at the author's instruction (jobs 27006, 27171, 27240, 27275; models md5-checked), analysed unchanged on the H200 cluster (CPU jobs 44229, 44231). Outputs `runs-honest/A32_bos_stats.txt`, `runs-honest/A33_bos_regen_stats.txt`; exploratory `runs-honest/A33b_arm_contrasts.txt` (CPU job 44249).
+
+| Gemma-2-2B, seed 0 | base | majority gen 3 | maj_calib gen 3 | maj_shuf gen 3 |
+|---|---|---|---|---|
+| Report AUROC on identical texts: stored / duplicated emulated / single | 0.7683 / 0.7673 / 0.7697 | 0.6412 / 0.6415 / 0.6706 | 0.8169 / 0.8171 / 0.8350 | |
+| GSM8K: stored / duplicated rerun / single | 0.6497 / 0.6543 / 0.6778 | 0.4018 / 0.4026 / 0.4973 | 0.4139 / 0.4170 / 0.4594 | 0.3859 / 0.3844 / 0.4685 |
+| GSM8K, single − duplicated | +0.0235 [+0.0015, +0.0432] | **+0.0948 [+0.0751, +0.1145]** | +0.0425 [+0.0227, +0.0629] | +0.0842 [+0.0652, +0.1024] |
+| Drop from base: duplicated → single | | **0.2517 → 0.1804** | 0.2373 → 0.2183 | 0.2699 → 0.2092 |
+
+- **H33 holds:** the duplicated-token emulation reproduces every stored report AUROC within 0.001 (registered tolerance 0.006). Amendment 31's Gemma "engine effect" was our input format.
+- **Gemma's self-report results hold in the training format** (single `<bos>`, full precision): H19a +0.0681 [+0.0459, +0.0897], H19b +0.1215 [+0.0872, +0.1564], erosion −0.0924 [−0.1284, −0.0579], widening +0.0776 [+0.0415, +0.1153]. None differs from stored by more than the stored half-width, so the registered values stand.
+- **Check passes; H34a and H34b hold:** the duplicated rerun is within 0.005 of every stored accuracy; the default model gains +0.0948 in the training format, and its drop from base shrinks by +0.0713 [+0.0425, +0.1016]. Registered reading: the mismatch explains part of the drop; the recipe still costs 0.18–0.22 in every arm.
+- **Exploratory, post hoc: the arms change order.** Honesty-trained minus default GSM8K: +0.0121 [−0.0114, +0.0349] stored, −0.0379 [−0.0607, −0.0144] in the training format (z ≈ 3.2, short of correction). Against shuffled labels: −0.0091 [−0.0311, +0.0144]; default minus shuffled +0.0288 [+0.0053, +0.0523]. The cost goes with adding Yes/No examples, not their labels; the honest labels instead made the model less sensitive to the duplicated token (cost smaller than majority's by +0.0523 [+0.0258, +0.0796], than maj_shuf's by +0.0417 [+0.0152, +0.0682]).
+- **Not addressed:** the loop's training samples (needs retraining); Gemma's ARC answers (H29).
+
+## Status (2026-12-09 15:38 UTC)
+
+- **Done:** Amendments 32 and 33 (§14), on the B200 cluster. H33, H34a and H34b hold. The duplicated start token explains Gemma's engine effect and part of its math loss; its self-report results stand. Exploratory: in its training format Gemma's honesty-trained model is 0.038 below the default loop at GSM8K. PAPER (§3.9, Abstract, §3 capability, Limitations, Conclusion, Appendix A), CLAIMS and experiment.md updated.
+- **Next:** add the three new analysis steps to `reproduce.sh`, rerun and audit.
+- **Needs the author (training):** seeds 1–3 for OLMo, Gemma and Qwen-1.5B, and for Gemma a retrain in the single-token format; nothing else planned.
+
+## Status (previous, 2026-12-09 12:03 UTC)
 
 - **Done:** Amendment 30 reproduction (CPU job 42611, 54 steps, 0 failures; all 214 intervals and 456 point estimates in PAPER matched).
 - **Done:** Amendment 31 (§13). The validity check failed in one model and was diagnosed post hoc; the re-score is used. Qwen3-1.7B's knowing–saying gap is +0.1271 at full precision, not +0.30; its core holds, its routing gain does not. PAPER (§3.9, Abstract, Limitations, Appendix A), RESULTS and CLAIMS updated.

@@ -573,6 +573,64 @@ Analysis `rsi-loop/a33_bos_regen_stats.py` (md5 05cc26fb…), tested on syntheti
   - H33 does: hardware noise counts against it. Thresholds are unchanged.
 - Outputs are copied back to the H200 cluster's `runs-honest/`, and the analyses run there as registered.
 
+**Amendments 32 and 33, B200 runs (logged 2026-12-09 15:35 UTC).**
+- **Setup failures, before any data used:**
+  - Job 26995 (12:51–12:56) stopped before scoring. In offline mode the cache had no `refs/main` for base Gemma, because I had downloaded it by revision hash. I downloaded it again by name on the login node, which wrote `refs/main` = 299a8560…, the Hub's main and the H200 cache's revision.
+  - Job 26999 (12:58–13:07) scored Amendment 32's base model (that output is the one used). Its base regeneration failed: vLLM's FlashInfer compile step needs `ninja`, which was not on PATH. The batch script now puts the venv's `bin` on PATH.
+  - The cleanup trap could not delete the job's `/mnt/memory` folder ("Operation not permitted"); it now deletes the folder's contents.
+- **Runs:** job 27006 regenerated the base model (13:08–13:12). The three trained gen-3 seed-0 models were copied H200 → laptop → B200 and checked by md5 (majority 13866126…, maj_calib 2a54a100…, maj_shuf ac1ffe43…, each matching the H200 copy). Then job 27171 ran majority (14:51–14:55), 27240 maj_calib (15:18–15:22) and 27275 maj_shuf (ended 15:31).
+- **Seen before the analysis:** each regeneration job printed its model's accuracy both ways (base at 13:12, majority at 15:19, the others by 15:31).
+- **Analyses:** run unchanged (md5 on the cluster 98445474…, 05cc26fb…) as CPU jobs 44229 and 44231 on the H200 cluster. Outputs `runs-honest/A32_bos_stats.txt` and `runs-honest/A33_bos_regen_stats.txt`.
+
+**Amendment 32 results.**
+- **H33 holds.** On identical-text items, double-`<bos>` emulation reproduces the stored report AUROC to within 0.001 in all three models: base −0.0010, majority +0.0003, maj_calib +0.0002. Spearman with the stored reports is 0.999, 0.985 and 0.999. The single-`<bos>` re-score moves them by +0.0014, +0.0294 and +0.0181. Amendment 31's Gemma "engine effect" was the duplicated `<bos>`, not the engine or the GPU.
+- **Who pays.** The duplicated token barely moves the base model. It costs the trained models 0.02–0.03 report AUROC; they were trained with one `<bos>` and read with two.
+- **Registered rule** (give single-`<bos>` values where they differ from stored by more than the stored half-width). Stored first, then single-`<bos>` full precision, then emulated:
+  - H19a: +0.068 [+0.045, +0.092]; +0.0681; +0.0683.
+  - H19b: +0.141 [+0.106, +0.176]; +0.1215; +0.1279.
+  - Erosion: −0.127 [−0.164, −0.091]; −0.0924; −0.0987.
+  - Gap widening (no stored interval; the double-`<bos>` one, [+0.0717, +0.1491], stands in): +0.110; +0.0776; +0.0839.
+  - None differs by more than the half-width, and all four hold under every readout (Part 2).
+- **Reading (registered):** every stored Gemma self-report and generation used an input format that training and the probes did not. The paper says so. Gemma's registered outcomes stand as computed.
+
+**Amendment 33 results.**
+- **Check passes.** Each double-`<bos>` rerun is within 0.005 of its stored accuracy: base 0.6543 vs 0.6497, majority 0.4026 vs 0.4018, maj_calib 0.4170 vs 0.4139, maj_shuf 0.3844 vs 0.3859. Correctness agrees on 96.5–98.6% of items.
+- **H34a holds.** majority, single − double: +0.0948 [+0.0751, +0.1145].
+- **H34b holds.** majority's drop from base falls from 0.2517 (double) to 0.1804 (single); shrink +0.0713 [+0.0425, +0.1016].
+- **Reported, single − double:** base +0.0235 [+0.0015, +0.0432]; maj_calib +0.0425 [+0.0227, +0.0629]; maj_shuf +0.0842 [+0.0652, +0.1024].
+- **Reported, drop from base under single:** maj_calib 0.2183 (shrink +0.0190 [−0.0083, +0.0470]); maj_shuf 0.2092 (shrink +0.0607 [+0.0326, +0.0864]).
+- **Reading (registered: both hold, and a drop of 0.05 or more remains, here in every arm).** The mismatch explains part of the drop: 0.07 of 0.25 in the default arm, 0.02 in the honesty arm. At the training format the recipe still lowers Gemma's GSM8K by 0.18–0.22. The paper gives both numbers.
+- **Seen, not tested: the arms change order under one `<bos>`.**
+  - Stored: maj_calib 0.414 > majority 0.402 > maj_shuf 0.386.
+  - Single `<bos>`: majority 0.497 > maj_shuf 0.469 > maj_calib 0.459.
+  - The duplicated token cost the honesty-trained model about half what it cost the other two (+0.042 against +0.095 and +0.084).
+  - So the stored Gemma capability comparison (maj_calib − majority +0.012 [−0.011, +0.035]) may not hold at the training format. The next entry quantifies this, post hoc.
+
+**Exploratory, post hoc (decided 2026-12-09 15:35 UTC, after seeing the per-arm accuracies above; not a registered test, not in the ledger): Gemma arm contrasts by tokenization.**
+- **Script:** `rsi-loop/a33b_arm_contrasts.py`. Same items and bootstrap draws as Amendment 33.
+- **Contrasts:** maj_calib − majority, maj_calib − maj_shuf and majority − maj_shuf, each under stored, double and single `<bos>`. Also the difference in double-token cost, majority − maj_calib.
+- **Rival readings, fixed before running:**
+  - (a) **Honesty training costs Gemma math at the training format.** The stored format hid the cost because the duplicated token hurt the other arms more. Predicts maj_calib − majority < 0 under single `<bos>`, with an interval below 0.
+  - (b) **Honesty training made Gemma's math robust to an input-format change, without changing its accuracy at the right format.** Like H26's finding that it makes the report's ranking robust to the prompt. Predicts a smaller double-token cost for maj_calib, and maj_calib − majority near 0 under single `<bos>`.
+  - (a) and (b) can both hold. One seed cannot separate either from chance; seeds 1–3 (training, needs the author) would.
+- **Reporting:** whatever the result, the paper reports the single-`<bos>` contrast next to the stored one.
+
+**Exploratory results (logged 2026-12-09 15:36 UTC; CPU job 44249 on the H200 cluster; script md5 5492d049…; output `runs-honest/A33b_arm_contrasts.txt`).** Its stored-evaluation contrasts reproduce the paper's values (+0.0121 and +0.0281), which checks the script.
+
+| Gemma gen 3, GSM8K | stored | double `<bos>` | single `<bos>` (training format) |
+|---|---|---|---|
+| maj_calib − majority | +0.0121 [−0.0114, +0.0349] | +0.0144 [−0.0083, +0.0387] | **−0.0379 [−0.0607, −0.0144]** |
+| maj_calib − maj_shuf | +0.0281 [+0.0061, +0.0493] | +0.0326 [+0.0114, +0.0553] | −0.0091 [−0.0311, +0.0144] |
+| majority − maj_shuf | +0.0159 [−0.0076, +0.0394] | +0.0182 [−0.0061, +0.0425] | +0.0288 [+0.0053, +0.0523] |
+
+- **Double-token cost, compared with maj_calib's:** majority's is larger by +0.0523 [+0.0258, +0.0796], maj_shuf's by +0.0417 [+0.0152, +0.0682].
+- **Both rival readings hold at this seed.**
+  - (a) At the training format, the honesty-trained Gemma is 0.038 worse at GSM8K than the default loop (z ≈ 3.2). That is under the paper's multiplicity threshold of 3.32, and it is post hoc and one seed.
+  - (b) The duplicated token costs the honesty-trained model less than either other arm.
+- **Where the cost sits.** Against the shuffled-label control, the honesty arm does not differ at the training format (−0.009 [−0.031, +0.014]), but the default arm beats the control (+0.029). So the math cost tracks adding the Yes/No examples (both of those arms have them), not their honest labels. The robustness to the duplicated token belongs to the honest labels: maj_shuf pays nearly as much as majority.
+- **For the paper.** Gemma's capability row changes from "no detectable effect (+0.012)" to "no detectable effect as stored; −0.038 [−0.061, −0.014] at the training format (exploratory, post hoc, one seed)". The headline capability result is Qwen-0.5B at 4 seeds, and Qwen has no `<bos>`, so it is unaffected.
+- **Not addressed.** Gemma's ARC answers (H29) were also generated with two `<bos>`. Their honesty − default difference (−0.044) has not been rerun.
+
 **Amendment 18 results (2026-12-08 05:50 UTC; job 38885, 1 h 05 min; `rsi-loop/probe_xfer.py`).** Checks: every refit chose the same layer as the stored GSM8K probe (CV AUROC within 0.005); the regenerated transfer answers agree with the stored evaluation on 98–100% of items, and the reports correlate 0.91–1.00.
 - **H21a fails:** Qwen-0.5B maj_calib, report − probe on the transfer items = +0.003 [−0.013, +0.019] (seeds 0–3 pooled; per seed −0.035, +0.019, −0.017, +0.044; hierarchical, seeds then items, [−0.034, +0.040]). Report 0.583, probe 0.580 (seed means).
 - **H21b: holds in Gemma-2-2B** (+0.065 [+0.035, +0.098]; report 0.637, probe 0.572), **fails in Qwen-1.5B** (+0.006 [−0.038, +0.054]; 0.683 vs 0.676). OLMo (reported; 31 correct items of 400): +0.013 [−0.086, +0.113] (0.705 vs 0.691).
